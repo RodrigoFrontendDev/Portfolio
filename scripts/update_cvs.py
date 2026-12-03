@@ -166,13 +166,16 @@ def process(path: Path, output_dir: Path) -> None:
         raise RuntimeError("Could not find existing CV typography references.")
 
     title_y = title_line["bbox"][1]
-    nearby = [line for line in lines if title_y < line["bbox"][1] < title_y + 90]
-    subtitle_line = next((line for line in nearby if line["bbox"][1] < title_y + 35), None)
+    subtitle_line = next(
+        (line for line in lines if line_text(line) in (config["subtitle"], "REST API explorer", "Explorador de API REST")),
+        None,
+    )
     tech_line = next(
-        (line for line in nearby if line_text(line).startswith(("Technologies:", "Tecnologías:"))),
+        (line for line in lines if line_text(line).startswith(("Technologies:", "Tecnologías:")) and line["bbox"][1] > title_y),
         None,
     )
     if subtitle_line is None or tech_line is None:
+        print("PROJECT BLOCK DEBUG", [(line_text(line), line["bbox"]) for line in lines if title_y - 5 < line["bbox"][1] < title_y + 150])
         raise RuntimeError(f"{path.name}: could not locate project subtitle/technologies")
 
     bullets = [
