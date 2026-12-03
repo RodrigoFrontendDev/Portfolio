@@ -170,17 +170,37 @@ def process(path: Path, output_dir: Path) -> None:
         (line for line in lines if line_text(line) in (config["subtitle"], "REST API explorer", "Explorador de API REST")),
         None,
     )
-    tech_line = next(
-        (line for line in lines if line_text(line).startswith(("Technologies:", "Tecnologías:")) and line["bbox"][1] > title_y),
-        None,
+    tech_candidates = sorted(
+        (
+            line for line in lines
+            if line["bbox"][1] > title_y
+            and (
+                line_text(line).startswith(("Technologies:", "Tecnologías:"))
+                or line_text(line).startswith(config["technologies"])
+            )
+        ),
+        key=lambda line: line["bbox"][0],
     )
-    if subtitle_line is None or tech_line is None:
+    if subtitle_line is None or not tech_candidates:
         print("PROJECT BLOCK DEBUG", [(line_text(line), line["bbox"]) for line in lines if title_y - 5 < line["bbox"][1] < title_y + 150])
         raise RuntimeError(f"{path.name}: could not locate project subtitle/technologies")
 
+    # In the already-generated draft the technology label and value became
+    # separate text lines. In the source PDFs they are separate spans on one line.
+    tech_anchor_line = tech_candidates[0]
+    if len(tech_candidates) > 1:
+        tech_label_target = tech_candidates[0]["spans"][0]
+        tech_content_target = tech_candidates[-1]["spans"][0]
+    elif len(tech_anchor_line["spans"]) >= 2:
+        tech_label_target = tech_anchor_line["spans"][0]
+        tech_content_target = tech_anchor_line["spans"][-1]
+    else:
+        raise RuntimeError(f"{path.name}: technology label/value spans could not be separated")
+
+    tech_bottom = max(line["bbox"][3] for line in tech_candidates)
     bullets = [
         line for line in lines
-        if line["bbox"][1] > tech_line["bbox"][3] + 0.2
+        if line["bbox"][1] > tech_bottom + 0.2
         and line["bbox"][1] < page.rect.height - 30
     ]
     bullets = sorted(bullets, key=lambda line: line["bbox"][1])[:4]
@@ -207,15 +227,17 @@ def process(path: Path, output_dir: Path) -> None:
 
     title_style = span_with_reference_style(title_line["spans"][0], title_reference["spans"][0])
     subtitle_style = span_with_reference_style(subtitle_line["spans"][0], subtitle_reference["spans"][0])
-    tech_label_style = span_with_reference_style(tech_line["spans"][0], tech_reference["spans"][0])
-    tech_content_style = span_with_reference_style(tech_line["spans"][-1], tech_reference["spans"][-1])
+    tech_label_style = span_with_reference_style(tech_label_target, tech_reference["spans"][0])
+    tech_content_style = span_with_reference_style(tech_content_target, tech_reference["spans"][-1])
     phone_style = span_with_reference_style(phone_span, phone_reference)
     bullet_style_reference = bullet_reference["spans"][0]
 
-    for line in (title_line, subtitle_line, tech_line, phone_span):
+    for line in (title_line, subtitle_line, phone_span):
         rect = line["bbox"] if isinstance(line, dict) and "bbox" in line else None
         if rect is not None:
             page.add_redact_annot(padded(fitz.Rect(rect)), fill=(1, 1, 1), cross_out=False)
+    for line in tech_candidates:
+        page.add_redact_annot(padded(fitz.Rect(line["bbox"])), fill=(1, 1, 1), cross_out=False)
     for line in bullets:
         page.add_redact_annot(padded(fitz.Rect(line["bbox"])), fill=(1, 1, 1), cross_out=False)
 
