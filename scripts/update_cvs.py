@@ -200,26 +200,29 @@ def process(path: Path, output_dir: Path) -> None:
     page.insert_link({"kind": fitz.LINK_URI, "from": project_rect, "uri": SITE_URL})
     page.insert_link({"kind": fitz.LINK_URI, "from": phone_rect, "uri": NEW_PHONE_URI})
 
-    text = page.get_text()
-    links = [link.get("uri") for link in page.get_links() if link.get("uri")]
-    if "NEXO 64" not in text or config["subtitle"] not in text:
-        raise RuntimeError(f"{path.name}: updated project title/subtitle did not survive extraction")
-    if "INDEC Explorer" in text or OLD_PHONE_TEXT in text:
-        raise RuntimeError(f"{path.name}: old project or phone number still present")
-    if NEW_PHONE_TEXT not in text:
-        raise RuntimeError(f"{path.name}: updated phone number not found in extracted text")
-    if SITE_URL not in links or NEW_PHONE_URI not in links:
-        raise RuntimeError(f"{path.name}: updated project/phone links missing")
-    if not any("open-sound-music.vercel.app" in uri for uri in links):
-        raise RuntimeError(f"{path.name}: Open Sound link was lost")
-    if not any("price-search-three.vercel.app" in uri for uri in links):
-        raise RuntimeError(f"{path.name}: Price Search link was lost")
-
     output_dir.mkdir(parents=True, exist_ok=True)
     tmp_pdf = path.with_suffix(".updated.pdf")
     doc.save(tmp_pdf, garbage=4, deflate=True)
     doc.close()
     tmp_pdf.replace(path)
+
+    # Reopen the written PDF: link annotations are validated after serialization.
+    final_doc = fitz.open(path)
+    final_page = final_doc[0]
+    text = final_page.get_text()
+    links = [link.get("uri") for link in final_page.get_links() if link.get("uri")]
+    if "NEXO 64" not in text or config["subtitle"] not in text:
+        raise RuntimeError(f"{path.name}: updated project title/subtitle did not survive serialization")
+    if "INDEC Explorer" in text or OLD_PHONE_TEXT in text:
+        raise RuntimeError(f"{path.name}: old project or phone number still present")
+    if NEW_PHONE_TEXT not in text:
+        raise RuntimeError(f"{path.name}: updated phone number not found in serialized PDF text")
+    if SITE_URL not in links or NEW_PHONE_URI not in links:
+        raise RuntimeError(f"{path.name}: updated project/phone links missing after save: {links}")
+    if not any("open-sound-music.vercel.app" in uri for uri in links):
+        raise RuntimeError(f"{path.name}: Open Sound link was lost")
+    if not any("price-search-three.vercel.app" in uri for uri in links):
+        raise RuntimeError(f"{path.name}: Price Search link was lost")
 
     # Render the finished page so the PDF can be visually checked before merge.
     final_doc = fitz.open(path)
