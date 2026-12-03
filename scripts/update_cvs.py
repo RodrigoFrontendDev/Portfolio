@@ -139,8 +139,9 @@ def process(path: Path, output_dir: Path) -> None:
         raise RuntimeError(f"{path.name}: could not locate project subtitle/technologies")
 
     bullets = [
-        line for line in nearby
-        if line["bbox"][1] > tech_line["bbox"][3] - 0.5
+        line for line in lines
+        if line["bbox"][1] > tech_line["bbox"][3] + 0.2
+        and line["bbox"][1] < page.rect.height - 30
     ]
     bullets = sorted(bullets, key=lambda line: line["bbox"][1])[:4]
     if len(bullets) != 4:
