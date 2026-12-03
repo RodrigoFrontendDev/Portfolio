@@ -20,9 +20,9 @@ COPY = {
         "technologies": "Next.js, React, TypeScript, Supabase, react-chessboard, chess.js, Stockfish 19",
         "bullets": [
             "•  Built an online chess platform with real-time multiplayer and Stockfish 19 engine analysis.",
-            "   Players can review completed games and analyze positions.",
+            "Players can review completed games and analyze positions.",
             "•  Added user accounts, friend invitations and live matches using Supabase.",
-            "   chess.js validates legal moves and game state.",
+            "chess.js validates legal moves and game state.",
         ],
     },
     "Rodrigo Nickler-CV.pdf": {
@@ -31,9 +31,9 @@ COPY = {
         "technologies": "Next.js, React, TypeScript, Supabase, react-chessboard, chess.js, Stockfish 19",
         "bullets": [
             "•  Desarrollé una plataforma de ajedrez con multijugador en tiempo real y análisis Stockfish 19.",
-            "   Permite revisar partidas y analizar posiciones después de jugar.",
+            "Permite revisar partidas y analizar posiciones después de jugar.",
             "•  Incorporé cuentas de usuario, invitaciones y partidas en vivo con Supabase.",
-            "   chess.js valida los movimientos y el estado de cada partida.",
+            "chess.js valida los movimientos y el estado de cada partida.",
         ],
     },
 }
@@ -60,6 +60,17 @@ def rgb(color: int) -> tuple[float, float, float]:
         ((color >> 8) & 255) / 255,
         (color & 255) / 255,
     )
+
+
+def span_with_reference_style(target: dict, reference: dict) -> dict:
+    styled = target.copy()
+    for key in ("font", "size", "color", "flags", "ascender", "descender", "alpha", "char_flags"):
+        if key in reference:
+            styled[key] = reference[key]
+    # Keep the target's coordinates while borrowing the original CV typography.
+    styled["origin"] = target["origin"]
+    styled["bbox"] = target["bbox"]
+    return styled
 
 
 def extract_font_path(doc: fitz.Document, page: fitz.Page, span: dict, cache: dict, tmp: Path) -> str | None:
@@ -126,11 +137,33 @@ def process(path: Path, output_dir: Path) -> None:
         None,
     )
     if phone_span is None:
-        raise RuntimeError(f"{path.name}: could not find the old phone number {OLD_PHONE_TEXT!r}")
+        raise RuntimeError("Could not find the current phone number span.")
 
     title_line = next((line for line in lines if line_text(line) in ("INDEC Explorer", "NEXO 64")), None)
     if title_line is None:
-        raise RuntimeError(f"{path.name}: INDEC Explorer title not found")
+        raise RuntimeError("Could not find the INDEC/NEXO project title.")
+
+    # Reuse the typography from the existing Open Sound project block so the
+    # replacement inherits the original Inter bold/italic/regular styles.
+    title_reference = next((line for line in lines if line_text(line) == "Open Sound"), None)
+    subtitle_reference = next(
+        (line for line in lines if line_text(line) in ("Music streaming web application", "Aplicación web de streaming musical")),
+        None,
+    )
+    tech_reference = next(
+        (line for line in lines if line_text(line).startswith(("Technologies:", "Tecnologías:"))),
+        None,
+    )
+    bullet_reference = next(
+        (line for line in lines if line_text(line).startswith(("•  Developed a music streaming", "•  Desarrollé una aplicación de streaming musical"))),
+        None,
+    )
+    phone_reference = next(
+        (span for line in lines for span in line["spans"] if span["text"].strip() == "Argentina"),
+        None,
+    )
+    if not all((title_reference, subtitle_reference, tech_reference, bullet_reference, phone_reference)):
+        raise RuntimeError("Could not find existing CV typography references.")
 
     title_y = title_line["bbox"][1]
     nearby = [line for line in lines if title_y < line["bbox"][1] < title_y + 90]
@@ -169,14 +202,17 @@ def process(path: Path, output_dir: Path) -> None:
     page.delete_link(project_link)
     page.delete_link(phone_link)
 
-    replacement_lines = [
-        (title_line, "NEXO 64", "single"),
-        (subtitle_line, config["subtitle"], "single"),
-        (tech_line, config["technologies"], "technology"),
-    ]
-    for line, _value, _kind in replacement_lines:
-        page.add_redact_annot(padded(fitz.Rect(line["bbox"])), fill=(1, 1, 1), cross_out=False)
-    page.add_redact_annot(padded(fitz.Rect(phone_span["bbox"])), fill=(1, 1, 1), cross_out=False)
+    title_style = span_with_reference_style(title_line["spans"][0], title_reference["spans"][0])
+    subtitle_style = span_with_reference_style(subtitle_line["spans"][0], subtitle_reference["spans"][0])
+    tech_label_style = span_with_reference_style(tech_line["spans"][0], tech_reference["spans"][0])
+    tech_content_style = span_with_reference_style(tech_line["spans"][-1], tech_reference["spans"][-1])
+    phone_style = span_with_reference_style(phone_span, phone_reference)
+    bullet_style_reference = bullet_reference["spans"][0]
+
+    for line in (title_line, subtitle_line, tech_line, phone_span):
+        rect = line["bbox"] if isinstance(line, dict) and "bbox" in line else None
+        if rect is not None:
+            page.add_redact_annot(padded(fitz.Rect(rect)), fill=(1, 1, 1), cross_out=False)
     for line in bullets:
         page.add_redact_annot(padded(fitz.Rect(line["bbox"])), fill=(1, 1, 1), cross_out=False)
 
@@ -185,21 +221,15 @@ def process(path: Path, output_dir: Path) -> None:
     with tempfile.TemporaryDirectory(prefix="cv-fonts-") as tmp_dir:
         tmp = Path(tmp_dir)
         font_cache = {}
-
-        for line, value, kind in replacement_lines:
-            spans = line["spans"]
-            if kind == "technology" and len(spans) >= 2:
-                label_span = spans[0]
-                content_span = spans[1]
-                insert_styled(page, label_span, config["technologies_label"], doc, tmp, font_cache, max_x=555)
-                insert_styled(page, content_span, value, doc, tmp, font_cache, max_x=555)
-            else:
-                insert_styled(page, spans[0], value, doc, tmp, font_cache, max_x=555)
-
-        insert_styled(page, phone_span, NEW_PHONE_TEXT, doc, tmp, font_cache, max_x=396.8)
+        insert_styled(page, title_style, "NEXO 64", doc, tmp, font_cache, max_x=555)
+        insert_styled(page, subtitle_style, config["subtitle"], doc, tmp, font_cache, max_x=555)
+        insert_styled(page, tech_label_style, config["technologies_label"], doc, tmp, font_cache, max_x=555)
+        insert_styled(page, tech_content_style, config["technologies"], doc, tmp, font_cache, max_x=555)
+        insert_styled(page, phone_style, NEW_PHONE_TEXT, doc, tmp, font_cache, max_x=396.8)
 
         for line, value in zip(bullets, config["bullets"], strict=True):
-            insert_styled(page, line["spans"][0], value, doc, tmp, font_cache, max_x=555)
+            bullet_style = span_with_reference_style(line["spans"][0], bullet_style_reference)
+            insert_styled(page, bullet_style, value, doc, tmp, font_cache, max_x=555)
 
     page.insert_link({"kind": fitz.LINK_URI, "from": project_rect, "uri": SITE_URL})
     page.insert_link({"kind": fitz.LINK_URI, "from": phone_rect, "uri": NEW_PHONE_URI})
