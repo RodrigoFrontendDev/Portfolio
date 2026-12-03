@@ -66,19 +66,23 @@ def extract_font_path(doc: fitz.Document, page: fitz.Page, span: dict, cache: di
     name = span["font"]
     if name in cache:
         return cache[name]
-    for entry in page.get_fonts(full=True):
+    entries = page.get_fonts(full=True)
+    print("FONT LOOKUP", name, "CANDIDATES", [(entry[0], entry[3], entry[2]) for entry in entries])
+    for entry in entries:
         xref, base_name = entry[0], entry[3].split("+")[-1]
         if base_name != name:
             continue
         try:
             font_name, extension, _font_type, data = doc.extract_font(xref)
+            print("FONT EXTRACTED", name, font_name, extension, len(data or b""))
             if data:
                 path = tmp / f"{re.sub(r'[^a-zA-Z0-9_-]', '_', font_name)}.{extension or 'bin'}"
                 path.write_bytes(data)
                 cache[name] = str(path)
                 return str(path)
-        except Exception:
-            pass
+        except Exception as exc:
+            print("FONT EXTRACT ERROR", name, repr(exc))
+    print("FONT NOT FOUND", name)
     cache[name] = None
     return None
 
@@ -118,13 +122,13 @@ def process(path: Path, output_dir: Path) -> None:
     lines = collect_lines(page)
 
     phone_span = next(
-        (span for line in lines for span in line["spans"] if span["text"].strip() == OLD_PHONE_TEXT),
+        (span for line in lines for span in line["spans"] if span["text"].strip() in (OLD_PHONE_TEXT, NEW_PHONE_TEXT)),
         None,
     )
     if phone_span is None:
         raise RuntimeError(f"{path.name}: could not find the old phone number {OLD_PHONE_TEXT!r}")
 
-    title_line = next((line for line in lines if line_text(line) == "INDEC Explorer"), None)
+    title_line = next((line for line in lines if line_text(line) in ("INDEC Explorer", "NEXO 64")), None)
     if title_line is None:
         raise RuntimeError(f"{path.name}: INDEC Explorer title not found")
 
@@ -148,7 +152,7 @@ def process(path: Path, output_dir: Path) -> None:
         raise RuntimeError(f"{path.name}: expected 4 project bullet lines, found {len(bullets)}")
 
     project_link = next(
-        (link for link in page.get_links() if PROJECT_OLD_URI_PART in (link.get("uri") or "")),
+        (link for link in page.get_links() if PROJECT_OLD_URI_PART in (link.get("uri") or "") or SITE_URL == (link.get("uri") or "")),
         None,
     )
     phone_link = next(
