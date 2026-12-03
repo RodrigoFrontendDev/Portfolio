@@ -9,7 +9,7 @@ import pymupdf as fitz
 ROOT = Path("cv")
 SITE_URL = "https://nexo-64.vercel.app/"
 OLD_PHONE_TEXT = "+54 381 221-7819"
-NEW_PHONE_TEXT = "+54 381 362-3608"
+NEW_PHONE_TEXT = "381 362-3608"
 NEW_PHONE_URI = "tel:+543813623608"
 PROJECT_OLD_URI_PART = "indec-api-explorer"
 
@@ -62,12 +62,15 @@ def rgb(color: int) -> tuple[float, float, float]:
     )
 
 
-def span_with_reference_style(target: dict, reference: dict) -> dict:
+def span_with_reference_style(target: dict, reference: dict, scale: float = 1.6) -> dict:
     styled = target.copy()
     for key in ("font", "size", "color", "flags", "ascender", "descender", "alpha", "char_flags"):
         if key in reference:
             styled[key] = reference[key]
-    # Keep the target's coordinates while borrowing the original CV typography.
+    # PyMuPDF extracts these embedded CFF subsets with smaller effective
+    # glyph metrics when reinserting them, so compensate while preserving
+    # the original font family, weight, and color.
+    styled["size"] = float(reference["size"]) * scale
     styled["origin"] = target["origin"]
     styled["bbox"] = target["bbox"]
     return styled
@@ -133,7 +136,7 @@ def process(path: Path, output_dir: Path) -> None:
     lines = collect_lines(page)
 
     phone_span = next(
-        (span for line in lines for span in line["spans"] if span["text"].strip() in (OLD_PHONE_TEXT, NEW_PHONE_TEXT)),
+        (span for line in lines for span in line["spans"] if span["text"].strip() in (OLD_PHONE_TEXT, "+54 381 362-3608", NEW_PHONE_TEXT)),
         None,
     )
     if phone_span is None:
