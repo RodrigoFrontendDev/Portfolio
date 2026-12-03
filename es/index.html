@@ -111,6 +111,13 @@
         <div class="skill-item"><iconify-icon icon="skill-icons:typescript" aria-hidden="true"></iconify-icon><span>TypeScript</span></div>
         <div class="skill-item"><iconify-icon icon="skill-icons:react-dark" aria-hidden="true"></iconify-icon><span>React</span></div>
         <div class="skill-item"><iconify-icon icon="skill-icons:nextjs-dark" aria-hidden="true"></iconify-icon><span>Next.js</span></div>
+        <div class="skill-item"><iconify-icon icon="lucide:chess-knight" aria-hidden="true"></iconify-icon><span>react-chessboard</span></div>
+        <div class="skill-item"><iconify-icon icon="game-icons:chess-king" aria-hidden="true"></iconify-icon><span>chess.js</span></div>
+        <div class="skill-item"><iconify-icon icon="lucide:cpu" aria-hidden="true"></iconify-icon><span>Stockfish 19</span></div>
+        <div class="skill-item"><iconify-icon icon="skill-icons:threejs-dark" aria-hidden="true"></iconify-icon><span>Three.js</span></div>
+        <div class="skill-item"><iconify-icon icon="lucide:box" aria-hidden="true"></iconify-icon><span>React Three Fiber</span></div>
+        <div class="skill-item"><iconify-icon icon="lucide:monitor" aria-hidden="true"></iconify-icon><span>WebGL</span></div>
+        <div class="skill-item"><iconify-icon icon="lucide:code-2" aria-hidden="true"></iconify-icon><span>GLSL</span></div>
         <div class="skill-item"><iconify-icon icon="skill-icons:tailwindcss-dark" aria-hidden="true"></iconify-icon><span>Tailwind CSS</span></div>
         <div class="skill-item"><iconify-icon icon="skill-icons:supabase-dark" aria-hidden="true"></iconify-icon><span>Supabase</span></div>
         <div class="skill-item"><iconify-icon icon="skill-icons:git" aria-hidden="true"></iconify-icon><span>Git</span></div>
@@ -128,6 +135,8 @@
         <div class="skill-item"><iconify-icon icon="lucide:component" aria-hidden="true"></iconify-icon><span>Base UI</span></div>
         <div class="skill-item"><iconify-icon icon="simple-icons:lucide" aria-hidden="true"></iconify-icon><span>Lucide React</span></div>
         <div class="skill-item"><iconify-icon icon="logos:playwright" aria-hidden="true"></iconify-icon><span>Playwright</span></div>
+        
+        <div class="skill-item"><iconify-icon icon="skill-icons:docker" aria-hidden="true"></iconify-icon><span>Docker</span></div>
         <div class="skill-item"><iconify-icon icon="skill-icons:pnpm-dark" aria-hidden="true"></iconify-icon><span>pnpm</span></div>
         <div class="skill-item"><iconify-icon icon="skill-icons:githubactions-dark" aria-hidden="true"></iconify-icon><span>GitHub Actions</span></div>
       </div>
@@ -140,10 +149,31 @@
           <h2 class="section-title" id="portfolio-title">Proyectos creados con <span>propósito.</span></h2>
           <p>Una selección de proyectos personales, desde prácticas puntuales hasta aplicaciones web completas.</p>
         </div>
-        <span class="project-count">08 proyectos</span>
+        <span class="project-count">10 proyectos</span>
       </div>
 
       <div class="project-grid">
+        <article class="project-card project-card-featured">
+          <img class="project-media" src="../img/nexo64-preview.webp" alt="Plataforma de ajedrez NEXO 64 mostrando su tablero interactivo" loading="lazy" decoding="async">
+          <div class="project-content">
+            <div class="project-meta"><span class="project-type">Proyecto destacado</span><span class="project-year">Plataforma de ajedrez</span></div>
+            <h3>NEXO 64</h3>
+            <p>Una plataforma de ajedrez para partidas locales, partidas online con amigos y desafíos contra Stockfish 19. Personalizá el tablero y las piezas, revisá partidas terminadas y consultá tu historial personal.</p>
+            <ul class="project-tags" aria-label="Tecnologías">
+              <li data-tech="next">Next.js</li>
+              <li data-tech="react">React</li>
+              <li data-tech="typescript">TypeScript</li>
+              <li data-tech="tailwind">Tailwind CSS</li>
+              <li data-tech="react-chessboard">react-chessboard</li>
+              <li data-tech="chessjs">chess.js</li>
+              <li data-tech="stockfish">Stockfish 19</li>
+              <li data-tech="supabase">Supabase</li>
+              <li data-tech="postgresql">PostgreSQL</li>
+            </ul>
+            <div class="project-actions"><a class="project-link project-link-primary" href="https://nexo-64.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+          </div>
+        </article>
+
         <article class="project-card project-card-featured">
           <img class="project-media" src="../img/open-sound-preview.jpg" alt="Interfaz de descubrimiento musical de la aplicación Open Sound" loading="lazy" decoding="async">
           <div class="project-content">
@@ -171,6 +201,25 @@
         </article>
 
         <article class="project-card project-card-featured">
+          <img class="project-media" src="../img/museo-computo-preview.png" alt="Escritorio de Windows XP con la exposición interactiva Museo del Cómputo abierta" loading="lazy" decoding="async">
+          <div class="project-content">
+            <div class="project-meta"><span class="project-type">Museo interactivo</span><span class="project-year">Experiencia web 3D</span></div>
+            <h3>Museo del Cómputo</h3>
+            <p>Un museo interactivo que recorre la historia de la computación y la inteligencia artificial. Explora 42 hitos históricos desde un escritorio inspirado en Windows XP, con una exposición WebGL, transiciones fotográficas mediante shaders e interacciones adaptadas a pantallas táctiles.</p>
+            <ul class="project-tags" aria-label="Tecnologías">
+              <li data-tech="next">Next.js</li>
+              <li data-tech="react">React</li>
+              <li data-tech="typescript">TypeScript</li>
+              <li data-tech="threejs">Three.js</li>
+              <li data-tech="fiber">React Three Fiber</li>
+              <li data-tech="webgl">WebGL</li>
+              <li data-tech="glsl">GLSL</li>
+            </ul>
+            <div class="project-actions"><a class="project-link project-link-primary" href="https://landing-ia-mu.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+          </div>
+        </article>
+
+        <article class="project-card project-card-featured">
           <img class="project-media" src="../img/price-search-preview.jpg" alt="Interfaz de búsqueda y comparación de productos de Price Search" loading="lazy" decoding="async">
           <div class="project-content">
             <div class="project-meta"><span class="project-type">Proyecto destacado</span><span class="project-year">Aplicación web</span></div>
@@ -194,7 +243,7 @@
           </div>
         </article>
 
-        <article class="project-card">
+        <article class="project-card project-card-featured">
           <img class="project-media" src="../img/proyect1.webp" alt="Vista previa de la interfaz de notas de Noteapp" loading="lazy" decoding="async">
           <div class="project-content">
             <div class="project-meta"><span class="project-type">Productividad</span><span class="project-year">JavaScript</span></div>
@@ -206,12 +255,12 @@
               <li data-tech="javascript">JavaScript</li>
               <li data-tech="localstorage">LocalStorage</li>
             </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://rodnoteapp.netlify.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/noteapp" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
+            <div class="project-actions"><a class="project-link project-link-primary" href="https://noteapp-rodrigo-2c58.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/noteapp" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
           </div>
         </article>
 
         <article class="project-card">
-          <img class="project-media" src="../img/proyect2.webp" alt="Vista previa de la landing page The Space" loading="lazy" decoding="async">
+          <img class="project-media" src="../img/space-preview.webp" alt="Captura de The Space, archivo interactivo de exploración espacial y línea de tiempo de misiones" loading="lazy" decoding="async">
           <div class="project-content">
             <div class="project-meta"><span class="project-type">Landing page</span><span class="project-year">Diseño responsive</span></div>
             <h3>The Space</h3>
@@ -220,7 +269,7 @@
               <li data-tech="html">HTML</li>
               <li data-tech="css">CSS</li>
             </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://rodrigospaceweb.netlify.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/space-web" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
+            <div class="project-actions"><a class="project-link project-link-primary" href="https://the-space-rodrigo-2c58.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/space-web" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
           </div>
         </article>
 
