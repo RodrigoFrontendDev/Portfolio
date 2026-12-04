@@ -1,0 +1,64 @@
+name: Rebuild CV PDFs
+on:
+  push:
+    branches:
+      - feat/update-cvs-nexo64
+    paths:
+      - .github/workflows/build-cvs.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF tools
+        run: pip install reportlab pymupdf
+      - name: Regenerate both CVs
+        run: |
+          python scripts/build_cvs.py
+          python - <<'PY'
+          import fitz
+          from pathlib import Path
+          required = {
+              "https://open-sound-music.vercel.app/",
+              "https://price-search-three.vercel.app/",
+              "https://nexo-64.vercel.app/",
+              "https://rodrigonickler.pages.dev/",
+              "https://github.com/RodrigoFrontendDev",
+              "https://www.linkedin.com/in/rodrigo-nickler-b8689b325/",
+              "mailto:rodrigofrontenddev@gmail.com",
+              "tel:+543813623608",
+          }
+          for path in sorted(Path("cv").glob("Rodrigo Nickler-CV*.pdf")):
+              doc = fitz.open(path)
+              assert len(doc) == 1, f"{path.name}: expected one page, found {len(doc)}"
+              text = doc[0].get_text()
+              assert "381 362-3608" in text and "NEXO 64" in text
+              links = {a.get("uri") for a in doc[0].get_links()}
+              assert required.issubset(links), f"{path.name}: missing links {required - links}"
+              print(f"{path.name}: 1 page; {len(links)} clickable links; text extracted.")
+              pix = doc[0].get_pixmap(matrix=fitz.Matrix(1.5, 1.5), alpha=False)
+              out = Path("cv-preview") / (path.stem + ".png")
+              out.parent.mkdir(parents=True, exist_ok=True)
+              pix.save(out)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cv-final-previews
+          path: cv-preview/*.png
+      - name: Commit PDFs to the PR branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "cv/Rodrigo Nickler-CV.pdf" "cv/Rodrigo Nickler-CV-EN.pdf"
+          if git diff --cached --quiet; then
+            echo "PDFs already up to date"
+            exit 0
+          fi
+          git commit -m "fix: improve CV typography and one-page layout"
+          git push origin HEAD:feat/update-cvs-nexo64
