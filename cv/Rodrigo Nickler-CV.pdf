@@ -1,779 +1,144 @@
-%PDF-1.7
-%ÂµÂ¶
-% Written by MuPDF 1.28.6
-
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<</Type/Catalog/Pages 3 0 R/Outlines 5 0 R/PageMode/UseAttachments/OpenAction[4 0 R/XYZ null null 0]/Metadata 90 0 R/AF[92 0 R]/Names 94 0 R>>
+<<
+/F1 2 0 R /F2 3 0 R /F3 9 0 R
+>>
 endobj
-
 2 0 obj
-<</Producer(GPL Ghostscript 10.05.1)/CreationDate(D:20261120061225Z00'00')/ModDate(D:20261120061225Z00'00')/Title<FEFF0043007500720072006900630075006C0075006D0020005600690074006100650020002D00200052006F0064007200690067006F0020004E00690063006B006C00650072>/Author<FEFF0052006F0064007200690067006F0020004E00690063006B006C00650072>/Subject<FEFF0043005600200041005400530020002D0020007400690070006F006700720061006600ED006100200049006E00740065007200200069006E007300700069007200610064006100200065006E002000730079007300740065006D002D00750069>/Keywords<FEFF00460075006C006C002C00200053007400610063006B002C00200044006500760065006C006F007000650072002C002000460072006F006E00740065006E0064002C0020004200610063006B0065006E0064002C002000520065006100630074002C0020004E006500780074002E006A0073002C00200054007900700065005300630072006900700074002C00200052004500530054002C00200041005000490073002C002000530075007000610062006100730065002C00200050006F0073007400670072006500530051004C002C0020004F0041007500740068>/Creator<FEFF005700720069007400650072>>>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
-
 3 0 obj
-<</Type/Pages/Kids[4 0 R]/Count 1/Rotate 0>>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
-
 4 0 obj
-<</Type/Page/MediaBox[0 0 595.3 841.89]/Parent 3 0 R/Resources<</Font<</R14 11 0 R/R18 15 0 R/R40 37 0 R/helv 99 0 R>>/Properties<</R13 10 0 R/R16 13 0 R/R17 14 0 R/R21 18 0 R/R22 19 0 R/R23 20 0 R/R24 21 0 R/R25 22 0 R/R26 23 0 R/R27 24 0 R/R28 25 0 R/R29 26 0 R/R30 27 0 R/R31 28 0 R/R32 29 0 R/R33 30 0 R/R34 31 0 R/R35 32 0 R/R36 33 0 R/R37 34 0 R/R38 35 0 R/R39 36 0 R/R42 39 0 R/R43 40 0 R/R44 41 0 R/R45 42 0 R/R46 43 0 R/R47 44 0 R/R48 45 0 R/R49 46 0 R/R50 47 0 R/R51 48 0 R/R52 49 0 R/R53 50 0 R/R54 51 0 R/R55 52 0 R/R56 53 0 R/R57 54 0 R/R58 55 0 R/R59 56 0 R/R60 57 0 R/R61 58 0 R/R62 59 0 R/R63 60 0 R/R64 61 0 R/R65 62 0 R/R66 63 0 R/R67 64 0 R/R68 65 0 R/R69 66 0 R/R70 67 0 R/R71 68 0 R/R72 69 0 R/R73 70 0 R/R74 71 0 R/R75 72 0 R/R76 73 0 R/R77 74 0 R>>/ExtGState<</R20 17 0 R>>>>/Annots[75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 109 0 R 110 0 R]/Contents[96 0 R 95 0 R 97 0 R 98 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R]>>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:rodrigofrontenddev@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 165.3406 746.7298 295.2058 757.8898 ] /Subtype /Link /Type /Annot
+>>
 endobj
-
 5 0 obj
-<</Type/Outlines/Count 4/First 6 0 R/Last 9 0 R>>
+<<
+/A <<
+/S /URI /Type /Action /URI (tel:+543813623608)
+>> /Border [ 0 0 0 ] /Rect [ 313.9732 746.7298 371.3635 757.8898 ] /Subtype /Link /Type /Annot
+>>
 endobj
-
 6 0 obj
-<</Title<FEFF00500065007200660069006C002000700072006F0066006500730069006F006E0061006C>/Dest[4 0 R/XYZ 232.65 719.439 0]/Parent 5 0 R/Next 7 0 R>>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://rodrigonickler.pages.dev/)
+>> /Border [ 0 0 0 ] /Rect [ 229.7664 733.5298 263.8788 744.6898 ] /Subtype /Link /Type /Annot
+>>
 endobj
-
 7 0 obj
-<</Title<FEFF004500640075006300610063006900F3006E>/Dest[4 0 R/XYZ 257.95 608.939 0]/Parent 5 0 R/Prev 6 0 R/Next 8 0 R>>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/RodrigoFrontendDev)
+>> /Border [ 0 0 0 ] /Rect [ 282.6462 733.5298 311.5878 744.6898 ] /Subtype /Link /Type /Annot
+>>
 endobj
-
 8 0 obj
-<</Title<FEFF0048006100620069006C0069006400610064006500730020007400E90063006E0069006300610073>/Dest[4 0 R/XYZ 218.8 523.489 0]/Parent 5 0 R/Prev 7 0 R/Next 9 0 R>>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/rodrigo-nickler-b8689b325/)
+>> /Border [ 0 0 0 ] /Rect [ 330.3552 733.5298 365.5092 744.6898 ] /Subtype /Link /Type /Annot
+>>
 endobj
-
 9 0 obj
-<</Title<FEFF00500072006F0079006500630074006F0073002000720065006C006500760061006E007400650073>/Dest[4 0 R/XYZ 216.9 412.389 0]/Parent 5 0 R/Prev 8 0 R>>
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
-
 10 0 obj
-<</MCID 0>>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://open-sound-music.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 49 446.1273 113.8005 459.4273 ] /Subtype /Link /Type /Annot
+>>
 endobj
-
 11 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/OCEGQB+Inter-Bold/FontDescriptor 12 0 R/ToUnicode 84 0 R/FirstChar 1/LastChar 51/Widths[1345 1256 1291 834 555 1294 485 1561 1205 1188 555 1220 1479 1244 1341 1529 1578 1158 1202 1499 1367 1515 1473 1327 815 1291 1147 1275 1189 1275 1256 1228 1869 1189 958 750 772 1330 702 1173 772 1530 1291 1220 684 1355 1233 575 555 1275 1188]/Encoding 85 0 R>>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://price-search-three.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 49 349.0273 115.0431 362.3273 ] /Subtype /Link /Type /Annot
+>>
 endobj
-
 12 0 obj
-<</Type/FontDescriptor/FontName/OCEGQB+Inter-Bold/FontBBox[0 -442 1741 1856]/Flags 4/Ascent 1856/CapHeight 1856/Descent -442/ItalicAngle 0/StemV 261/MissingWidth 1344/CharSet(/A/B/C/D/E/F/H/I/K/L/N/O/P/R/S/T/U/a/aacute/b/bad1686/c/colon/d/e/eacute/f/g/h/hyphen/i/iacute/k/l/m/n/o/oacute/p/parenright/r/s/semicolon/six/space/t/u/v/x/y/z)/FontFile3 81 0 R>>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://nexo-64.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 49 264.0273 95.0416 277.3273 ] /Subtype /Link /Type /Annot
+>>
 endobj
-
 13 0 obj
-<</MCID 1>>
-endobj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 10 0 R 11 0 R 12 0 R ] /Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
 
+>> /Type /Page
+>>
+endobj
 14 0 obj
-<</MCID 2>>
+<<
+/PageMode /UseNone /Pages 16 0 R /Type /Catalog
+>>
 endobj
-
 15 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/GHCGAD+Inter-Regular/FontDescriptor 16 0 R/ToUnicode 86 0 R/FirstChar 1/LastChar 78/Widths[771 1228 1254 496 1256 758 1210 670 1194 1151 1978 1794 1150 496 590 1170 576 1152 1355 1215 1323 1265 1267 833 1249 942 1159 1270 1152 1413 1308 590 1211 1254 1081 738 1124 1528 1522 1211 1254 1158 550 1478 1209 1314 1118 1150 1151 1496 1194 590 1228 1322 496 1318 1543 1676 1254 1850 1169 747 1231 1270 747 1210 1566 1292 1376 2018 1566 1524 747 1288 1413 1131 496 1340]/Encoding 87 0 R>>
+<<
+/Author (Rodrigo Nickler) /CreationDate (D:20261204064730+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261204064730+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Rodrigo Nickler - CV \(Espa\361ol\)) /Trapped /False
+>>
 endobj
-
 16 0 obj
-<</Type/FontDescriptor/FontName/GHCGAD+Inter-Regular/FontBBox[-26 -442 1966 1856]/Flags 4/Ascent 1856/CapHeight 1856/Descent -442/ItalicAngle 0/StemV 294/MissingWidth 1344/CharSet(/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/Q/R/S/T/U/V/W/Z/a/aacute/at/b/bad1686/bad1687/bad1700/bad1704/bad1737/bullet/c/colon/comma/d/e/eacute/eight/f/five/four/g/h/i/iacute/j/k/l/m/n/nine/ntilde/o/oacute/one/p/parenright/period/q/r/s/seven/six/slash/space/t/three/two/u/v/w/x/y/z/zero)/FontFile3 82 0 R>>
+<<
+/Count 1 /Kids [ 13 0 R ] /Type /Pages
+>>
 endobj
-
 17 0 obj
-<</Type/ExtGState/SA false>>
-endobj
-
-18 0 obj
-<</MCID 3>>
-endobj
-
-19 0 obj
-<</MCID 4>>
-endobj
-
-20 0 obj
-<</MCID 5>>
-endobj
-
-21 0 obj
-<</MCID 6>>
-endobj
-
-22 0 obj
-<</MCID 7>>
-endobj
-
-23 0 obj
-<</MCID 8>>
-endobj
-
-24 0 obj
-<</MCID 9>>
-endobj
-
-25 0 obj
-<</MCID 10>>
-endobj
-
-26 0 obj
-<</MCID 11>>
-endobj
-
-27 0 obj
-<</MCID 12>>
-endobj
-
-28 0 obj
-<</MCID 13>>
-endobj
-
-29 0 obj
-<</MCID 14>>
-endobj
-
-30 0 obj
-<</MCID 15>>
-endobj
-
-31 0 obj
-<</MCID 16>>
-endobj
-
-32 0 obj
-<</MCID 17>>
-endobj
-
-33 0 obj
-<</MCID 18>>
-endobj
-
-34 0 obj
-<</MCID 19>>
-endobj
-
-35 0 obj
-<</MCID 20>>
-endobj
-
-36 0 obj
-<</MCID 21>>
-endobj
-
-37 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/MGLKWG+Inter-Italic/FontDescriptor 38 0 R/ToUnicode 88 0 R/FirstChar 1/LastChar 34/Widths[1209 1229 772 1794 1257 1171 497 1229 1211 576 1212 672 1255 1179 1080 496 1676 1255 1151 1256 497 764 1125 1413 1255 1308 1212 1255 1232 1118 550 1318 1312 1324]/Encoding 89 0 R>>
-endobj
-
-38 0 obj
-<</Type/FontDescriptor/FontName/MGLKWG+Inter-Italic/FontBBox[-173 -448 1710 1856]/Flags 4/Ascent 1856/CapHeight 1510/Descent -448/ItalicAngle 0/StemV 256/MissingWidth 1344/XHeight 1142/CharSet(/A/E/F/I/P/R/S/T/a/b/c/d/e/f/g/i/iacute/k/l/m/n/o/oacute/p/q/r/s/space/t/u/uacute/w/x/y)/FontFile3 83 0 R>>
-endobj
-
-39 0 obj
-<</MCID 22>>
-endobj
-
-40 0 obj
-<</MCID 23>>
-endobj
-
-41 0 obj
-<</MCID 24>>
-endobj
-
-42 0 obj
-<</MCID 25>>
-endobj
-
-43 0 obj
-<</MCID 26>>
-endobj
-
-44 0 obj
-<</MCID 27>>
-endobj
-
-45 0 obj
-<</MCID 28>>
-endobj
-
-46 0 obj
-<</MCID 29>>
-endobj
-
-47 0 obj
-<</MCID 30>>
-endobj
-
-48 0 obj
-<</MCID 31>>
-endobj
-
-49 0 obj
-<</MCID 32>>
-endobj
-
-50 0 obj
-<</MCID 33>>
-endobj
-
-51 0 obj
-<</MCID 34>>
-endobj
-
-52 0 obj
-<</MCID 35>>
-endobj
-
-53 0 obj
-<</MCID 36>>
-endobj
-
-54 0 obj
-<</MCID 37>>
-endobj
-
-55 0 obj
-<</MCID 38>>
-endobj
-
-56 0 obj
-<</MCID 39>>
-endobj
-
-57 0 obj
-<</MCID 40>>
-endobj
-
-58 0 obj
-<</MCID 41>>
-endobj
-
-59 0 obj
-<</MCID 42>>
-endobj
-
-60 0 obj
-<</MCID 43>>
-endobj
-
-61 0 obj
-<</MCID 44>>
-endobj
-
-62 0 obj
-<</MCID 45>>
-endobj
-
-63 0 obj
-<</MCID 46>>
-endobj
-
-64 0 obj
-<</MCID 47>>
-endobj
-
-65 0 obj
-<</MCID 48>>
-endobj
-
-66 0 obj
-<</MCID 49>>
-endobj
-
-67 0 obj
-<</MCID 50>>
-endobj
-
-68 0 obj
-<</MCID 51>>
-endobj
-
-69 0 obj
-<</MCID 52>>
-endobj
-
-70 0 obj
-<</MCID 53>>
-endobj
-
-71 0 obj
-<</MCID 54>>
-endobj
-
-72 0 obj
-<</MCID 55>>
-endobj
-
-73 0 obj
-<</MCID 56>>
-endobj
-
-74 0 obj
-<</MCID 57>>
-endobj
-
-75 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[40.293 363.339 127.307 380.889]/StructParent 6/A<</Type/Action/S/URI/URI(https://open-sound-music.vercel.app/)>>>>
-endobj
-
-76 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[40.293 252.789 130.157 270.339]/StructParent 7/A<</Type/Action/S/URI/URI(https://price-search-three.vercel.app/)>>>>
-endobj
-
-77 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[132.793 743.839 291.007 756.539]/StructParent 1/A<</Type/Action/S/URI/URI(mailto:rodrigofrontenddev@gmail.com)>>>>
-endobj
-
-78 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[417.143 728.039 459.207 740.739]/StructParent 5/A<</Type/Action/S/URI/URI(https://www.linkedin.com/in/rodrigo-nickler-b8689b325/)>>>>
-endobj
-
-79 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[365.193 728.039 399.507 740.739]/StructParent 4/A<</Type/Action/S/URI/URI(https://github.com/RodrigoFrontendDev)>>>>
-endobj
-
-80 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[136.193 728.039 347.557 740.739]/StructParent 3/A<</Type/Action/S/URI/URI(https://rodrigonickler.pages.dev/)>>>>
-endobj
-
-81 0 obj
-<</Filter/FlateDecode/Subtype/Type1C/Length 3752>>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2606
+>>
 stream
-xœÍXitTU¶¾EU…"#„Ü‚b†	a!$a0É™EæVFæ1Dé-“Úà££@«€-"Df‚Ú€Ìa#ˆ@ˆ#ë»·ö­øö½I m_¯÷çõêµjÝñœ{öÞßÞßþNÙG9Åf³==aê¨É±)Ç4oëkÕËiÕídôð|á-Ÿì¤`;;þâuwGV%Ôûº¢RN¦…?ž7|ØÈø¤–IŠ¢$TôÆ•«R-$ÔQ¹zýèšMk×¨šÞ¤BC»+¸’GmÐÌæsFÕiT¯q|dùZ±Qu¥®ÒS©§ôRê+Ï(”Hå¿”(¥ÒWi¤<«D+ý”¥±2@IUb•Jš2Hé¨4Q:)M•ÎJ¼í¥‹ò´’ tU•æJ7%Ié®ôP•På´r^©ªØ”ËJuÅ«|®$Š»J­¹mE¹šå–ÛËÙ_¶ßr4rLu|äLv¾å¼Ð>`dÀúòíË/)Ýõ¢kµFWØøj4-èbpËà…!ÍB–‡ph›Ð+a¡a½Ã>»PqPÅTêViQx½ðÈðÃÊm+ÿèu&û^5Ýäu]÷§yQÛ‰núT7.ñ*¾@N=ÂqB®û "Ò‰ÒÓÍó¶d€?ÂqˆàqD'Ìi]y,WÆXh¾õÌwXcQú¿8à ºÏŽÒé\Ÿ(õKß«æØûñè}„ùîCÎtVÉò‰¦IS­­òG¸Å6×ˆpžðýâ¦ûbaŒ3ÔëÔs2P„E¾™¶œŒ}^ç^~Íºµï«‚Û;Š´M„ò\„;d¬÷:ÏõÉ¹¶¸†;Õv!útÜažƒ<t§íåØ]\Mõ:8'ÃçÄò9™6‰ÃGüò´È³kÉzu1¥á­b>ÂéRKâZäR‘G¤"¬åÆHàÙäádbg³nÜôeÌRùC¢âŸdŒiq:a¹Ö£´,µ¡:Žj/à¼
-§ì¨^E¯@¸EHC*a¾‡ð7ƒÊm^§µ*b?@yØ	S¸ùK2n’Š£^nä&ùäFB,ÆWòÈâmÚsgrñ[š./C !­GW;Ûäept®J.qô»i˜¯·Ã|›œÙƒcZ&ŽòÌ·ë®inÓ”1˜M($±\ñ-âÛÄ£ÅC.".„\I”]˜ïàDjHB?ÂÀk¨‡D¾Øy q¿V)dAçýLlðMÂ›œ9ÇõKØ`×ÿ–éÖ‚	³±ò¼Ïÿ u<'qD4·#žI2¬ááš 3æyó.'AFÅM^ƒgYà­A|·1‹ŒéØË[µ:Ö’AÓ±Xo†¬4wóny·W€Ïìˆ0’Ü&zÚÝU´3þ+H'ÖàyÒ\¤…ó0ôåW‰{S;‡7›C*¡ï%§¶¹8ÂÍ±”€j„çC¿AUÄâ©€k÷×[p-njña¯?Ö	€ë8Gu7Ž¸ëìzTm a¶’6š´‘,WF26É:^_œG±ÎM2u8á#B47$¾!Þd¹ä-¯VjAX
-+e•(³z•Ü›iå›%ð¯ôw7ƒt©4,õ›GCïb>/ž!‰©_ÌÉÐ}X7;s£¦\Î•„GD+µ+jýp5Éó	ËúÛ"BŽ:iåÈåãˆÃ©~êp®9ÏK?Î5sÜ±='C;ƒ¥Z¢˜#*IµäÖ´GÅŽ3ÚCÓCŽZ¢ÞÂ²ãOÖäYÓ0I±’’“š"ŒcÜcíÚÉÈÝ„ˆ"L"$Ô+âqŸðÕ:oÚN‡éÔ¥ÝH*äxßí±~:]9.þo’äž¬%~êaŒŠ¾#Ô™»ÇP/ê’6ˆˆÃ(õÀ„_xË u;DwÆ;[}á,,Òã0Ã&ç’4	˜a×Ûû~ró(±y=Ktx=ÇÉq†`OÆu’|	e¦’ç3:õÚ©¿>iê´Å²¦R
-MØJçH;¦b”Å>‰y˜@W”Y¦~X‰!8v/³,Pz˜^ƒÈ†cÂÝÎs,'£È/´">jÅ‹ç`9ËðýdáfÕ!ÞŽívmõ·Y)7£Ùrž­b‘ï'>$Ÿ«NÜ0¾9W¢
-§ö‚.éQªéŒñZÄJà„ÅBµó9²j™y¾¿gÚµnòÀ-k›Ù‰NæXËçdlö:–µ‘1=«à.iñ²ÚiâÆåq‘S¢¦ÖóLùyòã¾ç^Úe•Ï[37MÃn“á«‹É¶ÓØ¡5BÀÞ†m²’ ÞŠ \8ôójI/Éñ@_LÂs¡p–X¿Œ¸Û{ó³xwˆºáü¹#p‘´žã}©1e«”Òf÷™Î“2ø¹T2¿$ô€ÈucÜ©ã.ú†nççÂ¾î‹UZ·mqˆ¬Ø(Žk[u{èŸP–Áí0´§ü*üdœÕoh‡tQ›‘Üƒ;Åv­çY!MG‹)ÅicYvúnMÌ´ï¬‚s„Š³ãüÖó[Îz¶vü{êÎTTä1*.ûµSx íâsT—Ó†uøSÊ‹ižÏ½pax~$ÒT¾LøÖØá,e7’á«ˆ,øþ€áôìéîÅg%²ÚzÏ½’Ôÿò˜	›`ñÿ•âÙRÃ^G~f•Ëg‘Œ¿ª,àÈ/ÅY£æyÒµÍLö:^k)ƒƒÚîÜ™ùs¯’”á<§µ‰^Ç7ª™GýËcc^Š™åÉ(Ê¼?¾°,´–ÅõœËŽ–£9d«gô*s…¿ol+ËšZá4Ø‰y¼å€:…CÚu`—hj:„Áâæ×¨e¶/å§nd¶&™É½Q×d’?j²ÜjB¶Šlñ=›C}­¸#²ÅŸ*¾Vâ|¶!àuí-=ž0¨Ø-\‘­m&Zdìõ§ü„×ð¹ —'îå=Øc×>»ÒwPvÜ^kÖAg&“4ãÈq+NÁÓcÂ:œû’N†ùyÞuÇ„°©¸WK’€Ðÿ+ÔD3oˆà¡ÄÏ%r5ÁXÜð<™í'õ&8y¢$áOJáu ›‘8]<w¸Ç§l+àjZ²?Y•R·¬‘1þ¡ÔèuN\Ã‘ž®hÒÎ^…ÆX=[åï,ØLCÞ—Î´ âæ~Þƒv=D@y“Ð	!Ÿ¢o< ŽmÞfH]âjp7éúJñùk3qç-ï/¿41˜Kü€ø¡`0÷Dè¬Ô;»ß@ÍE¢sÄÕ«M×r¤éRôïÇç%¦èx_D‡Ä$[H›AÚ,–+£ÉóÉˆ<‘µDálpð,â8¤Î. ©˜Eæ/ŽSˆó‰Ï³\É i‡¥ÔC0ƒ%!$”ãqP«Prk×š½c.Ñ%ºòÁîoÉ³>\´1ë2ÔÑkZü5–xqS$^HÍUOfc‘cq
-}‡`®Õ9šH‡…?kK±¢”šöàÏÒ9NÏÇŠG5oî›¥?Œ°WäänáÉÑ¦RºbêFÿQ†K1‘Ð“nFG‹ªˆN¨Ç=LÞäîÞòi6ëèõÕÄ1;ÚêÏ¸%4·øÚòV‰šÊ-µÀ.X&ºWÂx¿¢N°ù<†³kòÉ“BC˜ ©=]÷Z"ÌÌï©þ>ì3sÜ®;nœ&É†„Ãä»«Š¼"î5—†ßj"™Ý«$³Gš™JF †r*Vž¦›wvÜ~Ç,‰áÄQq$‹=INN<ÎkRÕ}²%IºßJ®zŠYI¨hIÔ>¨ñD$œÈA%EP&þKÙtÔ ÕTÿ…ú?T¦þcKÕkâr­ºŠ)ZÊ{J¨µDþwàÞiCw$ºö7À½‡,Â6ã=|K|V»‚vîš¢çùRû<†pÛüT	„-K l”ÐÎ‚P;h5´Æç68QÀ§:iÌb¢é¾MOÓºž|&žšR‡N”DÍó;k5¿¶Ó°Æ·«…D×°_h¯ã³W°Ú®·•’-&¼`îS6–‰Q¼ü(WßªrøûìØ#;/úþæy45÷$÷:­á á,5[B4é\@ÒÀx>w!~›x<bd;¹¢ZW‘4âÞ`j ûVÚqâVÒ/.ûI]Åg1ƒŸ‚Ï2®Ÿp•#ßR˜Ú»BðõE]^”'nm°œc,ÅäÈ×™íÇËíŸhÂš×¢8QKz'ó¦,,à…8iÆC2Òõ-I›Áß“QÎH™)çr	„_fà¯ãJ¦MÎ’]Gµ_q•2¥´3ÜšƒÎ	„«ä¤šj­XØ!…C¹÷”Äè)B•HhÄ—¢š"ªXôÖU¼Â´ò¦Þ:ø˜€Å:ßÑRÉ–ÞÊ{"‰Êw/\X>ÓJÐm"–òàG.ŠŸPì-	Õ®å?$Ït¾£ìúÈßWE®¼H#T8{äù.÷0õ»¿{ÉþUú÷Ë²­ÉÃÄÐ8âºmºqr?´‹»Æõˆ«É¾2­'·˜‡ñ*o6woò‹"¶XaEœâ-nl&´ÁæÛ~|*	[P[‹0ËõùÄþUH„øt~•[a®P_om²l¨­·æ+È²ëÇô—ÜþÖÂ Yzëêâñ‰Kïàµ›nŒ67&©9T’ð({Ì»ßVÕÔ}4m³•0Í2!S#û¿»ÒRòðµööÛõäL7¾±ƒñ$$‚­ÜCx™‰_¿m®²ÀÜUíù]ÍÎH]7Ö•…ÔñXÂCeº[r“x$c	¹ø˜»	º– Ûmnm=µðF¤”ˆ¹9zUL±MÜ˜íìâ(“'f<ñ?€Ýßý`>ûÿù?€m¾Í¿‰•ž<…|)CŸ‰BÚ¢ÈŽ{ú÷ºx‘
-©0ùb#jDÉÉMÑ“Ë?Óñ¿¾Õ{µ¼Î\›u,và{;‚ŒZnÑÁè¦+ÆjÙòñKÖÚË¢©½õKÉ…V+xb{bEæ?o‹2Ôwø7Ä²@ªXnä¢_ƒ+ütMï
-endstream
+Gb!#\gK*'"(4G?rc6J`3C>EGs^PnXIP&:M<m.AMj`Cj>`Rj+"f.7klIlXuQ%Q6!pU6IlQU@Dt9-FftW.;\ker[ApuM6M0#aIQ=mYZ>$Qfb;EO.biik_o]aG3,i&b1_:TTc-Y'6n$cDW,'@?`V=s%03X#n+j7=rd$Z<b/S*U'UWDdq@/DiFFKLlSZMUr6HbKa9o_>eQlN*A.7[-bEj7k>2$DlK$]JSLd;2d/N4B::B,h>$9B3N:q#"9Z%b.\^p*>fmJ*oI6!ck?XI-gq1mX^k)8Kg+$Bf)nq.:\T&Do6i:WS7PUt!:*7si)1'/im."TQh__tqQo1_o"aP":C9EN8kauQnI354GGjn9+SBS3o1.Wo12Xc:noT,<U^_RCOVa/TWt9$+HuBb^*^5M$2TYn>-SEl]sm+*:ur!R]2Zn.IaqIH(%api5Pt>4]*4.GK/p8+f/D41=*3dF2US#^kOsGoB7=%`\C;Fr\DDrLTp(jI6Cj4h7h/31e`_#h8OkM>_*U>"tS%OXmDgQ&LEEgnAXSn[;[d/iOI.7io?:[sm43E7"(IV"=K_/(<a<jGA\DMXFKBh5eg-!6Fd[9m'c^[1Y3*9!3CkABNo6eiT$^>5ML?ku@7;]#X-oO)SG(Y=]K\Sj5Clm(h)\VrRRF?ERl7cM)pPgE7_Kf5.O1FNeC5*M,'`A/qpH.QT4m**]Z:,D@m!r]0"2n2(gf[bj'I'c&!(`)H&\#9FX9f2%fr\O!,KJ`r*R=^$?r'X`9\C.js9>/qYe8jOX1V95TCBdE@@CBaHM)"oDghI-^bY\F<WK!/spl.*Cn7'%q]fnM$l2o)2Q*[%!E*/@G1$E_W@YpI#Gg61mNCX0e+6l5cB@GKsH[!9[e4B*LT-tA-3W&R_oZFJUlVV(F10.E"q="2&'X"k-b%,cFlcU/JS-2qE$46QtKiCMVYSXB"k.?r[JKI:OkgE`fdI)'_M0-$J)\82Y/);&([/0ald;^jJ)gXc2MBTF"S3QpaOacDa?D$<B_0s.;mcD%UcHrgTc1;c_P`ao!&L#>[1[);A$`dVQn=d`?>1SYW4YY<5pp5=8YrfE!H=*`p+$W`$e4+C+^AYR?jV%^Ggl,o0hDV>7"U6'J<lr1cD15;XRq2kW6?n0-X?R]^jbpF35=N#)`[GE_4\O/RP1u<0<Cd%Gc_]5>[>?b.YpUO6p=!K+3)8W>W@(Ii7oua;%H\JJ`rIG:sVD=HQ'XPjN?M1`AGprDLcg.Y0_b`H:)tq3dM:,V:'NJGS]nHZ[0L_u']e7_L+4^sNk(W<WF'Rd0]@VMdXf,Tr@bS,E54+J5HepaZ+-fE?J$)ine(_k=R5^khq:lk8mqfl[kdic<S,7]MGr=mGfnagf%duZVmKLI`oco>^cB/m.,_/oB;ZO!`(fhU+qm**u<[SR/8qZu%_&'oC8p;jPf4X]oLb>T:EJlWt&RG?TH3Qn;$f@PqZA_g=;k1#C)Tct/TIs'Pq*Ce"TU-$>@ao2LIB(jpT_+"uR[4o@bmO<j]Kjf4s#JQU6:;C,%iH/F[lToV.IhYmfNd@-pTb"9jU/MPAd(&He-Ef/;9e[c:R]k;L.*hD\-I;oKhReEab]rU.cg+c)uO^%L)0gu?*dQnnQg927Ica`(lGAT(4FkEjdc>&pHrWQ@R;lCJrJT5eXU1gB$L9/SrHInCVL^ZrpI5PkqSjOr%9cJs'1kNj;6qko-sXYh=_r*f70Y,PH#R`mOm^uGla4rLic?_RH*u!li?HiRJm,aFbX-!%(@;&n-'>@X8XI@:52t)lElB#+D;irG<p>\Pc&(<b$8H-+iBhl:,Y4k_LT&Xn^2.J4@V95iA"BPA"$'qT.t2E5c<Tt-e-QAMOp.`lR6WkR%^0P,J^H4FpN00as0q_$Wt4P9on48WOH^An?BfNg:Ah6'I:aR\7>UIL!^qE]F`J!@d=0Z:NIHPoIe6pY%`1CVh#unSYb!8Cak[;M8>K3++aH+Sqm](D57ee'?C0/Z,hj9HB/<Uq")X6D<brndihbY8r$^2qaN8%%6JISBA,!=1qmD0NqFrr\PaX41rii9hB'&EnbPk-2q4Mn'PsWADAATZ-a<2<,tE,B1tgDTpGVUQdK@O5H;sTfN]e*`K'iqD+*iFm$@+hNLDg@o1CC3ES"J?)J+DaorBXYiB2t77"A^JJY5p'+L9$cUQR-6X[>gI*L.L(s*]-3EehaR1JD4eT^.;Okdo`,gc9PfZA$:oIN3pVi%s,L;O"N+d^"9N'+L@R.A(!:heO.X47d+P!/eBP0^[?fY]:OhYqj;V$@bTjFN(K).JE'lFFZW`F&4lGai\uBU?UDITOLQ3"/H8j<EcLgA92M44VKh52@L0U+OlB_=VQi\f_/l1;rtA4FBo17k:Vp>ca&4Z-NMq0+(=!:*IU!3?Lc%2+SGfO`GmZ<?T&P%(CCg!#RLgU4P;4c/?+I*j>EITni(9dNf7p-+[%\QB*EL4_D]#KGnI=>kO^E^s[.TbuV*:n_V@QMC&6TnCMYV=]896Xl3?g#TBhU$[k,#e&dR^YU711@O>@530)iX>L*95X'lEmO.'e'?e-?:?23=jFj?e8AJqksR(W[HKr8hslC8I$EXRe4,s*W6d+((ep~>endstream
 endobj
-
-82 0 obj
-<</Filter/FlateDecode/Subtype/Type1C/Length 5738>>
-stream
-xœÍY	xe¶­¦»“ !	I:©„…!HBB€!‚€ìË°Ç‘]‹‚0*›¸³\˜ÁAAgDttÆ§8Oœ€žª¾•øî_	¨Ì|ÎÌûÞ÷ÞûUÕý×òÿ÷ž{Î¹ÕÍÕHs8!Å3æŽŸÝ±|üÄyÓÆÌVß$--œ³¬2_`µ/0ßMÁN
-výÆ×†Âa5ÇèP„†ir©Ç×6¥óÏ®;æŽÎÙ]³ëw]Ô®KZZý.ÓÞetÑ4­¬U`Y£ô¸þr{::¶MJj×¾I÷œf};%§tË+uvkÜ' uwa¯6]c\©-»dG$…”÷+nšš_ {„Gy"ó›÷nå‹MÓ´8m ÖV¤Åkƒµ\-A+×µ!Z’V¡µÓnÑ’µ¡ZŠ6Lk¯Uj½µÚ­Z­£6\+ÐRµZ_­“ÖOKÓ
-µÎŽÕZ‘–î¸W+Ö2k´þZ¦ƒ´-Ë±V+Õ²µZ­Lëª5ÑÚhÍ´Pí´¦5×Âµí}m®©y´(-ZshjºæÕ>Òb´Ú[Ú@	³ö©#Õ±¡Q›FœÎuÎs®ž®î¦î[Ý›ö6	x ðƒ  ;‚¾h¼¢ñ»Mš<×äÏMóšîn<&ør³ÍÞ
-éòhh`hyX`Øö°‹ÍKš¿Þü\x«ðW#´ˆáë"ŽG6œy_ä»ž
-ÏQ­£c£ó£§D§·Ð×ëÇ¼ÙÞñÞ'búÇlk×âX‹¾i¾m-'·¼ØŠZý¡õRŸ;ß¿ÖÊô/è³Ú"bÝ(5çzp†ˆ7ñr›‘®Sr\
-"D–•”¨õ±þ„ÚH¦!’§R—õç©©r¢õ,qÙçf"²á+\sÁEt‰]W”p<Q{Ä7Œ[›\êÜKyc<RÝ€+È]âÂ&y|¦šÒ\ûf›j#=2VÏˆtŸò_óÐ%™a{wˆÏ½rç|#9æjt *Ç+>wKç+QEˆ72?!ÙÊÄH²ùÜä™äæ–u±žkx}Ï…Ãˆ;‰™Þ“<íwÜj4~]ñ¹^Ü9ß?
-Ù‹ªHÿAÛ·Dûá‡ò%ŠŒÝ(râ¼™.3‚fp ‹F—â‰ó©¶DG‘9œ°Ÿ; 5Ï'/§—öáô5§s/¢º9GM9g¬G¦± y¡Üð£?7G‰EQÆAÂUB;äæy	wsYyëMôŽ¨jœ“Çfpúò)²'å>ÿYÉ-{,XBÉÉ^bOzßEA\c¦ÉðÈ¥·Ð¹ÁTOäL
-’%¿3YæYd9d?%f[™MGd9sŽoÆb!áBÅ~“øñ^@\CüÆðB£ d¹xÅca&aN*1‡0ŸjøVâÙÄ3ãy˜„Ežçþ¨
->×Ã(pÈÁdðoAÓ|¬Ê~Øj”½‚7¸œô1<š{s#F¼ƒx<Æ‘ÑœŒpÜ!ÿv†ú°ã ß9w(Nð™öëd…ïáÃdM'köð!#Ü^äù†EÚ‰Eoî~ÜEfcöt+Û£h|ñp–[`2y±G‚¹ƒð=ÃlÞC<ƒúqÌ„AU¤
-¹7¹%u“=<šØ©2v !c	“è“d€³Æe<Þ^|$ßçZ&™—ƒÛüO#yNDEùw
-æó¬]ÔŽ’×$¯ò¾öÇ×Î}ßŒ÷“'ùêd”óŒt™®¬½|¿·²¨²pTQmjÝÁ¬ûøOï¹åæoQ:Ynkz£äƒ¨&ccùAìµ
-ÉºSfïó§ºQŽ<á¹rŸà)pö8ê¸€gð7îª€£1Š$ný$~½þ?KÜÈ I ˆ«hÂñ~ˆ‘yU¨†©´Ol`(ÏUÁœLgÑâÀÛÉÓ­/ÜüŽñŠG‚ÂÊ‹	w]C±M…Nãb¹å}ìä|	®šÇiU5«åÿ‚ëÄËõUÝø“Uüj…“ŒÕfgûX¶Æs¬:®‹•Ê3·HmW ÷Âª½7@ 5e×î B{4±ëÚ{„Ž.ß|/¡XŸ¿vô}³ˆ%&AùcÙ½Xå=_å]ftxç|S—< Ú9_2ž¬ÿ¨&$°$S7£í©ÈÖxÀaOÅ+ûßƒtóst”šKßˆþÆ$$ttÕRr´Ð–P)ßtø–GáîÏë½»ü0}J¯¼¡…x:Ù}w.ºÔ+Ñ™›Á¥êqIÞb„È‰;„Ñ#P6ZG£Y¯URê”ÔƒÓH†Ó^ŸŠPî9VžoAfØ¸4¤žÈ1þr£.ñ´|²bUžÏHy
-¶7a	„.ºõž$(Çˆ¢{øaîÉÝø>Iû“ÄRžd„‘)Yµ–‰„¶ü‘é·à ¯Âp>mê…:òa#N&b¦/B¦y©ÙÚ½ˆT§ñ•¿Æ#$lgIoç<Ù¦B¶¢h\‚€Xa6ïazù¿™€úô•w¬œKhÂïè
-™Ùº¬Qo$,y¦^u=_o!Çeß®êFÊrÌ]rÛu¬4Cvµzí.•K9Vi?²Ù1ß_cƒH	C±]Æ¾E$BNœA!,Rþá ªM'ÂÍØ!Œë•,¤ÔŠÈ,ÑÕrj‡ïGGn-lé1D€ä¹×gè¿Vå4äš‰-ê'±x§=ó_ó?µSN™…ÁdôôÛt»¬¶ý¤”YÉ³S½³.ÎúfÒ×¼Ìl¯Ë€ºpCr}îžU’ãÜ‘"=äÿ½rƒƒ’ßGñÈ$<Gþ£jµTw”¸B
-wYw¤„¯	ýé{$—ø9áÛL¹ÆâX{}:6°î’ûuŒB!!ÁX·Í«»qÞ}Üvûp$¬uº¾ óBì³îšÌ!¸Íîé„^7MY7îÒ–cÔpØDn;‘{x' ßx5Ü˜}jxˆ½¨»g!ƒ]óýc‘îøÅÆ³BR}Ñ×iLå‘¸\»üìÇ[¤rEšûJ"çþÆöŠ.sÅ€,^åzõŸÎ}®T½},ËkM+uêš±GÌæq³øÎ‘â…DÆÐÃ„¥‚v#Ã#Å”r‚ ”ÀƒˆÞúÞ&Tîx¦š¸“<¬¥W°«ëö¿KjÜŒE˜Š*cCíí˜GÖósã²é•R²[óÒ’»&wõ®Ã“B6øü5×ãüŽæ;UÎw¢¤ØDmîéÃ}§÷ô(=Px´'ºòý:Æ“å3Þ2š/óXâ8ž>,orŸ‰EÞ;~?þýÊmÓuQ°^p7°<Í÷Füÿ@"ÍnBL¿ ˆ‹$¼Æg…Q>zíøQJg"ëßÐH×=JÏÜ)U4ß.¿Ë¦Ò~ª.Sjq±ÕY>÷Ä*‡:Àûv1 ÖJöl_vtñ)Bº<êÏ§ÑÏXìs»u®$^aGŠ]³/Múæzq=ëŒ©©œ™7‡=í½s½ºÿ7Y£üë¶èW„~hz#8ÿ¨>…›%d+¿÷÷(‰®tÛËèuT/Ã0.@€ÒØd B|9?EI±ÿ{ä¢z¤‡˜«P°Z*é8÷y“{ïí‚óµtt#|n^Øwîm¾†ÞUÜi5÷$nDjp`==&¢^—?#ÿ6NšÄ¥ÈšDâ¯Þ·œþ|w)hý@È5G®á~'¯Ç]N„GùóÜÚÆD›ïÌg…Ék?êÍ5®-©¬}ñ`çf—`| ñjÐþª
-{)|¨I	Z¬#‹~Ù5=©°ó/Û„€ÀŸÆpˆ8¡rDÔÇpˆÄð<½¿ÉË1Ä‹ w,ét¬q ö¯º0ïu²¯K¤Üµ±…ã½…hQˆ€q'­ÿ çÚ€Û=™¨CœE¦¬´?÷WÅ$+üµ
-¯?ô>"Þ5 Ý`–µ
-·û¹w›GeégÉèÌëÈKe±b¤‡órâKÄ_c$/ÀGâÕÿÓÌölFO43RA(ÿ¬oårµ²V7ÛæRàFJ›¯òˆËÅn"cÓy7‹¼*…Ý{Ã
-ï­·Â(pñNe§ëU:\TÚ¶ÓÛ	ãyYd5g9âíJ×ßT"O	.$¢+Dî^¨ÿè4s”(o|H™jGÞ„“¼/ÑSK¶¯|	©úÌ-C¶e‹vjG<T]Ú/%Ú²­«TŽKn¼Ù–eŸ´pû‘kÔÖ?Dérw‰åŒæò ëL¹®Hc¨Åvñ@ÛD~Æó·d= š ÚÇ¥É©ÅIÂ2:ÏÑb…Ä´õMc//Q+YÌ|{ëóT®†9ØC|è~=ø úÎùGK(¶}e8Ñ	§Y}ŸÂ@+‘øOŠŸ.Zeè,óË4÷ÝðÅMß}œ¬2'¡ö0ÂAqØu¹Xä4þDx…l°ßªÀ~™ø*n>•,L£?"ôÙS[U™Ì%.eO7î'çÞJ}¯Œ|‡;êïq(ÚÆa-Ýcjapv(É^ ”ó„nò…±”xµFbCaü"|.Ñ_·}R÷Ò1\½	Ø(µuÓ	ÕÞ‚¨Æ¦ñ³#[&.ìŸ ‹gpv%sÆè7§å´¤åðH. Î«†ð%ÉôG¬í8kT2Ð‰Oe9%sÄöæ­Ü×r¨¬©ïÜ	ŠœYWû‹_lÜ‹¯7îwIsãA½9™Œ“úuE«ïÜ©gÑÝ8ó#RïÀ<|RÏ
-R·ÐfÚ²Ö‹“Ö‡y>g˜ôîèHîU>6Søít
-tÏ(è.¥$°èöé$Š¸XRçïm¶CŽñf·BŽÓ|Îü½§6N¹o3N¦e¬¨7Ãý<ýÇŽF¼•Ìú<J<ïÑ±Wé]z·üÕ~THåC©˜Š=m;“¸YèásUK#a€™.Æ?^5	âÄñÝ
-éŒV»ðÃ_ræï8ùÏpŸ×U‹È¿‰÷_…˜®[9AHZ_†y<=ùEâÔ+1Së…ë+Ð]Qˆ¢J£àRdpj%Ë%Nûè.aÏa$„··q>´ÝÀ£»éÀ&3ÒšjF:3Fwz^[Õ#É¾/Ë÷%õ×–ÛÚû¾òM[’èXÙÈñ¹‡K€Bí ;ÑY¨‹|B÷ì¼­¬-y§¨`î'wš¯Ád¯Ôlµ»ó?‰]ŠÒš»û3N‰~[Âö|ã1&+Ôœ­ï!RŒ‰vßç·!Tb&!Ãa|‰îñÈpÊ~£Ý3í¤ý!dX²5’X¾±’Ô1g*Ç~ÃÎ±á»Žms§úp=ÕFšt®â¹­XH™áÆ$c®¸k¶µtžÀû;®Çïµ9Âîœ*±3O¡\ä¾‰UNó~Ñ¯«B"ÊÜ ÿÔzó/Žw
-·ã4^%E±Z(\%|
-ùGÖO%>"Òß©¶eÅº+Ó“¬©¢³û–ŸUÐJB*{ëOµ_Ö_G‰™2žSò+08Q4µÓHŽ+åÞ˜<IS.ðiÎ#Õõv*—ßµª¡÷š\ÿÿF_aÛ²ˆ&/ÂébWâ0ªÝXÿrn¡Í…´—¡`ú®„8‹j—Ö‰áÜÂéh.Båe‘­–™C¹Í8´Jþ’“HÉxx¯
-n¿FKpª¦qNÁ®/J8ûúR8QQ˜MØè/xÚ£ß>Šï.Ž~,î‰ØTW cÔ2Å„.®KœÊáÓÙ3‹[y…VÓá™‚p^îOÔ•?\Y—8™#gpôLŽó;ÑSÉKÔðPõ&c1ï±iSm}B\Š6÷ü·h3ðE«5°m8Íöˆàñ¿E¼!r·GÐÉØŠti:àA¬ÿi«µG‚ˆÁ¿½ðÜíˆÕUq×rÎ k…4æØMÆ2~]8hŒ"c¬zUùñ<‰„Z³hÔè2“tN'ê²”&¾œqŒ#%îb…zóm¤ô£-yšötîlõçIß&]WêhÁè[´"<KF
-?kø¬Cd½MüWþš¬wÉúŸðgÆ
-êfüÅÃeÔy„•KB]IŒç…ROZÚƒøÅç˜SµÉÅ‹N‰2{ÐJ¸Í8%}“°ë¹óç£v9qänÏY:qB|ÜÙ'ò)Ÿ”Mþ‰gm¦ú¿2‡V´á·_=Å‹AÁÇ|žë0öÖç2cœf‘/@÷ˆ/°æúÌ äØÕ\%ÔèÚnâ	ræˆ‹éôA7§SåÁçJ0÷H6É¨â¡"Ÿ’úÊûÉª"k*Ä|&–2Ç%î]È}&!d„
-ÏÎ†T›ü…ò,²ÂÈ
-áPž)'‰û@EœØ!Í	h&+ÒÆfŠEÄ©Eß;T´ñ©ô/ÊvËTr•yé&^3wú¯‹øî‰"5Ê_l÷(â¯¶àc\Äî=ƒB–TÀ",EºxñH.$ÞŠþê^ž4 ÐC—ÐL·4©ù.	Ü­åÖ>ý†¦Þ ÛŸ‹ê$þ,ÞBwx²A¤jÙ"…'ÿ‘ò¹þV%x7º«dþ(“jä4C%‡ÄŠIQ<H:èV\¾›¶èèpè+„’Â÷$î!#»‰V„µœïF	é¤ª[†„lº*Kl§Þù'qoâfÊ^vC3JÒsŠáèÄ¾8HÜƒ8æÜÄqéòÜ!^å­wí%oH—¸K,¶p0F÷Ê‹•¤ã9Xë‰0Éi£TV„ÒÉ¿žRmlÝV·Y¾Åc­’<ÍÍ[ì¸½"ëäâ[±TÇ…()ÊueõÏ&`‚z'…ø6Lä'(žÚM,«\NúËF¡é²“ÿ8eÔÎG¿yÇ]Ý{A~ Á§¢\A<˜£¹¥$Mõç!—‹ù.Uëº•œ‡‡íà¯œ"Áw©dBÄÉaœŠÒú:8&žMõò»Õ&I¿¾Q‚%²Ð+—ÃìÂ~´økõæèbò^á1Aq·&‹×ŸCÌ/“µ“¬ÃxŠ3pŸÔL®‹E‚b”¤/¡ÒT’‹¶íO\Æ­E}GùéSÒUDŒ†ç¦ß§æ Ÿ#tÎÿÌ¯TFœÏÝÆó½ù—ûE–BI_1xáÜ)TD}?kK±T™±ŠƒE`õûž{äùjzY”ö²ÉUª¸ÛÛîØ¬ÁqÆâŠGFa$™ÉrG©ƒºaêý¹žh±ÊÿÕ*	ûÈ uU¡È^”Q*¡)wšÍ$ü¯
-ÂÑ‹°JáßƒLÎ~†DÒÛøO´´_ðTIïÔ²‹¼B¬W§_à–H˜@ËuÎÎaœI<ˆx•€¹Þðws)©	­±oÐ>ñOƒ£Jy5‘Úpóxi»‚Ì!.1
-ìúV‰’¡}­Þ·dIä’‰Ûs`"wþßÿ-ÏÏ7Q 8Ïp#Gº…\Ê2AðÕ“:+Æ/I0ú‘qˆŸvïý||½°¢DK¸ãy¡‘±xÐ6õÑ}‚û…i-Çò8uFgJ½<ºQ¯æe(æ,l  GÌ!Êßq4H8¥h‰v
-ÃrÜB®Q¯¡úßuæb[jÿE)5_rý’Ìþÿ~Û;×ÿÃÏƒÌ&Ð´UgøèàÆÿ£š5Ú
-endstream
-endobj
-
-83 0 obj
-<</Filter/FlateDecode/Subtype/Type1C/Length 2856>>
-stream
-xœµVyTUõ>—{/38qðÜ<)â,Š©€$Î¢€ ’ ’9a\ÇÓ²¶eƒ9<M)5§ÊRÓrª—Ëá¥ØdšÏrÙ°2Ó¬ÌúÎ¹ûâzûð­¦?úã½uï¹wÿ¦³§o¿íP\ŠÃáˆÈ(™5áÎ³ÆMŸr¿5ÑÆh`4sržøªÔÏMáN
-w­ÖŒjŒìFiðYÃ?ŸT”X-$À£ßét4kÑÈÝ¼q“ÀˆÈè;¢b‚ZÆ6mèRCƒ›É&e˜’£Ü£WÚ*¹J;%O¹WÉW:*…Ê e„2P©¤*ƒ”ÁJšÒUIWº+C”%QÉR†*ÙÊÇŠCùT¹¨´²oâ(vìè°ÅÙÊ9Éùšóšëa×%wŠ{¬ûóÀ¢À½A=‚V/i²1ÔúJX‹°¢°Úð„poøºˆØˆÂˆQ—#tw?N"êäIëÇú·å“W3í_ûA‚)¾ƒNóª?A5ÂõàKµ©ä×ãÆ1s–Š34ŽWðrÿbF©'iç!ª•I•™™ô¢d8¶nGËÚ(Uˆâé´ò¤¬Â•ÜÓ¨*ÓZÆ=°R•íeœ€(9nMÅM.Z{•]õ‡2¹5Í‹CëúSIþªì–QôœµA¦£¨”8ÜU™*VÐfñ’&ò,[IG1BÌ“Õ
-ŽrãIßMõW3i~œ;Rw/©®0ÐÓ\ŠNäuëî;ÅÑ˜H˜j$&]€åÿSwÄ¥äæ·bTtÁ»‡¯„vW0Þ³…K6rÇµ‰Gù]-Rw¨®ðFÒ¯Ã×™Nf'urÑA¸›Ð‘Îw*áR{†tBˆ™·;ù´áùäávÄrâ¸ÓŒÐ¸?qö­²KÌtÕ”#Ñ<‹D‡üEºÙœ„D§±©\5‚á2	/sOæÉJ<‡¯ƒx’9/Rðr$ªœA}MèEX†vØƒ„Lú”›÷!~œÛðnÞBÁ¢òr½JË—IÈp>êORÅšëÆ·ëhóÐw93É“0	µ„	Û¸úðãÄ“)Ž¥-"mÒx€¤àÃ[STîA=!¦"¬„Ž×ð¡ç[3qk>Èþ¨ù
-†8})–ægõ@…
-Ú†WÑŒ“9ˆá2‰˜)Ú,ooG<÷ÅRB1}…ÈÃŸ¬%­½ÿK7Ï5ÞV¹7õBCÂ ÂÓˆÅN¬'¤Ð y%?Ã-ø WÛº?ãqyæ!Å!rŠîzØÿaÝØùe´¯½„”ÚitÑxÜìF[DîJŒyf±%ßŠ‘d™«y0Ïû²×Qc>â¬‰¶RlælBœ8î@"yöÑ[‹×.Ý†­bÙØ'Êˆ=Äj¿v/$múYAcÞª®05Ñ½Bl©®øRwÍ÷U7S0œ~55³©mPSºd¬0GÙFxä¬ïT9º™_ ³ ¦Û _j:;‚rÏ
-qçßŒîÉ¿pÁNÚ­qãí£÷¬þtíu„žEsBÚ?ðùÜ½M{lÍÒ5®™=æO%)çqÔtÎ.å—bQ0
-ic´›e{î«LÛÃ’9QÜ ^+Ñ€”h´h™|6p*ZwÀ,‰¯™° 	æ1Ä;ä²Ì¦ˆwši¾*Ï¡}XÏé4†×K¶àx(Ö¦ÎàŒ+ì@!yÒágw®ªD'mú’û—Ì¢.4uÏºp™IæØñ:¸ IÜ¤ÂwÃë@#d;aT´#h'~@Òdž Y ê»!EÀµÝ¦q·Šå®‚£®Ôçç-è‹@3S#¤@GñëÐøN±Ûiì¯®
-ðZY02|#½N£ZÆ*äê¾xÉ…è\Vmë®®@A«ÿ¼×‰£‘F˜m<qŽ"æ8ÚyžãŽ«9f‡ð?©ÉªQ-åÏðÏÏåFÃ8&‹{{Æ …ˆYˆBc¾&ÔÅÓüóó¸QÇfqÏ"¤-@Ë‡’g­æÚÎ_‘ªáà
-ß»p.[î?(	ŸLß¡é¡šjÒfr¼í	§Í§™'ŠÄÅéâÿvâ‡¸4‡!_tå
-ì à#]L¢Þ¶_Ç£	uc,}ÎÉÅ¼L¾Ü\Èl¬$Öw£Îõ™R.·¾±DçÌhL!Üåï{óý7ßólÎÚ”öZ_ÆrM^Á‡Æã°…ªÁ<#³WQjQº§ôtÙGþÝ
-34MxÅÿ†»žêƒ¯žŒŒ¯Åµ¿âž‰”ÌÑ…YóI»l°2i§g mCÿçikúqŽ†ø[n¹ö·ùh¡¿’u÷x¯Ãð¨æ@¯s¶¿ƒú|Õ¡Êc„î„ÈÏ¯a™§»Ý#þ©6®°ã¸ŽÅñžEßV]›}U3NãÂ’[FQ|
-wëù löÌ]n9øìÈ}h=±ca8B.c÷<ªpGvå.ÄC¨/šZVOá›­è³Þk8©»´äsw„óä#žÍßÿú›KàÏµ8Ö¨uãé2šøp=i3ê BÖµ—A]üï,¤’@——þ%çï°ú·Ivm9ºã¦¥Ù¹ýQ*ÃçÞ	Nc‡SFrm:."•SökÃc84ƒcIBÛ*!™Ö/ÛðÄãÐÓ¨ú,ÒÏ–û(L Ìßoâsä×‰wânî…­ÌKÌfê!A$¡T¸˜ÎçRq"·È÷ç>*¼ô”?=u×7h‹­èé°FpøÞ>_7všÕE­¢Õ^€çø{¿’g7]úâ#‡¯Z9zEYª[²:ž+ê£±—Ê¹-¼Äé·>™ÍA÷Žˆ#Ï\Êyjö3£9Q{uá®GöZuw¢é¾3VYUìÖ¥Ù)_kS¾-ªÈÝs›ñ¿–™³6â0e/Ö{ä‘†ª˜¯“ÿÒŽ×nR’³ïÓiöHÉ[H¡.±Cÿ­?]qDXø›'®ZÅTäÏVQMð"ì€à)OwUi’³œVñHé±´°ó.ùžÎ?_!Þ,hê„E„	ô‚Ÿ^»\›È%Ó9“Ûwã,Ù›Où?L=Î]zh89HÜ>k**÷¥d(6xŸ@{¼€Õu qÚU÷7áü’e©»­¸½3u‘×‘»ëv$®ÊÌ'´ŠVÒÊeLóŸ“ÄòÃDQÜˆ#<û°Ž¡¶csºvžú¼Mb3‡.²2‡zJ$6ŠDg‘h4–Üfïc„qÕ[o[t)="©~@5ï¬¬YY3êÁ”Fù••òß·Í)CÝõ*z9Dø÷Ç- êå4>.Sñ½EU9»±ô-iÑ–Íörì-f;'y	wmDs´ú	ù„Á„ð‹¹5†’¶³y$zñÄ{IúæÞ÷óSSy¼Ta0¦d¡_¡†.÷¡a~9·²šß¾±Â™œJ{~µœ* í^Ž<¾[ÂdØÉºÂâì`¢Bw-.‘„5¥Sˆgê¾O$ª˜)Æ$»ðY}„iÅÐ­¸œò™l‰ÎSVdÞ7î’’uâœæ‘¿¥ÙØØgÌâròñW=(”dþb.ÒXüß»ó”Ñ×7WîÎJûî¼MÎv‡ ŠŠ‘ìõ:t÷Yå©ú®iè6¤£å5èÒl†Ðùþ‘¨Ú5vûnN~-(V$È²‹¾Í-å$n\»Ô^nhVîÅ*ŽES%˜ìNÜ>©·š-ù*w&nD¬¥§pûí(°àî¾da«ƒ<{ð{(ì@²ÝU,ÆV¾Ï:uæ7::ÊÙß7éÖÔÿ­QGîšó;s~ÛÙžüO[!êî†¿Ó‡„Pkêl<&<ä?IVÃ
-endstream
-endobj
-
-84 0 obj
-<</Filter/FlateDecode/Length 466>>
-stream
-xœ]Ó=nÜ0à^§Ð–3¤¨]À`c7.I. ¥(C…µ‚¼.rû¼yãM‘âxæß~’xz~}yÝÖ{úqÜê¯vï—u›öqû<jë¯ímÝ:Ñ~^ëý«ño}ŸöîôümÚÿÙ[	mñþ}zo§Ÿÿøšz›ÛÇ>ÕvLÛ[ëžB(OËRº¶Íÿ_+®ËcªO´ jñ„¼XÅr²šŠ'Œœ<OÈ«¹xB­ŽÅ4X=OHÍê¥xBŽV§â	ùjõZ<!W«µxB¬ÎÅU+ž8ºOlgÁ³°`T¬Â*ô&
-¬Bo²ƒV¡7e«°
-½ƒí,°
-½ƒ+°
-½‰Á*ô&#¬Bï`|UÜËazGŽÂ*ôŽÜ
-Vq¯=+UèÍ$À*ôŽüU°
-½‹­ÅÃf0j)¬Jož­Âªô6ÛJaUz•£°ª¿_*¬J¯ž­ÂªôFî«ÒÍ‹)ÖNVaUzÕ¾…UéMÜ
-Võ÷k’Âªô6N†UéÜ
-Võ÷ËÉ°*½£MŽ°F¿¬°Fz›‰"¬Ñ¿g;7ÂéÏ¼{`7Å®Üã†õõó8Úvç½ä½³û¶níßÕÝo»­ê‘î/(bõš
-endstream
-endobj
-
-85 0 obj
-<</Type/Encoding/BaseEncoding/WinAnsiEncoding/Differences[1/R/o/d/r/i/g/space/N/c/k/l/e/D/E/S/A/O/L/F/U/T/C/K/P/f/p/s/n/a/u/oacute/v/m/aacute/hyphen/t/bad1686/six/semicolon/z 42/H/b/eacute/colon/B/y/I/iacute/h/x]>>
-endobj
-
-86 0 obj
-<</Filter/FlateDecode/Length 625>>
-stream
-xœ]ÔAnÛ0Ð½O¡˜3¤)¸I6Y´(Ú^@–©À‹È†ã,zûþÿ§n.~‰DŠoÆåöùõåu=ß‡í·ÛeþÑïÃr^O·þqù¼Í}8ö·óº1Nçùþ§Ò¿óûtÝlŸ¿L×Ÿ¿®}À}‰úëôÞ·ßE±X3_Nýã:Íý6­o}ó”R{Z–¶éëé¿Gã>V—Ç«Ö"iô†Ò[$Õ…en‘TËÒ"©XîZ$Õ‘em‘T+Ë±ERí,÷-’Fmuh‘Tw,§I£Ö[$•Ärn‘TO,O-’ª±ì-’êÌri‘äü®¡žf–°š¼ÎVÆ““o°š¼~d	«É›yHƒÕäÍ$¬&oÖÎ°š¼yÏV“7ó«É›õ!XM^§È`5y3;i°š¼™}6X™Ç!a5y‹v†ÕäÝQ–‚µKX]ÞÊS9­šï¨—auyGV—×9}‡Õc¾ì†ÃêòÒauy‹v†Õc¾ì•Ãê1_žÙauyg„î*(	tX]ÞÂÆ:­šoácT Ô!auyG~7Ãšåíìš­à)wF³lÅµ”‚—õÖ^ž
-CVRZô2¬YÞO…É(±±²‚§bP
->Ä_z¯àìU†5Ë;ê°æðrúÖ^ík–×„5Ë[ØXü‡P0_6?/ST`-ò.üÐ
-Ör è®‚µœ>öSð”óE³ˆxfYA©­`-áÕ1`-‡ß…µÈ»#û)(uHX‹¼£žÂZäíä£a
-Žáº³—¯/Þƒko˜?o·¾ÞuYê2ä%x^ûßûôz¹rÕ€l~ZaMû
-endstream
-endobj
-
-87 0 obj
-<</Type/Encoding/BaseEncoding/WinAnsiEncoding/Differences[1/r/o/d/i/g/f/n/t/e/v/at/m/a/l/period/c/space/bullet/bad1737/five/four/three/eight/one/two/bad1700/seven/nine/bad1704/A/P/colon/h/p/s/slash/k/G/H/u/b/L/I/D/F/S/x/aacute/y/C/eacute/comma/oacute/T/j/R/N/w/q/M/J/bad1686/E/six/bad1687/ntilde/O/zero/K/W/Q/U/parenright/Z/V/z/iacute/B]>>
-endobj
-
-88 0 obj
-<</Filter/FlateDecode/Length 361>>
-stream
-xœ]ÒMnƒ0à=§àÌc'R4›t“E«ªíˆG,ˆEoßùiºèâ!=l'|Ö4§óËy·ºy_çüÉ[]ÆiXù>?ÖÌõ…¯ãTa[cÞ~›=ó­_ªæôÚ/_ß×²‹÷·þÆÍÇ!Úô3yø¾ô™×~ºru c)Tñ4ü[Ú?q)Ï­H‘¤¶äX´îÈ©ÕÈqÐÚ‘"jä¸ÓšÈñ uO(¶z DÖÚ“ZÐz!¤Nk&¤ u D«Lˆ¶¹’þÊ]hd5k+š7%­bE÷*ÅŠîÕoF±¢{m³XÑ¼¬|+ºW¯ÅŠî½h+š7èå XÑ¼I(V4ogU¬hÞÒk+º×ÎŠÍˆbEó¦½V±¢yƒ~³ÜŸE~YE­X[óvz­X[óvÁæã9:*:sÏ«óc]yÚl0mðtàÆ‰ÿfw™=UKªè„½ÿ
-endstream
-endobj
-
-89 0 obj
-<</Type/Encoding/BaseEncoding/WinAnsiEncoding/Differences[1/F/o/r/m/a/c/i/oacute/n/space/u/t/d/e/s/l/w/b/y/g/iacute/f/k/A/p/P/uacute/q/E/x/I/R/S/T]>>
-endobj
-
-90 0 obj
-<</Type/Metadata/Subtype/XML/Length 1838>>
-stream
-<?xpacket begin='ï»¿' id='W5M0MpCehiHzreSzNTczkc9d'?>
-<?adobe-xap-filters esc="CRLF"?>
-<x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='XMP toolkit 2.9.1-13, framework 1.6'>
-<rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#' xmlns:iX='http://ns.adobe.com/iX/1.0/'>
-<rdf:Description rdf:about="" xmlns:pdf='http://ns.adobe.com/pdf/1.3/'><pdf:Producer>GPL Ghostscript 10.05.1</pdf:Producer>
-<pdf:Keywords>Full, Stack, Developer, Frontend, Backend, React, Next.js, TypeScript, REST, APIs, Supabase, PostgreSQL, OAuth</pdf:Keywords>
-</rdf:Description>
-<rdf:Description rdf:about="" xmlns:xmp='http://ns.adobe.com/xap/1.0/'><xmp:ModifyDate>2026-11-20T06:12:25Z</xmp:ModifyDate>
-<xmp:CreateDate>2026-11-20T06:12:25Z</xmp:CreateDate>
-<xmp:MetadataDate>2026-11-20T06:12:25Z</xmp:MetadataDate>
-<xmp:CreatorTool>Writer</xmp:CreatorTool></rdf:Description>
-<rdf:Description rdf:about="" xmlns:xmpMM='http://ns.adobe.com/xap/1.0/mm/' xmpMM:DocumentID='uuid:e7bf95bf-1cc5-11fd-0000-c18838951cee'/>
-<rdf:Description rdf:about="" xmlns:xmpMM='http://ns.adobe.com/xap/1.0/mm/' xmpMM:RenditionClass='default'/>
-<rdf:Description rdf:about="" xmlns:xmpMM='http://ns.adobe.com/xap/1.0/mm/' xmpMM:VersionID='1'/>
-<rdf:Description rdf:about="" xmlns:dc='http://purl.org/dc/elements/1.1/' dc:format='application/pdf'><dc:title><rdf:Alt><rdf:li xml:lang='x-default'>Curriculum Vitae - Rodrigo Nickler</rdf:li></rdf:Alt></dc:title><dc:creator><rdf:Seq><rdf:li>Rodrigo Nickler</rdf:li></rdf:Seq></dc:creator><dc:description><rdf:Alt><rdf:li xml:lang='x-default'>CV ATS - tipografÃ­a Inter inspirada en system-ui</rdf:li></rdf:Alt></dc:description></rdf:Description>
-</rdf:RDF>
-</x:xmpmeta>
-                                                                        
-                                                                        
-<?xpacket end='w'?>
-endstream
-endobj
-
-91 0 obj
-<</Type/EmbeddedFile/Subtype/application#2Fc2pa/Length 10709/Filter/FlateDecode>>
-stream
-xœízy8Ôï×ÿÌ»l!TK”e¼gŸ±•¦,Ù³†hÌF¶[©D)E$!KJ«RŠ¥B¢¨TŠÒŽ„BJñ»ßcêÓgùþ¾Ïó\Ïs=ÏÎu¹fÎý>÷¹Ï9÷9¯sßoƒ@x½ˆòA *à“ÅÄ‡22é8â$‚zx£ o ðªáK™ÏHýY*",Ø –4 3™"BÓc³|izD_CÈz¾,_ƒH€˜l2¬Eü4_ÝÒuŒð¿-Še„‡³Ã¸œàp 'ZÅŸ OXÞ"¯Þe‘w\\»st33Ã	ˆy>¾,'ˆáÇÖôÓ‰
-„5DùpX>F` ÅaqýÕ(8²ÆŸÍñóçò™H;jEH´±„0`Ãõå«‡³Õ0@Wp¸±š?—j ¯…"`CÂüôñÁ«©™ˆ…2¸þ–±š	¢b)D†€£`	4„#c)
-O<ŽˆŸÓh8žDÀR©D‘JÂ¨4ž añT<HÆa)T*‘±d*CÄS±2G£b©4† >ñï1O (d,ž€Ãà¨DÀS1",‹ÁQ K"+pX‘
-°$™Ž§€Õ!XL#+HX"	ƒÆâixžH›ùÀÑg†q|)XÖ‚ã+%ñ¡Ñg¥ðmøiày6âù6ù>é3>‘g\$Ñø.03!ø~ˆhÀ^ÈHüâù!%`fB<r"„ã=§èK$â1$ †œ$P€õT2†D<Ž‚!BD,	ÔðXˆB£	@™‚!á	`ˆ<,æ 3	°d*o¹™O}fœÀ—#òçafÔùj©üeÈô™eÉ|3H|³@txf0¿'Â»ðÈÝ†H@˜@8ˆDà&™N¤’Üë‚Ä"ÒÀ²pÂPñX2ðžHƒ@^ŒãðÖD	K‚ˆCD0‡ãð¦‚]ÀÁöQ±$ˆö¢çÄŒ¼õÏ¨pÀ¼žBá¹ósO!aq4ø1K&«(,hãK–J XÀf‘Ax@þ`A¢ 3ˆà˜ƒ7D‘>‰@Ÿ‰:ðšëŸñÚ‚w‰+ägÑz&›À‚"–HÃ¹¨`œJ²þ)Ç‹?o=OP!3Ï]øòÖÑçnƒ'óV aÉ4O&añ Ø(ðlÞŒ'`™·adPpIÂiJ’ <µârD‘O‚ð`wÂ‡5çí
-Áš Æ!‘}BÇÃ5
-–·¹d0Nƒ7æ‰°u¿ñ,…Fu! #AØ¬ñ )!2ˆ	d€<™v xð‡ùé@j^¸ÿà)`}ŠËŒ³8þ'Dš)âïˆt<DÃâyAšðD,8çÞG°Ox~Ôh4šÊ ?Ç."<`æ	À?`lHf2	ÞØ%x×À²`ÄÎN m .À"‹`÷pàÎrù'vÂ8ÒfäñÖ ã€u@X6xÂKb Á`ˆÁÑ@ö¨¼0àš¿xÂÀK?ÒL:ÒñxxXDäÁ(œ¬8 )¼Õ€ÌƒÖƒ‚ (6ž †3 åˆ0PB À&ÿâA‰ ˆÏˆ[ÿÄz8ƒ©$²$Œ³¿Æ¢ lÎ=Äãöžï,bp˜J Y•à9ˆ	@„§Ã1"ÜM,‡çåÏG¸„y>ãg|¶àG à	®@X-	8	:à‰ èˆ Þ	x Þ2$`.Ã>d€_8T¸SU(0Z/@“! 'q`+àç4Ðà²!<$˜á · P€Õ¼D¢ÒáŒ âÉ3±øEzx;ÃËpü<ØJ*…âªxE³†y2À7¬C¡Ð‰ ãÈ "¼Š‚çÏ¸E Ãò„ßxÐh.3î’øŸxw›‡ð|ÿptœ’pxñ8P‚T Sqp
-‚…áx$ðãT(uˆùãp àæK$Ã€Ê+YæA©À)‚`@9K€»3X€•5ÎÊîƒä"‚Åñº"w<Qp|ž
-W¨8¸åÃò$’5‘
-n ³xóÜ ÂÀú•
-·A€\ð>8€‚ù‹Ûî?I>æ5}p‚ÏB&bRåO'=Ÿ°8é1yÇ<l$>¾ÂBE~üÁø£¾3ßy¢Ì06ƒËfmdqü8\F cHD“íÊŽ6ãŸÉ˜‘XN(—É;”³£Â™!,v¸>_>œ'ÏòúÜ0'˜Í2ô	ãpýƒ8L6‹Ã
-ñåF1ÂØ¦~ì`n+˜Äôåê‘õ¸zAœ`Ž_$;,¶ç÷AV”?;8z> v²§‡‡œ ²o€iBEtcšÎ¸dÌŒ`±Y£ÀÙ£üè,ù×Ññg„ûcY.|Gpa™’ v4PÎ‹O;œËã*Åžñdûqý•¼^ò¬†Uûb‚Á_ Ãdúù†û3ð$2Vé†éøÚªD#t¿gs?[¢b9Õ|‡{Ê§oBçÝ¶Û{(é3”ÁZŽ@ Rø6jÍœÕ™·‘ÈàÍìÊ6ñX 'ØÌd[®ŒÖ
-5àpXT_<›FòaèÑ¨l¶‘Jƒô|H¶ÓcRØD6h¡\ž.o}vƒæÍ	ö)æyäG÷gpÍíXðI¿ˆ­ÎôUçyjü—[ƒþ¯Kßß“acWA\ú…RÛk•Ék©ŠÜËZQ÷È¨F6YæÕÈ†ðP6ÓefwÙ ¿±'œãÌàF„±£m~[ˆ§Yÿ?uç™1æ—º0~{ÿaîöÿ~‡f4jÿ;”_ïFq#/ù±ÍæØê—F·¿¦<}lµäÄÐ0WÐ-ÔœÑ»ôßéý•¸|µ…?ú¹K½TÚeÞŽõ—	<?-«•iµaWVSZÖn”¯þ{Ó€Ëá²9¼»6”åû[Ò"öÔ?žù—Æ_bö"p&v$®_„¤j(ª&¬L†¡À…’/ùÞ'šúI0÷qåV84GHT;É"éË$R\­Æ©B‹„œÑŠŽŽÖXfH†Ž·7ÅXÒM1kà3ž„S„`1	) ‚¡‡„…†€ÔÀ‰C¢ð¡¹(gGHeÞp’#¼$‘pÉ°Àx,Ñ2ÿ“8N	š7£UÚ.”lj‰±¥‡èb¬­é¸…Ðü›äøxÐ…qd‡Er˜l(©ö»HA„@R
-ÆÅP	H$"ïJ€œµê`|Ê%…öZ/7Û¹a…‡žsä6Æ¾QU¿¿¨ˆ”k],»Úh(X§î-ëì£D+Ž†;ón¤Ø¾röÓX¤ÑžÞ©k‚„¨2­CŒÁE)æÎìù­6¹Êu·dVžt‚(f•Â?rbVŠ‡»:0ebÊvŸvÓ»élOIvÃÜ[‹a÷‰±GÓ­^¹}]P»)½6âÁ¿
-×9'r‚ H÷‘3#5 Ãñ"z¡×*z¾mz±@ÜH™G{ùÀÔn¥!…+(¢™§Xz‡šwæL,¨ÃÞ{ÇŒËRÎ‰) d‹IÍÍºÙLÁ¾•‡I*§«DŽ;.ÌõoS¡Ý²üŒ@"Å	H?&$B¹p.9FAÞf/TGƒ-“£K›?;˜V–¼Ù&\qaë›GK´¡!!¤  0‰fBˆö“‡PIz?{PWo&Ãá”Ñç§Žœ:z–zkpX&;Òø5™¤ÈŸÂýÓ\^,Ä ¥!I`ª˜€Fnï…DBKá‹Ñjæ§ô¯oˆ¢ÐBXT­€–ûœ'mó`NK^Ø„™X¤¢yÉ|;.$	?–‚C€@	ÕCJB¢?' [T@"üñÖ”Ð€p4&"è‘˜,Š¸ëÒô¾lü|pàbMaý_ŠJ …D$P²RóG¾*s¯<<æ¡BóT¾«ãËYÞ:ö½#ÌåùíÌ%ý¾Š=+èÆ‚Ñþ*K”RÎT|Üö}ß‘Zéý.0.xÀ#ö ôn®vE¥À­Ðœ©)Œèi’ÙÃ‘TËUqWÒ97¢ÝåóB:ÇÎ2¨Y)»((OÜ2jZB8¨tX#dlyN¾¥1ÉMFøÎ³ùØ¾[Â´J‚'¦Kö#Â•à„]²zñR»ôXlÇ·Ý~ØMïí£iW¶t%oÝ§¾/}ÌÇ-çÍõÒð¤ü›7ö)z²6ïÿ(EÑÌŽva½YÑ.½%Y³C! $H‰µãñ´ZÖ`ÕPù=OeÁÄ-þëHVçor,b„Þúï-¸ÁÈ6°ž¨×ˆysÌÿÅÒÎ}X=S	V„´‹wÆK…¹»PÊF—êß}¾I©ë?ïè§·-»“3ÞËl–×Óˆ—6V½ÅÒ_W|ÈãäÒ’æý½_6¼AOzØké&¬Ãuû”ÆâžY7–è†Aöq®B	/ßŸ½p\d[ÙZâYé°!í¼³Ñ§_>8V4êXRªM)´=õýÎV·ÃZA«z/jç¢¯
-B®…8,Ûü²IÚéiaº‚]­){J_ól~¥Í«a}å÷c×v½¼?un©Î×ƒg%Ä…v>F ‘µ—dSÖ
-9B	BvPš2ÅrZ:Ì¦;mô':„ŽæzáÎöüŽípš jxÐ·ðOp¼Æü…„p1 –ÿ³˜³ “©8
-˜.D€ã³ÿ­øŸ€ú;,£`XFX%Ñbp±µ2·Ea©KeÌq•‰ã_§…5Ëž«|F@Û´‹¡‚5YsU…ëP»ýaSÂ¥úÉoRïµJv¿Ÿòù,±~DÀÛBùv8r[xæk%Ûà;¶›H=n2½æ=ëP0§G~n¡”s¤˜vt­­×[qóƒŸ"V<Š4¾´í¨Ú³Aá[!‹„™¥v:4V\Þô)ã«ºÖÃ8”¬}Ä®Ðÿ¾w5‰Kbsµû—ž¨×ŸjŽ”Q2s>§Ïìß’?*nåÑå=ËÉž+w9mpµ˜®–	9ú°ïu•G±kÚ8u‹6«ac:î"ó,­6{"Í„²¹^AßÞW»E_X¸.¶2b~¦Ñ¡(ÕÍ/®èjmëD7õœ=xá’CVWúá†òjûS—ŽZd®ÓK°óyóBû§`~.úaU¢«½ÚKRDÒNä–xÙ×¥Ö÷šÑ>—o´ß©å¿ÿ«}reéqkaï£ûKß­¾µÓi­Æu¿ò aQÒÓ+mŠ•f%/Äwwõ?Ð¶^¡CZöÆ—k=Já1Î/B/õßiœŠ\bë+ÆIÖ“l0+Ò~½-õl®«™ž›¢ÏÃÛ¥ß¶N\ÂPh!­+È(.g—êe¿û¾õŠÅèÉÂß3Ê¶õ·UOæ<\Qÿ51}‡t‹Ócƒ‰î¥l™˜Ûôü¬ÊnYªCíû7ÿlKš¼.û«-‰@Bà$ÈŸq)ô_ë ÿØÕþe“ù½~×^a÷í3c8ÜõCmÆ¹-›¡èßúa ðlj+~ëšäÿP×„«[.7=Pë¼öù]¥üÍdH*‹¬··LÆÙwzó69ˆ.c-gT®jÇŸ)9vÏ¦ØD.ãu†ŒçáëÔÒà·'…—‹s?°}—Œ‹”sŠª[ýX«ßÕrUÑ…Á§4oêv9Wý0·E¿Ø}˜²ý×ð¦9c(È4ìèÓutÇæ,Û7_ ž—vcÛËÜv¾õF‡©m¸+~•†<%”šQšv\*r­I/:}ìË“I3ÁSÁÁ’Í
-.èkx—ØvM<ø~çI±Ñ‰¨UóÅ®}Í®¢µÜ)ÜX¯ »ñþëñÅ/Tƒ:åŸ¿vÜ²zË¼½^õW$JFÅ¨Æojü²`áá½—Êw­pÉKÛ`ª-9µ!w÷Gåâ%w½?÷Ýc©t~¼žb¥8~w¬ìº– MåþBÊâCoÄ=­i¤l®½ˆÔósÖ×pa÷Æ7+6A—JÊ#L<Ô·Þw:fPÕxGrAþa iS|ä6ý)×.Î„„É²!§4äîÍfÌüo‹olÓMÔwI=Þ¢ñ(ÐKc³ÁÕn†Š2œ¹i¡ÜéÝÁšÕ§V5:
-fåšWÜ2;å5ö=y·’1IêMl@&»âÔ@Õô•Ê‡W›—·}×OAm‘ÿX–+as£¹9†7Nû¢IŸRÛ½ið«——Ÿ·ƒœÇS—Éöµ…—{r|E/µ'a¿	oÙšsx¥o,yÇøX±¸ 8…sñ…n8×)dÜ™‘ŒÀµr»¡¹¿RFU †¸($''Óú$$[ ÀÅïçKŠJ#ÑÑèH–üYu¨Ü_f¡1PÿCÅ-ºÊD£)nkèð±Ô˜HÑÂ6”ÕÛE*sî¢DÙ^±ý!bÒYŠ
-ðÛAdüjOÄ“ˆà ‡D¢D”É±‹2\v¬/HöMrÜY¼ø’ñÔl	~WêžÕB—ë¦Ö¿B.Ûxù¯róŸï|FDE7Å)@r0#,1Ç‘Œ1·tN83äÿwá€ÄàGâNŽ¦8hÁLK”ç‚AŒexx'Ø4àŸôP"O†›*¢@4>EüOÇoÆR¿gÍf€("‹þ~-Jƒ¯E»Àµ(Ñûæ™?†hiŒ>Î@ßž–\ÊÐž,Lnõ.-:˜'™¢¿{Ó¢šsYûŒE8'\ËÚK?“Ây¿ï©îJüöR±Ö¨7¤÷KYS•/öæ½Ca
-—4ºKSúÔ¾ˆÚÌ¹˜^=ao¾¤àâ0gÑð¹K7­’’“#­øú„³fÞjå“ÿ©½Ë	Y˜ùV2’f²žÆGå’*­VùR‹lm´ng^‰¸c»3à·#/ˆÔðžsc«çÙ©…Ÿ‰g"ö?7K:¬-ë%Ù)µà^wó·9M6Í‰îŠ–º¯©áÊë×TZ¼õùò¥ÇÝ'Ú0WÖuÞð$I³>	¨Ë8.óÙË”Yªó yƒhüª5ï•]ÝÍÖu­‹Ì]#í¿ÝáhvbÄþ°lçéÇ¯è>ç9~Z¦57Ó>ël·|ß«§H”¬¦	—ù]½˜©Ò„*¿ºÊ¯5™|ÀÛÙJH÷LÙ`É¨FY”€Éö],‡´ý©´,«sÆg¿¡š(¦×Î#bÇ˜3ý/ŠüË•ì¯·^×ƒyxç¶;‘ßZÜQ-§„¢]q›o&µ.}r}û!‡è?u²OrÃçç9«Ów<»~/,Î¸²ôoý¤fRÃÎ´¾¾&»/‹‘Þƒ9dA’µ»aæ²õ¸É²K%ê_µ-L^8ä-Zµ<úZõvÛûæÃZYþÏmÚ>/èˆ95ÔmQ×²±ìµ"oC[SF?šï>Ùòa:u«\¯Ùãýos+U^Í¦Ñ[¨´Wkç{û¾¯G„¾.=µ7i¾v1Eõ«áóÍžN­´­¶Ý¥s×Æ…7·G•í<ñ£â|b@p]²v[NaÎ©¢üa	ÊMÓáàÓ5±!*~Í‘ïŽMž™ïµ{ßË"1FØùs·ä—¼_lš¶C9øZñZÁž©¼5öÊC;{zY­Î_U1Ï/-:¢Ü~…hvjµšÝ;ù¨îUêÝ½ë¸¥i7ª¶Æ „N]t}píÃÝ…B½ž›Ù–ç”lNmÔZn{ìbEÚÝØ†‹ôã‘÷½ æÇÒygIK¸¬Sî¤Wú&¶bŒNÈ†~xÚ{KµÊÄ@£ä
-EìeYÝmWxTà§iä7!Y¹XÓåë~M­+K(Ap+@>_>ò¡÷ oßº)~³Ké\Íˆ­LfIÒ_‘/ú\æƒ«1\dþ½Âüö¥ð8ÞÀ/àû_Eå)5ª^6Š×2ª{ŒX¾[×æIß?	k¡G_lÀÐžgO±E,žR’ðÛ÷Þ[]Pÿ™XPŸÝªs¤d´%ö‰”fÏÖf›¢!¦Çþ·ãkK;ßl¿>¡ê¸K¶®wÏŽÏ.}äxë•R'Öâ4ÝU´ïÀ'ó¯«vÉ¯¿üå¬¾WÉvuç1ïžÍcºq+1è;3ãûýÐêÕï#ßØúZ~ŸP¬Ê™w¹4êôÐeêªÚ„‘RËe¢Z¦×ÍÓ[~¿g·Q½bçr9ÓC-–énAlXó=ÿ¶ýeQóUò½‚êÎßÎÛ…8egŽn¹2áß«¶`Ó³]ûé»å/aeéç}ÔÞÖØ‹ª;Únó¾rî®¦ñM„}ÿ§'ÖàÃð|lhôÉ#Á¯âŠÞŸ)Ÿ,-ölñ?µò)õé‘»Á9èÖÎÉOx£ü’«æ~ù`/59Õ‰ÆiVß»aÃx¹âiYƒN°·ŽÒü·/Ïíñ\Ùº¨>|KZQßÕ „šÅìDˆ3(?›¡˜ÿÐÑîÌÑÿ_!à?Üïèv}y‘y¤NéÛàÒýY{³š.?yýO'êôÏžÀV×ÙBQ(ìì³0‘1Ã©MÆ·zõÇ·¶¼_äº\ÑÖúÐÉ=‘ÛýtC§õÄí{k	÷¨žêÉ+5&wöŽgiÕZ{û­›&Âu|Ø,ó`9bw=q~îV“Ô¹¢…[sÈ½÷.ØÓË_8_;Ð´víjnÏºÆUn‡/ƒN>3¯yˆÕ­¢*2ucÜ/w;Ÿ1^ñ<YàîˆÿT8âûåÔÁýõïü¦žû\b&sÁaÁ6Ù»{Ê¼_)6U.¿uõÕ×N«÷XëÞ°®[Õ{Eµ7zäËßÝüãÀwH+‡®IÖè)™aÒ‘ñÚ­:’Ýå9ÆöÝöY¬½A§$Â,2DGÝ;8²Êî<ëm6°ýÒ	Æ¢šG	g'âB®¿âÈCoƒbV¦ëeë•=#^«-Ñ¶x·³©‡*Q– Ü~•h:R®bÕ³Çn|¿Ò3ïßFÞ¶?º}üãÅ#ãªÑKã‡_…ºE!¥“ŽXÜnö¾ëz@dó	ÙÕR«jÙç’°q5k­lÓ]|”øâûðÃ&Æ¾9ô½sòFT×	Mv>V§­÷^¸qÎ7ü‚¸Ì•vˆ7Ü/mw†%; wªˆ\}P¡C
-’N?j¸! ïÊzCáÜÈëiÛ,»^X`b/ðÈúe
-#ohàîÍ†åÁ¡›¨ ßnã#ð\{ÃÀ”Ôa‚nÚ»½“[>Ìÿ¿ŠÀ¤¿"0ÉýÑ¶÷ög<½¯CîÊ™ü^åÓ¥.óŸ<! Ý;+f,ý²œžÆD]½rÙúÚk9­19Ïs¦È9×²Ž.{­›w¥¤Ä>ü‚Øõ¯ÊŸoXêG_íøPónÙèáve©OŒ"Ý”Å·„dæ}],ÛqK4å†©¬ä”¦Êý Rë‡jÒúå¥;jÇ?îËÑ~œ·IzCÀìæç7ržKo&©]ÛµÀ¿u€šÂ>ËC>I^khPè ¿¸ÙânÚ>ìãplaT«bH<ãó²ºà÷óÏ!¿Þ€ŸœŠ*õ:ìÙÝÛg½—=­ßbÚ¶çx[‘ÞfÞÒÉR¸°TúõE¬Áe'÷0×Ï¥[T†Þ2u³›$-D-á¹ÃbEwº3Ž§Õ¯&ìÀœª\X…øh`F(ÊÿPÖ'„ó½èRž’Q°5SRJµÍtÂkxo_kUýCÂºè{÷´pwí¡°ð…*]×ë3îžy&ÅÚ9>)b›9f24®{(
-+>.ô,ûRž¨€ÁQeÑÆ4o÷¾­sDu*TvmŸþä!o¤+-P¶¿(Ïôòÿö92ÊJuçê»ìÖ_ý¸ôäàÎ==—¤îI.^,Ç\õXðûfFZ ™“¡¢gó¹„²íMçÕ—-8¢ìñ±è‘S…¶ãÙêO};˜ÿ!1%ìó¦åÍ
-—v¸™{Œh0hEÖ=o•ª}Ê¯ó°Öm™_ˆõðüüÿôÿäÿ¤w›ˆß/‘ý)1Õ”´°Ó#qá±ÎÚÊcë$ÖY¶T.mÕË«tû:œ˜bl4ò0`ÑEí"çôa¿øC^N“9fq¯PÇzIkÉ®=C	Î[_nQÒü¾}ZµôÚéž§ó3N)µÞƒ"2òÚNú	Ì¡)cã¸Ïƒ†·ÎÔïë·7ÝM5|óÂä£þS–ÙK¦ÖgÕ¥vÕ‹qF©Š]¹«O<tb{lhwÛZo¹s`ÀÊ;]ÂðÀ£œ¤ñÂµmæÃÔÓç¶	pYíõkÏo^²¡W’sp¥(±dž¡ÖôÙ£Òù_Ø-£ýUW´­|™}^ÌÂÿ£ó	Õ’õiS·;·´oNÂäJ~.¾w«k9¶)^PÜÓ§TûÚ¤Ë;Åá½2eÞ<½:ev‡YÊ1ê++aÕxÕíÑS9×öªêþQ™GkªCw'åMbëÄÆ;œuÔWèÐ=?&0–ÝÝ8xîËÁ¾×-×¾ŸŽº|éæšu_J¹T¹þ¶†­é¬\‘ŠÄž;Y?RÎYUÐ·tôIú¡ôDïÈUÄÇú‹æ.ê±òû%m¥üR0›}D®5{9ŒÝrPwÚY+‡1‹©=€:ß„Y’—¹+YÓYÐwÍâ¶'VWJÝåú®ëž9"Þà¹âsá˜+fcª˜{þª¯«b„CUz*(Y{Ý~¬ªsZœº]ÀXê‰&Aýž[Ô±J\‚€?@zœnñÿ«gÕýŽã··-	ÈÅò¯<ÀÍùÓ;Hÿghœ“ÊÞ+¸_éÅÑ#)FŸßX/Þd±’Î<iFí	»rr­'ÿð7(}\üM(þ:_Å× 1WíªÊ÷YÇ“ý’ƒ‡L{ƒ¦ÐOÔ„óê<ÒWß+º±ÞLmÚvtËÿÑ¸ýVìèdœe´+ÚÀuáŽË7ûŒ÷6 ZÎúxyß{Õy¬ÜÌ°•lƒõ<]sÿÉN™£NïžÈ“KŒ„]´h2IJÄ³§Ö÷]e>pž(+%{q`÷$úr\½AÓ¾ÕvÚgzL%•YèÂ¦t³üvÓ±P§I!ÍäP×üa—;¤V;NJÎÈ¡×Ë´kûÐ¾ÔÍ†Ú^%å á]17ÛØïÚI×¾š&oè<H¿¼IÁ6IêÖ¼#¿01Û”ñéñ›eÑØûTuÎu¨R1Çªïíã¶LþÐûöJqU±UÍÐ*ýóÑEûm|îž¼wL°ôsïÒã½´§ç«WûtmJ£qËXæ÷Õ£&–ºõù¯-?'?ÿžn½qÇóxãeUN¿Ñû~$ªù‰Õ®›…‘+÷xRT4°=|D(2lßÔ)Ë ÑCÞ“éJâ²ÓUæ­/«?g(7!8þI£¾ÃïNÕÕø]”ûãÆo=P+D¤ÛJ”x®Ý:Y±¯ÇcÎ¢¹îŠì@sß;ùr¨sökØa.ŒÀðBøÅ8ü-~­ð#(Aø¾¤µððµ‰÷VÞkt$:A¸
-U@ñ}E ñ‘Aw„
-ü<eêïD­}ä¼b{yç°8éü|›H$R‰;ŸÅgB– ýu$PÊ`ãåž'P½Î¿@kF"ÞöŠ)ýó?þþËˆ8ÄßÖ(ù5D‡4÷Bø§ó*Ø.„æÉà`<Z¡:ÿSí—
--‹–Æ.C³+m}~:/$"Ÿ]üOoc2oÕùæõVÊûXôíÑqKéxbÞÝc€èIÚT² &ÃòÀUÿ÷á¥>ŒÌOm(zžÿª¦‘Èx[aózVmÍŠQƒ¹ÎWK-LVd½ô>vD¹8[~°e$¤~Sä`¾ûB«EŸ=ÙÑ{èœË…cÛsNþ(=¶wâq5qûü—‹¿eZœ¥4m˜þ¸ÀáÚ£ZaÝŽòÝŒE_–	 Æ™jé
-&•-‘úaÕz—FtZ§CÆ·_è=Ã–­ýÒUbhrõ˜½šYD*¹ü FîúâMÆu‡´í]¯ËÝPªÓ¹Bã
-¹8‰0ïa±{·f¼l/_ŸÖ#’9mðM~õî´ÅkÄÍºîC‹ ý#õ[çb‹FŸÊéîo)©Hü¸nkü¤¼šNsðºÕ"‘ÝúøºÞ½s.^–üÒz?dZ§æ•â6+)ãÓ‡k®u‚XGS]{_½y²‡R¬Ý´ë q®Ù¥oÃµŸ¼Êëùà²\wY]éúôR³Ò¼Ìõ	Gžè¾TNzpÿ´DJâZÇ	‚8pÐKA§áÿ†F"ô¸Ô¶ªã]ªc+åî-_ù?þ"âp8*„çý†æ‹s‡lþŒ¾2ÔŒV‘ŸZq:¼ÿš[ÔþÉ;º£=f;<4$˜Åû·ïLnhi¥MÛê»„¹Ê1ŒÝFsBžÄŠ^ÑRÜgYí¤¾S-wúr ¢ÒÒ GlñÍÉÉ–
-/J~l«y[&³rYÎg‰´fÓòŽ#×3“i×õúÛæŠßÖ(Œ=±‹ðiru’ä-ýXƒÂwu{’Îsk…Ýw¯Ò>£Y¡w‹~'ûYj÷cËó‰eR›ò­:)ñg…ÚòZ»ëU³«æ¿ õg+9aÛ–"“O’;§˜\›\áó*øˆeòÊÄöâ˜ýv8b{M‡°¥»·e¾}ÜÞR}3nè‰9M~J•+ÞÈmä"ÈV.Ü+cs®o][7§³ålønío¨0ÚÈÍ}ìA³ÉÜQ/EÐ°œ.[íG×97UÚ)êX_·iTÒ\{àSÁ‡¬õê»§Ç‹H¶£|Ö}q[|b(©yqéÃ—ÉÎãU_¶ßv8±øÖŠ·îkå•7®ô–AÝ»kà´ã.±ÇQºí˜æë9'ÏÄí°GN´_x$[¥$»væÐ¿ŠOüÏþŽGê D£@šþÃÑßÎÙÿ„º>–ÇýÓ±úæ=…ucfEß‘¦~I¶Ï½(¢,ÿ[Æ§XÌ¬´¸$“*MŒ+Š¶í[ž×â®~¡4GdÐzÈêæ§¬/"ö]žýšyVÅÕ0R†ÙB·Íý»„&-}ËŽ´ÍËÓoç^8¸¤lØbT0,ÓQ¯÷(€QƒÙÙmp8Â$¥åÄŽ—ûÞ9÷PqLµÐ‰»üîÍU_¾ßt<éÓ/_5®*–}Ðn›âtÈSå´ã§ñlûðÂñÔzì°˜HÛàü·/‹Ãß:`©éIñ~µ­¹©²·÷•qÒ–58þe`Gç¥ÒâåBã'.Aöœ9Ju™˜o1P6hºpKõ–ïþñ“Nfhè+¿Þ¤~Asý˜ktf<âÅÆ(Mˆ’ºnb»KÄŠº7›;O:óvÂ§ÿ\÷"a’§òº>F­Ë¯õ(#&QçW&s†cK»¿Uí0±¸Xü4ØËœ|d?ô<~™Áâoïp5ŠMVLç¬‡<¿4ì2&…ˆÍ7~Ç¾¶¥ÍB:¯faúb2F¯ð&RôèÜ¯(ÅM­«Q‹+sŽ¹Å0¢¯4nË·*¬¨èN9WŒ‚|Í1}#þêB'«ã=U†ï—#O°‹*OI¿²œôË¹ur uW|4å<m“[e‹ò©–ÌñIÉXt„Ic·‰Ùç‚¨ð¦`Ô´MMü·¶]ªk®³N±¹¡Ú^çíõ·†ð¯h×jF fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–fi–þ£4¾‰Ð`ZžXñ½ÿe¶Ðô}Ëêžo<qå¬óùýË>\_p6÷ü•¢ˆ‡«ÉšŸ5â&ì»–v6H²>¾=7¡MñÕáîJËNfUHµÚ<Ú†>ÒrpŒ­øf»=Ä68ú©Ôñ jfiWØ”]õ gïöÐÊ}×Õ«êŽïþQøà]`t@ãsêµ}IËOŒ¾ñë]¸Àsî§¤1ï,ÇòFêÚmA+Ž×Ù½®y®Úâ²"%]·^o»dŽåºIÌ‚a¤§òÃþÈ}§œ/ë¥£S¼öT÷.ÅäJ‘õU¨åÜuë6,WÔf¿ÏDØ·=7bŽŒ½Çœñr'ÕB=Þ­ËùâALþ
-endstream
-endobj
-
-92 0 obj
-<</Type/Filespec/Subtype(application/c2pa)/AFRelationship/C2PA_Manifest/Desc(Content Credentials)/F(Content Credentials)/EF<</F 91 0 R>>/UF(Content Credentials)>>
-endobj
-
-93 0 obj
-<</Names[(Content Credentials)92 0 R]>>
-endobj
-
-94 0 obj
-<</EmbeddedFiles 93 0 R>>
-endobj
-
-95 0 obj
-<</Length 7132/Filter/FlateDecode>>
-stream
-xœí][“$Guþ+-¢Ûbjó~ÁÃàí•dŒz³ü  C`E0VßßÉÌª:'«²¦ww‡V35]y;yò;÷ìW¿ýî›oÿÍÓï_}©íéñúæô—Ó¤B^¹_žþxzü
-¯º“¶“31ž¾úÃIg7iŠYMÊæÓW×»WúaÊ!*ó½2zÒV…äâ½²xðÚx¼y¯Þ2&šî•0hž‚Óé^¼eÑÜ'j~7eüêbÄS¤Oè)¡³ô0%¯”2:‹Î_wÁ0Ö©ìððíM0Žõ÷ê‘óí1´4™ÿêW§·_~szû¯oN¯eÂLm£Qqós%K˜|Ö1Ídñ KðSL…,ç¯Ÿ.aJø ˜{õ+‰ÎÛè0“Ïh‘Vy‚iõp‡:Ò•’o™,~×úá.LÚ`- ’6~J1ç=ÜM&EecŒÔ›-½ÒšÆŸ‚ ‹FèîÎbçL¤.
-eMHÞ€2Ú>Ø)j“£ñ÷ÚQÁ¦”}8JtQ–T>1xÏã“ì“µÉÎë³Ú%…ô§BvsÝüúOßþè7ôOÉXsš°y9®ôO'’ ¯Bk¦|Š.LvåJÌÂj%_¥)€Ã°&på6É€2º{,}¢­),FœœS²…­'§q.ÊÊÃC˜ÀàÞõíÅ[…yó{b^PÁEeœÎÄ°wnR9¼1yF–ææËƒËD}ÔØj„“gb¦³ð¬Ï‚Î*ÐXu®!+zxCSÊNyƒ¹–E-/¾2¦˜Ë–é)`kmÙ%t€S\¿Ø7ë.Ñžœþk?~÷çƒMzõ¥Q§?þÏð/??¥Ó_iãhßhO>á¨åñ¿O¿íO§Ñ;´*Sh?h&ÆzëÍæç.»`˜IyÁ/šÎ[J˜[’¿tCù`gi³úÍÉª'ÏVdsÈì{k²/²&›ó”rRi¼¬«\
-_ïNNÅ–Ó;¿ìÎÏi<’“{û1g`
-¡}=Jl›G;“‚2ËyñÆ¥<,0+I’„³Hì]Ž’`uöaáî¾ùÑâöó>E« jÚì?ÃpGº;1ÃŠð iHÓÓ]‹·w±×Î' €‹ÖÄ®›wþèbùÀ…f:ÐùÑÅ8Òîüã°ÃûìE§
-œ?¾€u^É¿ßMþ%×íL™m³ï ª{ÏÔà8gßá“è@ ß?IçŸ@Â[¼’œ«Ôjo5Ö€t3+˜·ñ?#Q"µóY^1X‰8ex»PŒ‚õP8>^yË˜dÛÙÇì—Ç½“^æä»8Éš7‚ÙÚ‰·ÝGó'P€ˆý|4+cgó§—	ïØD{q/C	ÐRÎ__Vº¢oAW(F‡tM/†¨¤ÔÝNXðq¾‰®ùvº:!3aÿZ2”˜#Ð+‡†þ…ÔChQ3ð:9zbH½ECí—éb\3yFuç3ÿÃB÷/ô«/­ú 1áN„;ÉVÑM.b°›‰ž0Ý¬­5º($`£}Q’Èž—ÚÝëüpg&Â: K³p¦aË4C`~ˆPw­‘´Ó×øÝC14ÞQg¤"ƒÕ¬Š³%S&zê[O˜`(`Ðf¡ÐCµ~$˜°)Ò'bPCóÉÎzR¤a} p:’&-ÿB¤¹d¯+;Pµs~ç—}Ù«&˜+1B¯ô3 XŒRÃÍševÑ7 „¶ e€”B–mu]¯Áh¾A²‚™X‘×ãÚÐ®îÉ8ô²;²p"h;0Ÿïˆq‰R¹A:X1¹”E—MIkqÏI4²>`lõñZ¥JPQGÛˆ²x”‡–½t ÔóA¹J~Q2±X“<ÅÖ|'*G‹Ç&ÁvZKñz-SÁCt¬ãÃX%Õ|ŽÂ²ºSš0ër^Ú6)¨!ÕŽÑå#œ™n®Œ6ã¶Äû@ûI)Ö&ÖÔ•N˜ŠO÷G3æºñm A¬éÆföÔVi­å ÊAb•g±7ŸØˆüJÆ¯³icIèŸ·G*­`Q»j»ü¶×^¾æŠX².
-ÅIð{=¢X>ðL*70e#”°Á¦#&=”É
-¸Ñy+Ï}ÂÙÖ¼,»ÈòjÇ«Ùw„m•¶8~“¢_Mò\ÐL¼Æ1¯R,á±9xƒF‚m®R&A‡tÜ
-{%ÌGõ¨ÀÊfl‘0;àÈl¹J÷…p™t;×ó=¿Š§(ß4,˜è@ðømaCM
-K¶ÅÙ¡`(&hÐ)5NÎâ;§jî@ÊŽ{Ž*×‘¥²™ï‚pôœ]QtI­
-)TÜî¹Tñž_—´¹Äi½øœ›K¦ºžé¡©¯–/W…Yé.‹í$üÔ¸Ü’ò`ò,¨V
-|’2œs¿läù8×sŠÞBh;Þf><”vöp»î½ò# {‰Þ]^]¥ÕÐl…;
-½m&çK`X$ ÷@+¿' +Æ÷nrèÁî:&(ÿ$NâeßÓ±£ŒíÂÚHKèÚ¤ ¦N1«ª *tü!<%î²/Ù38·p}ì\ ¯.Pô©œ9õ'óB°å
-|[•·•í`¡;Ó(I¶ñYÜ&Ï¾Ä¨»58³W‡&át
-˜{ôÝÙjN×@ººƒ†Þí s-R•pÙùÖ/Âß$ ì¢~ý$ÆšÃHSí x£ÈQ £ä"71òƒ'—ö4¶1?®x“R/ý?jAÈh;á
-_Ç¹åÀ‘ßS÷ 	Ýù0÷agk÷tëÓX×+¾ãylœqûªãZ‡(wàn~”³žb8•¥ÚìŒÎÒÌ•såö+CŒ¶ÑÉ<ÞË—†ô#?½˜É¨-!ïFŠ„†9E¥×„¶t­ÜU@v¬¬íÄ v´“ní¢DÇw	õ´³ð{LßÕl° +³±wo±‘w”™æi¾Ù"¾õ@¢?5Ð‡LêC{ÄXÕÚÅþšÜô<­û`¶—„¢|¥;ú~[¶£H´ðÃNcÙž•ž¬»·_oD‘¡ÍzàÉ¹ŽåHµpŠwÇÀZNáºw ªò÷¦âUrà¡s×ž‡»Cë†0œ o¼?¶‡!¬÷L£°ñ[µpÅ‹²€²Ák–b	XYŠ ¿€/Q0ÜgIŠzO¹%Í…{¡}¢ ±Ïv%Ç[J“ÈÊZS,üÕqÛhqî
-`Õ>©ca®^úÀ Ð¬¥¯s6¿ïö0sÓ=NL‘æÝökº
-%~àcH-Wf ƒIJ‡Šõ9SzÇùã	‡¬®à@#gÀsóšõ¡Ç’ƒûqÐ¾Ñç4XWãÑälo.3ÑVG[|‰‘tçCMüÁ‰I@rj²öÜJ<I®Þ:LtJ¹g'MGŽ|»b9bÔGÞ&X‡3›b›)ÖéI•|>ÌøsìÞª¹.‡Â>@ÏÕí ”õ€TåÛÀˆúè‚¥!yk—¿÷T/ã@2$Mêž®ª‹6ýÒµq>Û–be&@Ä¼2	2ÂmbÉü`¯UbÔ)³yÕ¿L¿¹7¢g>$mšSZ…–E„?[ <-ŒuVøgÛÙ³±=@’œç³xäs-‘Sø ½PFšâ4ž?¾ä¢h;3¹Ñ
-A"Æ2€–$›t« ’R›ä-ÅÍèÐKö	OQðØóG¥õ+{¤’^äçxµ”2Õ}p·nÕB«Æ)ÄÅqæŽ˜´R';mŒÙ¶½)gÀËEñ6çŸ^î|!‘6ADùz€GNß`¼†ö¼èßtX#,X»B•œ„ù0F˜¶Í hÑ¢J(ã&Ê]¦Þº:ZÍ¡kC"m
-WÓãÚ
-#œ9E|»ß…axøù]pj#Ô¡NfM‹Ë“‡zn›'êŠ7•e÷›‰Ô´6ï]]hœŒsª`G G(bYE-.àÓÎxÂö&é°»A‘yðí…iD6Ñ)è Ž±^rEà¬xî™^:{"‡…ç81$}àëÌtì:EïË´½µãâm°â­6±ÅZf-Ìv-Åºá=ñ‰°WÉÍK®…Ø­¶Wý<Õ·l#(ßÎ?ôKO±Øåº:«LÉª‘KËWŸÐ¼8]sž‡À¡Ò®fÜf ¸¾{(K2Á¨¤¥ÓÊÛk‚>Å®h9’šÈN"³”7±êõjŒÌøÎ¤¬Øß! $òÂ[dV5’¶TƒÉËOî5šø’¹ZÞÊu4*ä+ÖBêÖ€˜*F›uš‰°œ;ºˆ¹¶…ï%]Ä[U¡j·¥…"åÜÖ|ÛúÚ<éh“Ù/òòDÂ|Àq>r.¼„ÎŠ‡õ²Õ‘ÝA@íudqO^%ðÅœ—BÙÇXX®Š¯£üoÎŸ^X–E—˜A¯!Zøî#¡a‹Œ	þÉ&cM³`‰”Î†·¦£ÓùgPº éæYúâLSÖH–Y|6u3¡Á$'uzq„âîÀc“,e)@8`'h‚«¶Ng›<<EU%ÕÒäç¤•ŒÿUA¦IFzP dZúìÒ¬Îê’è"^›åU†$;ßNŠr2(ën¬3¸ŸÝ³ë&(%ÑóeÖÜ0•²é˜[àžçŠÓÝ±í(@çtìÇgúš,ÈA ,àÜäZÛaO¿¸S‘ç»7Dh²9æß9¾§g~uÉÈøã°DÁvÃ®þ[dËF9¹–ÂŽIÉï¯È5êüº(*ä¥£ ]`n{]\bZw®I-áx?X óÎ	—Ö`.ér—JÄvþÇë83dÔW¿ºn[=pÐ:=¦†#2¶2ÍbŠ9rKg^K	rIØ„AÈÖE2…­éºãü>é³Úr8-gæi"S0•%#¹€âh¶Â±Ö²ŒJ¼ËÞ®Ç›Õ‰îÀqõn¨ÑÐ1,rhã)ßõÎ·Lˆõ¥|H—§ãî¨×-}iwuæ‰Ú®ÎÛEÊN`¡¨•OME¨<¦’è%è‘U¯±%†n„ûÙã@Q±ˆ#áJÏÖdñA+è	0¬·ä~@g¤7ç³º²ça[‹À”£Î7‹‘ñmÉT}sPŒý½H\M‹—!‘ç·£À[K• žPœ¹O•€ ˜ÂŒ<t=Äö°änOqµÞÐXÀ_›[EÊYé’M¹ØBÂ”*‚Y¥Ò¦æ¾R_¥¤‘åJ¨IÒ
-&ôËòßR‘9Ã´>¡e	Ì(ß–	 q}(“‰¼_\bõÁCøì²B=‹PŸ5NA©ç]‰—mˆöäÒ†òXòëBÁÄ9¾“bÜÉã1°¤b)9/EÁ°Üe©Y²ø\tc|w\+3öþxè£pê)êÎ®vD)ŒÀ«%Ä	%Ö¬!HŽ7=ŽÑ©óØ èš×fws.1T|¬¨ˆÃ—Ä(ux›HL4´$¸ÈNŒ3Æ}€c§Ç8`€ Ó7?Èä.g/y©Dnž;ÍãäÛ.ýe”„Æ½Ü>ÇßôymŠf_rétÚÑÁ+ÒÀ,-±Óei×BGà[õj:õç/È_ZäbàJ«ŒüÊ˜ì×?b>^»©ˆ¿"73Y÷ÖÉ"˜£ñXBÏg¡•øÏ”i¼×¡5–ÿàE Mo_¶²Šd•sòg+‘Ÿ-hr§eÈ¥mR3½a÷•ÈáP{Ô÷P?üA±Å;MMåXœ4µ
-¤±]‚D—w¶+À>)”I¤Ìµ†©( q0g.gÄ}ÝKÖë³4ÿî…‡±Y6›T„„	ÜX,ï£¬eUV”I”ƒ9\	(‘ð¤~a)¤#ûô^T~4Ò•FtÖ-Ÿº°ëyÂÇPßù—ËR{Pã(ë4ðZ.…/µ8fëúó/èú‹'›Aª´W¡5¬£*VØÆé
-«çŽ;Ø„³®«Ãø÷D!˜t	ÊÚ/1&E­wÉw.=æÄ\6"£½Ùú÷Jûü×ï¦J8•0‹%vcC˜ÒZ|Uzh9Oä[÷ŠÜcóÌ4)qªÄ[¡)µÄ«É'¬ŠþNÔÄ™Ö%þË{šÒfÞ6d­úÔþt$QÆÎ?(¬¨ÚÿÇ©`ì@,E'@Û’—š×CóÿÏFx‰Â ž’iNrE+uivŸh:~Žî =bz.jUJ©eÐª? }©yj@2M5‡%öQCSÜ¯ß‚7äs3‰·1§‰H”ÔÛÅ–È»K¾G1˜Œp¹FF±(íx’X4A8[Š,†RˆK˜”‚¨`C†Ü1vòˆ›6?÷•ÂÖÎå‹-í"¤ÂÅL? Õ{Ô .|ïêàöBE…YÃŸÐ%.J»Ð—õ%n‡HsáVcìÒ1@>o~îkª%3jTï†ågÓCQ\Øú3owo³ë»êJ>Þ±k´Ùß_†ûä®FDàö*T ­[¶…@Ç59ÂðxçÀÃˆìâa#ð,ÂçL¼•7:RPé4Þ2”®s“•7—,™¥déÐØë¶³9¡?/~*èe@]ÈyÆ·VÊ„×CøÂe²ðª³Iwª›ˆc0Æ§Cˆ1e…7×‚÷z›€³FuÉ–"‰¼qÇ†ú}:xór³šYwq˜‚I …'º[vÚEîë™ÝA"²ÙeŠì/>^zÒ%ínSˆg°Ú©äÚ¤°‹ZÌqåßcãµ˜K¸¯ò¦¥1 ðsÁÌ#™ú=´úo*ÌÖö’»Þx0a×Ñ·S°›f¬žëq¶be	—1§â8Lv›XÁ‰Ó®·x6¡>å¾ËÚ©ã fuŒwÄlùàGGæC"eXÛØ—ÕJY>ßqa—ž>Ê\?¼Ó`)Ñqô¦uü5Åñ
-Pô†n‹‚7ðÐ2¬Â¸©R„Q¹MŸá¬»ÉêÀœkœÃ–ìÎQ$hÚé
-¶×æ¤6âgãwÜTmg>sì	XÛ†8KßX†-ŠP™;çÐQ#œ3›"‘æõíExÖ2ª<ZHïaq cÐóÀ©MÉ™w“ÚµôËëîÍšgÙr\^&[ŒïEdC©ý$9˜éëãê°N82\{Y±-ÏDWo¶-2i—rônÅ®ê{ïÒ1.‡.2[¡x;ãB(š—›JV%§rëDˆ½¾²§ÂCžeè{U5¿sVÉ;#¶Ü©Lå¿,Žº¡¦”Z¼.ýµÔ¢#·ª8Ä7ÜÛÒC¢0è¤g—É;«›æ
-=ì…|šæ/…î0Àú#^ó?,Òíº–ƒk£Åüè>Ã[ïh'ÿò3ÞÃ‡„…v¤6©Ž­lªYï1–ê06`xws`rŸGê]*ÕlÓÑ$}h¸®N¡‹ky\µØ«-;Rän$Nu‡ƒ Ò{8ƒs9Es¹ãðeí—°Zòåv_ÿP Ä]\„„+AoGœ[†CÇputÃ‚Ô~.g ÷ghÅØ~k½ìúl†–rÇÞÙG…ž¼•¯gGŽ Ýkkrìü¾µ¦ }:ùdâsÍoóÏ®WçS2›:ˆ¥½pßæìå®bòÚ*öR”n`òY.®n%^ã*Éå>h7.qþ`ØjÆÕâáæ^ãÔçÍ³ª~¥ŽXH£çâq€6Er]~~)á4¤¢ O"JÌ“gîó:‚õ1ÜÕû®mcèÈþý:´ÃAèçÝÚŒ?8´?Ð¡=NA$Ó#¢§¡-ÚÜee¨q]}Ç8×‡~B+¥² VçDZÐø‚—ë&®Íî{>ßZ&?úZàs«Öœ‹)·äí½ldó'—4Hrs›[j"c5%’0+ŒýHç/.ëh\==Po‡×Æ|´Æ	Ç‡¡Ï§Úõ°‹Ìpš»£øá±Æ9¾vTÕjÉün7Š—°1HzW¾½ d22=”¢<1XóæÒ®%f
-â)2´@^EñCRÖ¨0gÌ@”A’Õ°NHÞ‡óýX	úŒðí¢Á'«ðøÿ.¨ ×.Že—ñmn(»ŽoV“– µ5õªó®»¨âÚÛþ«ƒ€[3O¨ïÜ¦²wÙ×ñw0p¿ÙÁ½\ýP Âš?yó•7[pEÌ­~¾Ö^ÚZ¥†_;úJ“è›ÄK-ïb¥&›;¶éOóMÃ+Bn>’v+p‘7yíÄ}ö#§ûADyÛ+Çà_S™„Æ^äžö‡—qåÅÂÕv×ÉP¹ÀM»»XX%Œ(ThåãHæM%9ýíYÃE¿X˜¡‚iˆ`—^Ü7”/pÐq7:Á.Úlyœ»r‚Þ5_nL¥ÇÂâŠ%Úç>ôšlQÙBFi‰<1‚3Ó@»=¼uÆ¥Î3zpjià*hF¾´ñ]µÖõ÷|®WËB3!H~¹ÿ0@ý\R):ç=60»û}ÃHñÁ]o‚\¯‰úäò-É1˜Ábûbo÷†°v?³îÁxþ¼íúZ¡jË pÕñ¢¥’Ýz  
-S$µi…tÇÌ\[qì¤&ÙÔBØðd"²"ÌûCóÌ!Ûëµ)#'4µh…/Ðjøï'i'âÊµA	Z•	š'w„fò–EQHyå¹ seˆWQŠyõšLé4;q+ðÎ½Â³¶Éïµ^
-8ê}e{W»ß•Xl3R,ä½n}	sï?ñ”öx–×·
- ûò–®Nwù›=·tœýýÇ^è¯ÅÙ}à·Ý6š½¿²m£åû	Çæà¶‘[–uÄùÛvþ=Û…÷lß¥Ýë§ïþô‡o~÷ÝéOõpùùIŸþ“òO=A‹ /ƒ˜¤Luúže—'ú’–ödM\_˜ŸøJYöB{b/@dCÌOì…¿éˆXÏô/Ëÿuù¬¿€¢6C9ºH}ÀQœ(Oßç¤Éÿ’s²§§ÿ8=·Ö†Ðñ7gr¦¢CúnE˜ÊÏ·Îtuä!Ñl ¹‡1S{ŠÎ~(:”2àÆçÜZ™ç‡†ÒOÈO.&˜ÒÐ¸n2Ã`£iäœOÞZsã¼ËÈžLEZ´£Û? 8ÞedGW©Ò´ƒÁŒ_(æóÚ– ÍYmcüÚXc2íË³ö!“v›_Â<¡Y‡_–7 A€yuû
-Doëw ¦•)“’Ö²ûÛßæ¥gŠ…å]žr´¦¤t	­ÀIùøJò¬ÂDb `–ƒ¾uÓ1É>hs²T4	öÖ·5nÇœâ©<ÊN†òPÛBã»áà„a`{LÑeÐ[.œKß¥ëUQßeÅÞ“hÅ0@-ÀCkI]©§4ií¨8ÚÂNÛïùˆüp ^ê |0/‡G'Eß»§ìMSN“³é@ßv~8Aß¯¹uøÿ‹í6Rí
-endstream
-endobj
-
-96 0 obj
-<</Length 10/Filter/FlateDecode>>
-stream
-xœ+ä  î |
-endstream
-endobj
-
-97 0 obj
-<</Length 11/Filter/FlateDecode>>
-stream
-xœã
-ä  Í f
-endstream
-endobj
-
-98 0 obj
-<</Length 182/Filter/FlateDecode>>
-stream
-xÚ•‘;rC1E{­‚0\ñ´i\Û{ðØm¼ÿ"<;“”–G£ÑáÐøZ\NPa[SœºH	$A8föÍã:îtœË‰^ÅãF_ã<ÆÉé!“"î‹—™Å;Z’•–«Ùäð’ø…·’«ßz`’‚c­6ØK†CDðß)Üà»òOÔ–(5ÈË*wqŸÜ²rL#XðD¢>
-wg{¹¯ì½ké'á½o<Õ¡Áyüþü­óoM
-endstream
-endobj
-
-99 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>
-endobj
-
-100 0 obj
-<</Length 100/Filter/FlateDecode>>
-stream
-xÚã*är
-á2T0 BC=Ccc=cK…\.ýŒÔœ2CC=c#K3…4=scCcsKÌ wÂjŠÒ¢mLRMLM-LÒŒŒÍŒMìbC¼¸\C¸¹ Ç™
-endstream
-endobj
-
-101 0 obj
-<</Length 122/Filter/FlateDecode>>
-stream
-xÚEŠ±
-1DûýŠý‚¸›ÛLA;%XzñŠ³ÐÂï¿-™á13½ißHY\Ê&ÁXÕBJ­Ü^´™§åË%DTŒ[ç¾ÿùóäë6	îÐlP =G< Q`HNÅˆó5åÑ{ÇäïêL»[;Ñ¡Ñ™VgL
-endstream
-endobj
-
-102 0 obj
-<</Length 110/Filter/FlateDecode>>
-stream
-xÚã*är
-á2T0 BC=KK=KcKK…\.ýŒÔœ2=#cC…4=#CS33#¬¬ w
-ŠÒ¢mLMÌLÍŒÍRÍÒÌ’Ø<5ÅÌÐÜØ8ÑÈÀ.6Ä‹Ë5„+ ¤à!W
-endstream
-endobj
-
-103 0 obj
-<</Length 168/Filter/FlateDecode>>
-stream
-xÚ}½
-A„û}Š}‚u7ÙLvA,ì”íÄÂŸ;-´ÐÂç7'ÂYˆ¤™|3“¸»›7—|´I>ÅD|­¡rÕ·››\ºëÓK(E8‹o½I‘5â‡Ø,ÿ¹³ßNsÑ¢™:ì•éHQ‚66lY«…EØÁô‡³ŠñBR†LÇæ	Œb—Ù<BoÂ»7ò¯Ö°ã ØKPäÄu¶k+·hní^–p<œ
-endstream
-endobj
-
-104 0 obj
-<</Length 106/Filter/FlateDecode>>
-stream
-xÚã*är
-á2T0 BCc=sSs3=ccK…\.ýŒÔœ23=s3S#s Pš‚ž¹…‰±¡1‡äNXMQºB´±±±…±¡‘6362JÓÆv±!^\®!\\ M]!^
-endstream
-endobj
-
-105 0 obj
-<</Length 195/Filter/FlateDecode>>
-stream
-xÚ…N1n1Ûý
-¿à"É6A†E€n-¼.;’¡úþòn.P–EŠ”¾ÂK…Wc–)Ç}™ªÆö»{üDb…bqlÇÿÌ>Nÿ¾oñópq“œQ<AÝÜ0°`éÕÄ:g‰õÌÉÀ âº² ‡Q1£ “->'ú;ÿ+Ý=33§.¯^VÊZß*…*Á ¢›Š…YÝzöN„ÊøLJ¢~°÷…¬ìÞ$iªÖçö^[x¿<|Fö
-endstream
-endobj
-
-106 0 obj
-<</Length 155/Filter/FlateDecode>>
-stream
-xÚ…K1
-AìóŠ¼`ÝÍ^ÄBÁNÙN,ÝÓB-|¿sZ	&$™™ÌÐƒV•Gtb•`Ê.!ç’×;Í®íöâyHâÎ¹¢Må?Ñ~óÇð¼ða¡ÑÔÅÎV¼3•¬n`Ù’x/~Å: ¥4k˜|ý×7 Slœ_½ÈàztmåÃ±{Wó)×–Çº¥u¥½'.71
-endstream
-endobj
-
-107 0 obj
-<</Length 171/Filter/FlateDecode>>
-stream
-xÚ…½
-‚1E÷>Ež ¦7ÄAÁMé&.J?tÐÁç7Ü[(íí¹'áV=$bÛ‰*ÇJMb-Êó9õ{˜]ÇíEˆ‚šT+õ‰"ã³äçm¿ù</tXœ$sæª(˜$û943Š44©HRì]Ñ2KÏ“d(¦|¶Üº¨sæ°Ô\ÍbókŠ¯Çœ–{f`ŸëI3¯ÓÈÎÙ¬±<ömX÷°oBŠ>V
-endstream
-endobj
-
-108 0 obj
-<</Length 154/Filter/FlateDecode>>
-stream
-xÚ…L»
-Aì÷+òk²É-ˆ… ‚²XÈÝžZhá÷›»k2If’q/·­Nˆ-…rðÈ”’—X„êÓ­îíñ¡ÎŽÂ‰êHž1‡þœNû?ï×ˆè5jWCV@Ð£ AÛ4N,ë0v°Êhš^‹iý„æb?ö7Ú–ã¼›2Dƒé‹oÛ\êÁíª;º/š…5Í
-endstream
-endobj
-
-109 0 obj
-<</A<</S/URI/URI(https://nexo-64.vercel.app/)>>/Rect[40.293 129.539 148.507 147.08899]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
-endobj
-
-110 0 obj
-<</A<</S/URI/URI(tel:+543813623608)>>/Rect[308.643 743.839 396.907 756.539]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
-endobj
-
 xref
-0 111
+0 18
 0000000000 65535 f 
-0000000042 00000 n 
-0000000201 00000 n 
-0000001247 00000 n 
-0000001308 00000 n 
-0000002301 00000 n 
-0000002367 00000 n 
-0000002529 00000 n 
-0000002666 00000 n 
-0000002846 00000 n 
-0000003015 00000 n 
-0000003044 00000 n 
-0000003446 00000 n 
-0000003819 00000 n 
-0000003848 00000 n 
-0000003877 00000 n 
-0000004412 00000 n 
-0000004907 00000 n 
-0000004953 00000 n 
-0000004982 00000 n 
-0000005011 00000 n 
-0000005040 00000 n 
-0000005069 00000 n 
-0000005098 00000 n 
-0000005127 00000 n 
-0000005156 00000 n 
-0000005186 00000 n 
-0000005216 00000 n 
-0000005246 00000 n 
-0000005276 00000 n 
-0000005306 00000 n 
-0000005336 00000 n 
-0000005366 00000 n 
-0000005396 00000 n 
-0000005426 00000 n 
-0000005456 00000 n 
-0000005486 00000 n 
-0000005516 00000 n 
-0000005840 00000 n 
-0000006158 00000 n 
-0000006188 00000 n 
-0000006218 00000 n 
-0000006248 00000 n 
-0000006278 00000 n 
-0000006308 00000 n 
-0000006338 00000 n 
-0000006368 00000 n 
-0000006398 00000 n 
-0000006428 00000 n 
-0000006458 00000 n 
-0000006488 00000 n 
-0000006518 00000 n 
-0000006548 00000 n 
-0000006578 00000 n 
-0000006608 00000 n 
-0000006638 00000 n 
-0000006668 00000 n 
-0000006698 00000 n 
-0000006728 00000 n 
-0000006758 00000 n 
-0000006788 00000 n 
-0000006818 00000 n 
-0000006848 00000 n 
-0000006878 00000 n 
-0000006908 00000 n 
-0000006938 00000 n 
-0000006968 00000 n 
-0000006998 00000 n 
-0000007028 00000 n 
-0000007058 00000 n 
-0000007088 00000 n 
-0000007118 00000 n 
-0000007148 00000 n 
-0000007178 00000 n 
-0000007208 00000 n 
-0000007238 00000 n 
-0000007416 00000 n 
-0000007596 00000 n 
-0000007774 00000 n 
-0000007971 00000 n 
-0000008151 00000 n 
-0000008327 00000 n 
-0000012165 00000 n 
-0000017989 00000 n 
-0000020931 00000 n 
-0000021467 00000 n 
-0000021699 00000 n 
-0000022394 00000 n 
-0000022751 00000 n 
-0000023182 00000 n 
-0000023349 00000 n 
-0000025265 00000 n 
-0000036091 00000 n 
-0000036271 00000 n 
-0000036328 00000 n 
-0000036371 00000 n 
-0000043574 00000 n 
-0000043653 00000 n 
-0000043733 00000 n 
-0000043985 00000 n 
-0000044075 00000 n 
-0000044246 00000 n 
-0000044439 00000 n 
-0000044620 00000 n 
-0000044859 00000 n 
-0000045036 00000 n 
-0000045302 00000 n 
-0000045528 00000 n 
-0000045770 00000 n 
-0000045995 00000 n 
-0000046138 00000 n 
-
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000518 00000 n 
+0000000687 00000 n 
+0000000872 00000 n 
+0000001061 00000 n 
+0000001267 00000 n 
+0000001382 00000 n 
+0000001565 00000 n 
+0000001750 00000 n 
+0000001923 00000 n 
+0000002192 00000 n 
+0000002262 00000 n 
+0000002567 00000 n 
+0000002628 00000 n 
 trailer
-<</Size 111/Info 2 0 R/Root 1 0 R/ID[<6A7A6D6707A1B8C7A72D740CF89474C5><C584EC099BA177E1EB4C7ADF61069D42>]>>
+<<
+/ID 
+[<762905c17ad430c04a98d7f88859a7eb><762905c17ad430c04a98d7f88859a7eb>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 15 0 R
+/Root 14 0 R
+/Size 18
+>>
 startxref
-46270
+5326
 %%EOF
