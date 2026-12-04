@@ -19,35 +19,35 @@ endobj
 <<
 /A <<
 /S /URI /Type /Action /URI (mailto:rodrigofrontenddev@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 161.073 737.3698 295.1274 748.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 151.1151 736.5298 294.9443 748.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (tel:+543813623608)
->> /Border [ 0 0 0 ] /Rect [ 314.5002 737.3698 373.7418 748.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 315.7297 736.5298 379.291 748.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://rodrigonickler.pages.dev/)
->> /Border [ 0 0 0 ] /Rect [ 227.577 722.6698 262.7898 734.1898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 222.4684 721.2298 260.2488 733.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/RodrigoFrontendDev)
->> /Border [ 0 0 0 ] /Rect [ 282.1626 722.6698 312.0378 734.1898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 281.0342 721.2298 313.0878 733.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://www.linkedin.com/in/rodrigo-nickler-b8689b325/)
->> /Border [ 0 0 0 ] /Rect [ 331.4106 722.6698 367.6986 734.1898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 333.8732 721.2298 372.8072 733.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
@@ -59,26 +59,48 @@ endobj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://open-sound-music.vercel.app/)
->> /Border [ 0 0 0 ] /Rect [ 49 373.9773 116.1785 388.0773 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 49 387.9298 122.1235 402.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://price-search-three.vercel.app/)
->> /Border [ 0 0 0 ] /Rect [ 49 267.6773 117.4667 281.7773 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://open-sound-music.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 132.3817 388.4898 288.1437 399.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://nexo-64.vercel.app/)
->> /Border [ 0 0 0 ] /Rect [ 49 174.2773 96.7312 188.3773 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://price-search-three.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 49 309.2298 123.5257 323.9898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 10 0 R 11 0 R 12 0 R ] /Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://price-search-three.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 133.7839 309.7898 288.4819 321.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://nexo-64.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 49 217.5298 100.9552 232.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://nexo-64.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 111.2134 218.0898 223.1614 229.4898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 
+  15 0 R ] /Contents 20 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 19 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -86,59 +108,62 @@ endobj
 >> /Type /Page
 >>
 endobj
-14 0 obj
+17 0 obj
 <<
-/PageMode /UseNone /Pages 16 0 R /Type /Catalog
+/PageMode /UseNone /Pages 19 0 R /Type /Catalog
 >>
 endobj
-15 0 obj
+18 0 obj
 <<
-/Author (Rodrigo Nickler) /CreationDate (D:20261204081840+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261204081840+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Rodrigo Nickler) /CreationDate (D:20261204083221+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261204083221+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Rodrigo Nickler - CV \(English\)) /Trapped /False
 >>
 endobj
-16 0 obj
+19 0 obj
 <<
-/Count 1 /Kids [ 13 0 R ] /Type /Pages
+/Count 1 /Kids [ 16 0 R ] /Type /Pages
 >>
 endobj
-17 0 obj
+20 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2645
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2462
 >>
 stream
-Gb!#]gNM>]'n,gXS4BE@=FtbA][TN;N+X-b@qhfG?%.>r84(OY"si;T^:kO/.8dAp4/l7b43P5)!'&SYp-BPKpgrT+S.WH*dGI,A@LgZF`&u5<fd0@)B7HGV<mhpc(c!V!`Xu80JRo)]$#0E>/^CR>gDo-T50Yj!muZSopN(@!]fksSbB#c^1:)W<[md%PU7a"S5GUWZU"O(IrIm_Q@aO@@r9ik3H[WSpX++g_F^HfB$9Pqg@n"CV?g@sAK$\P**OM8`q!IX8VR,l<^X2l"mutr\S&t%u]cGdYlFHmEe@Y[(Q4nltG3D7OLGH@iYa?)Mk$q"^#WMiaZu)_+E8f3kA'mbTch!a:YhRYUaBWSTNqM$3[*;s%(Ca=WP.<(59&rPfeph%;>c(P,AB"WPC1$1bKd"jhQYsa_%@iP"f[7mjk@u129'1NeftQ;J*U>D;^!a/oAGJ3kFY%U9:bV/qeo`P[3'eo(\<cN:3tdZcGrj<SlWIa%j!ZnTqY&Q[GPt70Wd0`LiapGaPgrS&rQB5J14KkW7D<n`?b:q#AqB'O%c2OH7"I5pAh7o&ENeMVSXPJVQ5;qa>B;a'R#A877F"i[+(Qk0MXSV-dQE>QjglE(!hUP(puaHOWqg;56AoIf7g4[^Y$`9jkBklYdJ[*j$1&uB%'80bXWC5lXb..,MPDXB5L=b^(2:#dMB6?:Ua=?NE`D*F^>M(%nlX7e/^m,M$c4j!EQC`eT1*"M(0sa>EE.jKA56F(G)dIdc/olnMm0Hm[nte\q"dQ(JM59rWh=]PK=)u2<@[VJ?GZM+rD5$Z5!X\jRu;;X]WRR3<oZYYF.,99i>',jV(eo4(@%SJlW3Mb)UaoG;H]Xb((d$"Xi*%sE`J5c?5lI=OU-Y.kB.hI-MWR:)=s*MVh,u/rV!nS.W(HdE>-':'=$#=&1^q_imG9;QU``4mhN`39&A0bTVYmE7t9#NQ.6P579Z1ooHl`ID9f0bcUt88GUVtW0E>pZYUUWc%#`oD'2=Y$Z$0+R])mb1Z7S!r9e#ii&EB6A/Pp!4C8$S@cts12>k'/doNR?W<2GUC0rJ.pf@c_\Z(+:prfMaL:C=KEj%:)/2s;i/`A4-9U]@BY=3D5'D;nVtFn.A*ML]?((DUsVB049!m`j.hU<iNo:$9'"<2["L"i*'E_XImLq6&)HXY/n%8s.ChM,Ym1<*h&ab&s;MHBHq[Zl<o*fjnr$Ss>+uH'&jM.EZ-MHXkA/:'o:-%7o"iZ:W$'ecXHX4F*$&>&H-:8+*$bJ8b<Qi9VW!UWm*MHa)8/fd?T&lFS-ATDr<cBu!rV):20c:RD'BhG'p9OFH>-hI>*m?nr2jHM;%("17#C^mfm5!K[r-IRq94'n?LVMhm^?OWTRY+'?>c9mk]-P0PNdkg)u:!X]mKD^X":$i8K<5^h^K4f"QShG)p[J'?i1[&B16b*AV=i,;1/>2VT9Ri\NX#q^IaVUMmY1bJ7QSnYkn9aRg9AVCURrUj'D.$:>qO;4(H9-(iueTe^nT*KL_,0N!?m^&WY%tjqYDFb5ClX&hgnLUb4q9pRUq%>H`I$G0*GG/K.*n)&X>N%#8'-$gL\0Yt#+r+l'SoN5"P:^"n&Nm-6f_1/*PT)[^(A2f3^\4Th$Qp4=4q>MY#GUR/?Tb+[#3/o(Z*q3:>8Z/1?AY2L7=@:p>^tPldU2;mRt4T6QZ:be!cuYb\s+qT?\+p7DPC?,Nu]6(*(/l>p\VccUH=Lh,W(=ds'eUp>1>I:]9S"#.(18Oa3@n[4C#DZFX#4)JP/KBA)GR3Qm!u]j6^@DET?2d[XSuK.6OmjQUZOcLQ=8/D(%LhQ*S(ooV0\diI0a1RIDib#0lRp`>0F72<();g"$M;8e&oh:`']d?dK,c+k0AllASk%"J=I6E61O-6l:p[j$GPWFG!7:mhJo"Pjoa\USU,$>prj4G"g8gZE3[(UTI/Y^2.'-AOgBEGJ%7ic'RHc^_e"3SoC5CYagmY8VEcPhgZ/ugaJ"FE!j#j09=iI]7&9)*Dch4`fO&KVs:VBJLOfSD'NLN!nFq[fhidFEA+TrkD5:@ocP_4%L7H:b-VSM@0FB4a`QV=_<Bpk:Ijeor)[,f4Y%XVhZ:Ah5CH)eI'1N<B2K7eSC%?fosg+2-P-=&8T]g+!c4H@r(fJo)m5OMad886s/itl3Fj-4?Z?#an?@a=;q+N08tdrhNCoUp/Ku,$@k?:;LdW;bVj0O`3/M*PTEZ@,@aqCbI+h'q9NjOJ5)KjZbeuZ'%h(kd<O^qj`<S%!6"A2aiPX4,T@Xd%7nj<V5+[0-1gK4CbQYsYUsQ0(J:Uq7s$'&YAJ7[#*#V-3$a,Y$A!C+UXbum^/s.2kI+1.M]DC]kb5Z<1dn4DDN[gG'Y_ofN9i#]`h_`-?W[J:I5+tn59bZo4[,>&DGLBHG&o/p;?WHs2fB8p,/cG9/h`018E8kjGC0[&#VF-fQa*]J>I\EZc6I'hPD;O[U5AhZ7CS&ZOF'hM<=Fa=\`EF*3lrUpkLD^\bf)41)nLuq!o:`;T_ja.D]&3*V+Z=*n]]Am_eoPs%I]kDDn>b6l(EaZfrj1>n^VACWE,0Ed]>AHh[9p#el&+XpclYg9o<$!Ts%>)g(TCPV!SCHk&/t)UPl?t3]:u(,IfiZe1nO~>endstream
+Gau`TfllC6&q0LUe>%=Z65'@NcHE`Rl6T<^Nhp:KjS4EU+UN"'!D0hmY>51p-u-$"`6$Xqf"sbIelrr`@,Wars.^:dr=%P3Ud,gAk!3cm_e]D7fu`\1[$A!#n2s0f5O`Xr4s6/L59B1*Wl59ZUYQ-Q.RiG-R%oqQ5c^cB6QDHgpj<jpi$seQ>i]iVUYA282_b+5Z[]f)>7Bop)1T,4EpUM7Pj9FDIGM;fO^N#@jhs#O]>QFi\Vs?SmFJS(^J#t.SXlAN"<YXuN[GX0j/\/b>I"LYisoLYRWnGh,QheT1?q[mcCu/V'U\9L^pa(8RfoT:a'=sU/FYQ<S6LXMZnJlL/LOeMgML?"D>]t^Bt(IfI*\ripgBb`'[9XL<?d?2Z22cj%:ql#4>d-W5l1W7eFN[K^>qH]m]mFK/cThT;md0>-*qP(kq1X#7[aN,G[dI3:2JOkH]b1i0\c>G,0fX&[olMP[>F!l]5g*dTZ;D"S8mOm*d]^iCJ.uuP07*1o/r02it;58X3^I`j)Pg$h2:u#[L)ktKnfd!&?cQ@c6Ls80O2p-$r0p.3M!T=4k#ob[ZaG;Y]6Z5\L:+=B41l<K1s5'nh&N^QFf=,!Un6R*Os#-5G$g4c(CsN/Y8]H8!rJLpd$9K?PfWYkKh*jcIY>2@BZHt5!e,+'ATMnUKdL9<[,WnTjXH^FX^e@1UsDq'$G(lGN&hDU.Af/<Z$Z+mUW_Y.hP8$&C/8hML6q0&8(Gn15"8.+f:Bb77H,j4t&q":OL1lUrX_\&j(K7:`F/a)Gb!bHML"1W2lb4b@[@i`*jD;KVd>KIY/sl5X6dJ8k,P.C8pcMYlrQ`RS4GGs!FJ?,jR;mP@JTkg+1_a_`*nCo<rh^ESWV&(!O,%+e'H&Jf_r0V1N\lbk/4H(\J($*2F$3i4*BrABp0!(uSaV\\_atl5oLVbj)-%YIR@`)!NZhe>?ZEX,U5[A.I4DhQg05($Z$C]@<^6rQA+)/?:hG+6lO71!&nmE"3S=W'l%3k#bq1a!0rkmrd^b-a_M#aYacY`_YI<P/1;(LI7Wa,o0W=+2q,d3FQ,;,#ju5>+(eeLmuCUZ"f&uSm8j/@9o[oLmD28j9mEZUK02)cho:9R40FpNFXh^#BglKb,n@#Ee@h*EX,<+Q2W;-R#R<Rm<%_pSf(XR1SAj_4Z8lq[K1kjS1tRfedUL.m-DS-_V'%RL[\f`$6(h=&fa^'Ip]r._?Q`hHVcUfeo<&lH+8;/8sBLR*`d/[VQhQ2,!2)cgTu4aZCS>b](s&l-!aOi./2O\cXUB7mt'`B.AEf=#=H$!l"l;eq!SV9P2paJ:I6Ac10brFI]TlsT__N(O<m,Q[:ajX!C>PO;H@3Pp3i@[K`QTY4"mXg'%<I#3^p;)21cOPXBb$!r`8(6bucr=[nU3]$aVrk%YPmKcO_#cZ[RVW-DK]i'&MLhWEl5lOVR*lIMF=Fa\eNV,PGo5,oRo3"<F>L&rB_E=eu__%*9P'oE>cZApO?m`a;%6Nmu=%'_#:[Qq#]s?6kGnEG,6(f"A],O2TX?.&"Rn))Vp1[<_Mk*`Hq]!HktW?nF0`0_R31-q"9g]Pd%R6[?9F$(<F;jpqld<E5:PhS)FYQ&SDLHBd!WN6'/+"[SIIp/l0NcgJjRiR-f]7[q.Mg:lkNYkO@fdf\\!kjGTBD#[m%[6%:C`R*'14jm3@dF`69G3*+aa"9LL+aY0&%qEUn*D;p\#_tp`6=*BY8X$+38TmV*BqH]2et"^NpILu.#hPXbfJCg'8NRVXM!$:R2N55T(VdW7ls\r**\e-dWk7t@]k8O-<2bm<c,3PaACY^5,;2\0QBfjii;;R$Qnt?oLC[\Gnt/0Ip,^eP%Wf9-SSR77NsFF1C\or5h9N]5G\2IT'"M]OP27e_qGCtXO7;3R`)F:7"\ol^(NqH@2P)BJBXTjfeZ9VP2-*(G:.L:_rU)AQ9>I'I\r5$6h22Qa`f*$q>2"Pb&:e30^eVr!&TcaTVmEQs]eq,.pGDW2p(3/&K!/8VGi4,ZFru=_Bc?tZg/J`o7#o"ua<A_K5jIs!4tGQScI&N`)e\i#<iAkEA$Oe@m0OXfiX&fE(Ks>)7''f?9M.Q45rA%a`Q2pcmqBHlmWR3P]8u1,e:1rB4%L\<LHXG]/gH<qHdhEt+bI;TIbfH;+91d2>l,hLSr)q3aL.Yqh\P\<'YgHY0=!uX!hq!lbELYJ#$10om/K/22cEiCLEkiu9cg<ZfQ^pB:9-LgSP(M+)BADYfnT71cK,1iF?#)?9'VNe<#^#0NuMF=Ym?OjR\T4!9Oqs/YWi(/FpZnU9^^(F<irhg@i4IPBG%+.^QV-N&h>F!NqOfBr/RN<5%7^rpDTB#S62*EZpmj.Cf0MN@dar106#9CAeY/9pBB&mpuL+5<+1*DmS968?K'?WbV3&c5[S-2BDSA^f&LS/Qj"Dt<Jj>)R#abbpN5jF$;UR'mmEER~>endstream
 endobj
 xref
-0 18
+0 21
 0000000000 65535 f 
 0000000061 00000 n 
 0000000112 00000 n 
 0000000219 00000 n 
 0000000331 00000 n 
-0000000517 00000 n 
+0000000518 00000 n 
 0000000686 00000 n 
-0000000870 00000 n 
-0000001059 00000 n 
-0000001265 00000 n 
-0000001380 00000 n 
-0000001563 00000 n 
-0000001748 00000 n 
-0000001921 00000 n 
-0000002190 00000 n 
-0000002260 00000 n 
-0000002562 00000 n 
-0000002623 00000 n 
+0000000871 00000 n 
+0000001060 00000 n 
+0000001266 00000 n 
+0000001381 00000 n 
+0000001564 00000 n 
+0000001753 00000 n 
+0000001938 00000 n 
+0000002129 00000 n 
+0000002303 00000 n 
+0000002483 00000 n 
+0000002776 00000 n 
+0000002846 00000 n 
+0000003148 00000 n 
+0000003209 00000 n 
 trailer
 <<
 /ID 
-[<eca743e0fd7b0b922a058ac31b5305af><eca743e0fd7b0b922a058ac31b5305af>]
+[<9c3e77cd12c71f55655464ce97baff57><9c3e77cd12c71f55655464ce97baff57>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 15 0 R
-/Root 14 0 R
-/Size 18
+/Info 18 0 R
+/Root 17 0 R
+/Size 21
 >>
 startxref
-5360
+5763
 %%EOF
