@@ -1,0 +1,68 @@
+name: Update CV PDFs
+on:
+  push:
+    branches:
+      - feat/update-cvs-nexo64
+    paths:
+      - .github/workflows/update-cvs.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF tools
+        run: pip install reportlab pymupdf
+      - name: Generate and verify PDFs
+        run: |
+          python scripts/build_cvs_larger.py
+          python - <<'PY'
+          import fitz
+          from pathlib import Path
+          urls = [
+            "https://open-sound-music.vercel.app/",
+            "https://price-search-three.vercel.app/",
+            "https://nexo-64.vercel.app/",
+          ]
+          common = {
+            "mailto:rodrigofrontenddev@gmail.com",
+            "tel:+543813623608",
+            "https://rodrigonickler.pages.dev/",
+            "https://github.com/RodrigoFrontendDev",
+            "https://www.linkedin.com/in/rodrigo-nickler-b8689b325/",
+          }
+          out = Path("cv-preview")
+          out.mkdir(exist_ok=True)
+          for p in sorted(Path("cv").glob("Rodrigo Nickler-CV*.pdf")):
+            d = fitz.open(p)
+            assert len(d) == 1, f"{p.name}: expected one A4 page"
+            text = d[0].get_text()
+            assert "381 362-3608" in text and "NEXO 64" in text
+            assert all(u in text for u in urls), f"{p.name}: visible project URL missing"
+            assert all(s in text for s in (["English: Intermediate (B1)", "Spanish: Native"] if "EN" in p.name else ["Inglés: Intermedio (B1)", "Español: Nativo"]))
+            found = {x.get("uri") for x in d[0].get_links()}
+            assert common.issubset(found) and all(u in found for u in urls), f"{p.name}: missing clickable links"
+            pix = d[0].get_pixmap(matrix=fitz.Matrix(1.5,1.5), alpha=False)
+            pix.save(out / (p.stem + ".png"))
+            print(f"{p.name}: one page, visible URLs, {len(found)} clickable link targets")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cv-larger-with-project-urls
+          path: |
+            cv/Rodrigo Nickler-CV.pdf
+            cv/Rodrigo Nickler-CV-EN.pdf
+            cv-preview/*.png
+      - name: Commit PDFs to the PR
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "cv/Rodrigo Nickler-CV.pdf" "cv/Rodrigo Nickler-CV-EN.pdf"
+          git diff --cached --quiet && exit 0
+          git commit -m "feat: show project URLs and enlarge CV text"
+          git push origin HEAD:feat/update-cvs-nexo64
