@@ -40,12 +40,13 @@ if (contactForm && formStatus && submitButton) {
     const payload = Object.fromEntries(formData.entries());
     payload.access_key = WEB3FORMS_ACCESS_KEY;
     payload.from_name = "Rodrigo Nickler | Portfolio";
-    payload.subject = `Portfolio contact: ${String(payload.subject || "").trim()}`;
+    payload.subject = `Portfolio contact: ${String(payload.topic || "General").trim()}`;
 
+    const buttonLabel = submitButton.querySelector("span") ?? submitButton;
     formStatus.textContent = messages.sending;
     formStatus.className = "form-status";
     submitButton.disabled = true;
-    submitButton.textContent = messages.sendingButton;
+    buttonLabel.textContent = messages.sendingButton;
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
@@ -70,9 +71,7 @@ if (contactForm && formStatus && submitButton) {
       formStatus.className = "form-status is-error";
     } finally {
       submitButton.disabled = false;
-      submitButton.innerHTML = isSpanish
-        ? 'Enviar mensaje <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>'
-        : 'Send message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>';
+      buttonLabel.textContent = messages.button;
     }
   });
 }

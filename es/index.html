@@ -3,391 +3,418 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Rodrigo Nickler es desarrollador frontend de Argentina. Construye sitios web y aplicaciones con JavaScript, TypeScript y React.">
-  <meta name="keywords" content="Rodrigo Nickler, desarrollador frontend, desarrollo web, JavaScript, TypeScript, React, Next.js, portfolio">
+  <meta name="description" content="Rodrigo Nickler es desarrollador frontend de Argentina. Construye aplicaciones web completas con React, Next.js, TypeScript, Supabase y Three.js.">
+  <meta name="keywords" content="Rodrigo Nickler, desarrollador frontend, desarrollo web, JavaScript, TypeScript, React, Next.js, Three.js, portfolio">
   <meta name="author" content="Rodrigo Nickler">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0b1020">
+  <meta name="theme-color" content="#080A12">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rodrigoportfolio.free.nf/es/">
   <meta property="og:title" content="Rodrigo Nickler | Desarrollador Frontend">
-  <meta property="og:description" content="Proyectos de desarrollo web de Rodrigo Nickler.">
+  <meta property="og:description" content="Construyo apps web completas, no solo landing pages. Proyectos de Rodrigo Nickler.">
   <meta property="og:image" content="https://rodrigoportfolio.free.nf/img/portfolio-meta.jpg">
-  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale" content="es_AR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Rodrigo Nickler | Desarrollador Frontend">
-  <meta name="twitter:description" content="Proyectos de desarrollo web de Rodrigo Nickler.">
+  <meta name="twitter:description" content="Construyo apps web completas, no solo landing pages. Proyectos de Rodrigo Nickler.">
   <meta name="twitter:image" content="https://rodrigoportfolio.free.nf/img/portfolio-meta.jpg">
   <link rel="canonical" href="https://rodrigoportfolio.free.nf/es/">
   <link rel="alternate" hreflang="en" href="https://rodrigoportfolio.free.nf/">
   <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../vendor/nordify-liquid-glass/liquid-glass.css">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../img/favicon32x32.webp" sizes="32x32" type="image/webp">
   <link rel="icon" href="../img/favicon16x16.webp" sizes="16x16" type="image/webp">
-  <script src="https://kit.fontawesome.com/78f1411366.js" crossorigin="anonymous" defer></script>
   <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
   <script src="../js/index.js" defer></script>
   <script src="../js/contact-form.js" defer></script>
-  <script type="module" src="../js/liquid-glass-entry.js"></script>
   <title>Rodrigo Nickler | Desarrollador Frontend</title>
 </head>
 <body>
   <header class="header">
-    <a class="logo" href="#home" aria-label="Inicio de Rodrigo Nickler"><img src="../img/logo.svg" alt="" width="56" height="44"></a>
+    <a class="brand" href="#home" aria-label="Rodrigo Nickler, volver al inicio"><img src="../img/logo.svg" alt="" width="38" height="38"><span>Rodrigo Nickler</span></a>
     <button class="menu-toggle" id="open-menu-icon" type="button" aria-label="Abrir navegación" aria-expanded="false" aria-controls="nav">
-      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      <iconify-icon icon="lucide:menu" aria-hidden="true"></iconify-icon>
     </button>
     <nav class="navbar" id="nav" aria-label="Navegación principal">
       <button class="menu-close" id="close-menu-icon" type="button" aria-label="Cerrar navegación">
-        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        <iconify-icon icon="lucide:x" aria-hidden="true"></iconify-icon>
       </button>
-      <p class="nav-panel-label">NAVEGACIÓN</p>
+      <p class="nav-panel-label">Navegación</p>
       <ul class="nav-list">
-        <li><a href="#about">Sobre mí</a></li>
-        <li><a href="#skills">Tecnologías</a></li>
         <li><a href="#portfolio">Proyectos</a></li>
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#skills">Stack</a></li>
         <li><a href="#contact">Contacto</a></li>
       </ul>
-      <div class="nav-panel-footer"><span class="nav-panel-status" aria-hidden="true"></span><span>DISPONIBLE PARA NUEVOS PROYECTOS</span></div>
+      <div class="nav-panel-footer"><span class="status-dot" aria-hidden="true"></span><span>Disponible para nuevos proyectos</span></div>
     </nav>
-    <a class="language-link" href="../index.html" lang="en" aria-label="View portfolio in English">EN <span>↗</span></a>
+    <div class="lang-switch"><a href="../index.html" lang="en" hreflang="en" aria-label="View portfolio in English">EN</a><span aria-hidden="true">/</span><span aria-current="true">ES</span></div>
+    <a class="header-cta" href="#contact">Hablemos <iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a>
   </header>
   <button class="menu-backdrop" id="menu-backdrop" type="button" tabindex="-1" aria-label="Cerrar navegación"></button>
 
   <main>
-    <section class="home" id="home" aria-labelledby="home-title">
-      <div class="home-content">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> Desarrollador frontend · Argentina</p>
-        <h1 id="home-title">Creo experiencias<br><span>digitales útiles.</span></h1>
-        <p class="hero-description">Soy Rodrigo, desarrollador autodidacta enfocado en crear interfaces responsive y aplicaciones web. Me gusta transformar ideas en productos prácticos y aprender construyendo proyectos reales.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#portfolio">Ver mis proyectos <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
-          <a class="btn btn-secondary" href="#contact">Contactarme</a>
-          <a class="btn btn-cv" href="../cv/Rodrigo%20Nickler-CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="Abrir currículum en PDF">Ver CV <i class="fa-solid fa-file-pdf" aria-hidden="true"></i></a>
+    <section class="hero" id="home" aria-labelledby="home-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="availability"><span class="status-dot" aria-hidden="true"></span>Abierto a roles frontend y full-stack</p>
+          <h1 id="home-title">Construyo apps web completas, <span>no solo landing&nbsp;pages.</span></h1>
+          <p class="hero-name">Rodrigo Nickler — Desarrollador Frontend · Argentina (GMT-3)</p>
+          <p class="lead hero-lead">Desarrollador autodidacta que trabaja con React, Next.js y TypeScript. Supabase cuando hacen falta datos, Three.js cuando hace falta una tercera dimensión.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#portfolio">Ver proyectos <iconify-icon icon="lucide:arrow-down" aria-hidden="true"></iconify-icon></a>
+            <a class="btn btn-ghost" href="../cv/Rodrigo%20Nickler-CV.pdf" target="_blank" rel="noopener noreferrer"><iconify-icon icon="lucide:file-text" aria-hidden="true"></iconify-icon>Currículum</a>
+            <div class="hero-socials">
+              <a href="https://github.com/RodrigoFrontendDev" target="_blank" rel="noopener noreferrer"><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon>GitHub</a>
+              <a href="https://www.linkedin.com/in/rodrigo-nickler-b8689b325/" target="_blank" rel="noopener noreferrer"><iconify-icon icon="mdi:linkedin" aria-hidden="true"></iconify-icon>LinkedIn</a>
+            </div>
+          </div>
+          <ul class="hero-stats">
+            <li><b>11</b><span>proyectos online</span></li>
+            <li><b>3</b><span>apps con login y base de datos</span></li>
+            <li><b>2</b><span>experiencias WebGL</span></li>
+          </ul>
         </div>
-        <div class="social-links" aria-label="Redes sociales">
-          <a href="https://github.com/RodrigoFrontendDev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-          <a href="https://www.linkedin.com/in/rodrigo-nickler-b8689b325/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-          <a href="mailto:rodrigofrontenddev@gmail.com" aria-label="Correo electrónico"><i class="fa-regular fa-envelope" aria-hidden="true"></i></a>
+        <div class="hero-visual">
+          <div class="me-chip"><img src="../img/main640x640.webp" alt="Retrato ilustrado de Rodrigo Nickler" width="44" height="44"><div><b>Rodrigo</b><span>construyendo NEXO 64</span></div></div>
+          <a class="shot shot-main" href="https://nexo-64.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir la demo de NEXO 64">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>nexo-64.vercel.app</span></span>
+            <img src="../img/nexo64-preview.webp" alt="" fetchpriority="high" decoding="async"><video class="clip" data-src="../img/clips/nexo64.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="clip-bar" aria-hidden="true"></span><span class="clip-badge" aria-hidden="true"><iconify-icon icon="lucide:play"></iconify-icon>Vista previa</span><span class="media-hint" aria-hidden="true">Ver demo <iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+          </a>
+          <a class="shot shot-left" href="https://anatomiverse.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir la demo de Anatomia">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>anatomiverse.vercel.app</span></span>
+            <img src="../img/anatomiverse-preview.webp" alt="" decoding="async"><video class="clip" data-src="../img/clips/anatomiverse.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="clip-bar" aria-hidden="true"></span><span class="clip-badge" aria-hidden="true"><iconify-icon icon="lucide:play"></iconify-icon>Vista previa</span><span class="media-hint" aria-hidden="true">Ver demo <iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+          </a>
+          <a class="shot shot-right" href="https://open-sound-music.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir la demo de Open Sound">
+            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>open-sound-music.vercel.app</span></span>
+            <img src="../img/open-sound-preview.jpg" alt="" decoding="async"><video class="clip" data-src="../img/clips/open-sound.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="clip-bar" aria-hidden="true"></span><span class="clip-badge" aria-hidden="true"><iconify-icon icon="lucide:play"></iconify-icon>Vista previa</span><span class="media-hint" aria-hidden="true">Ver demo <iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+          </a>
+          <p class="hero-visual-note">Pasá el mouse para ver un clip · clic para abrir</p>
         </div>
-      </div>
-      <div class="home-visual">
-        <div class="visual-orbit visual-orbit-one"></div>
-        <div class="visual-orbit visual-orbit-two"></div>
-        <div class="visual-glow"></div>
-        <img src="../img/main640x640.webp" alt="Retrato ilustrado de Rodrigo Nickler" fetchpriority="high" decoding="async">
-        <div class="floating-card floating-card-top"><span class="floating-card-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span><span>Crear · Aprender · Mejorar</span></div>
-        <div class="floating-card floating-card-bottom"><span class="status-dot"></span><span>Siempre construyendo algo</span></div>
       </div>
     </section>
 
-    <section class="about section-shell" id="about" aria-labelledby="about-title">
-      <div class="section-label">Sobre mí</div>
-      <div class="about-layout">
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
         <div class="about-copy">
-          <h2 class="section-title" id="about-title">Un poco <span>sobre mí.</span></h2>
-          <p>Soy desarrollador de Argentina y estudio desarrollo web de manera autodidacta, aprendiendo a través de la práctica. Mi enfoque está en crear interfaces claras, adaptables y aplicaciones que resuelvan problemas reales.</p>
-          <p>Con el tiempo amplié mis conocimientos de HTML, CSS y JavaScript hacia TypeScript, React y Next.js, además de integrar servicios como Supabase y APIs externas. Valoro el código claro, la mejora continua y entender cómo funciona cada parte de una aplicación.</p>
-          <a class="text-link" href="../cv/Rodrigo%20Nickler-CV.pdf" target="_blank" rel="noopener noreferrer">Ver mi currículum <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          <p class="kicker">Sobre mí</p>
+          <div class="about-head">
+            <img src="../img/main640x640.webp" alt="" width="74" height="74" loading="lazy">
+            <h2 class="section-title" id="about-title">Autodidacta,<br><span>aprendo construyendo.</span></h2>
+          </div>
+          <p class="lead">Aprendo publicando. Cada proyecto de esta página sumó algo nuevo — una base de datos, un flujo de autenticación, un shader — y todos están online.</p>
+          <ul class="facts" aria-label="Datos rápidos">
+            <li class="chip"><iconify-icon icon="lucide:map-pin" aria-hidden="true"></iconify-icon>Argentina · GMT-3</li>
+            <li class="chip"><iconify-icon icon="lucide:languages" aria-hidden="true"></iconify-icon>Español · Inglés</li>
+            <li class="chip"><iconify-icon icon="lucide:laptop" aria-hidden="true"></iconify-icon>Trabajo remoto</li>
+          </ul>
+          <ul class="principles">
+            <li><iconify-icon icon="lucide:rocket" aria-hidden="true"></iconify-icon><p><b>Todo online</b><span>Cada proyecto tiene una demo pública, no solo un repositorio.</span></p></li>
+            <li><iconify-icon icon="lucide:layers" aria-hidden="true"></iconify-icon><p><b>Entender todo el stack</b><span>Desde la interfaz hasta OAuth, Postgres y proxies en el servidor.</span></p></li>
+            <li><iconify-icon icon="lucide:accessibility" aria-hidden="true"></iconify-icon><p><b>Cuidar los detalles</b><span>Responsive, accesible y rápido incluso en un celular económico.</span></p></li>
+          </ul>
         </div>
-        <div class="about-note">
-          <span class="note-mark">“</span>
-          <p>La curiosidad convierte ideas en proyectos. La constancia convierte proyectos en progreso.</p>
-          <span class="note-caption">Una forma de encarar cada desarrollo.</span>
+        <div class="journey">
+          <h3>Cómo llegué hasta acá</h3>
+          <p>Cada etapa desbloqueó un nuevo tipo de proyecto.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-mark">Inicio</span><div><b>HTML y CSS</b><p>Maquetación, diseño responsive y landing pages visuales.</p><div class="step-projects"><span class="chip">The Space</span></div></div></li>
+            <li class="step"><span class="step-mark">Después</span><div><b>JavaScript</b><p>DOM, estado, LocalStorage, búsqueda y filtros.</p><div class="step-projects"><span class="chip">Noteapp</span><span class="chip">Mario Bros</span><span class="chip">Sistema Solar</span></div></div></li>
+            <li class="step"><span class="step-mark">Luego</span><div><b>React · Next.js · TypeScript</b><p>Apps completas con autenticación, bases de datos y APIs externas.</p><div class="step-projects"><span class="chip">Open Sound</span><span class="chip">Price Search</span><span class="chip">NEXO 64</span></div></div></li>
+            <li class="step step-now"><span class="step-mark">Ahora</span><div><b>3D y WebGL</b><p>Three.js, shaders y narrativas guiadas por scroll.</p><div class="step-projects"><span class="chip">Anatomia</span><span class="chip">Museo del Cómputo</span></div></div></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <section class="skills section-shell" id="skills" aria-labelledby="skills-title">
-      <div class="section-label">Herramientas</div>
-      <div class="section-heading">
-        <h2 class="section-title" id="skills-title">Tecnologías con las que <span>trabajo.</span></h2>
-        <p>Un conjunto de herramientas que sigo ampliando con proyectos prácticos.</p>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-item"><iconify-icon icon="devicon:html5" aria-hidden="true"></iconify-icon><span>HTML</span></div>
-        <div class="skill-item"><iconify-icon icon="devicon:css3" aria-hidden="true"></iconify-icon><span>CSS</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:javascript" aria-hidden="true"></iconify-icon><span>JavaScript</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:typescript" aria-hidden="true"></iconify-icon><span>TypeScript</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:react-dark" aria-hidden="true"></iconify-icon><span>React</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:nextjs-dark" aria-hidden="true"></iconify-icon><span>Next.js</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:chess-knight" aria-hidden="true"></iconify-icon><span>react-chessboard</span></div>
-        <div class="skill-item"><iconify-icon icon="game-icons:chess-king" aria-hidden="true"></iconify-icon><span>chess.js</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:cpu" aria-hidden="true"></iconify-icon><span>Stockfish 19</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:threejs-dark" aria-hidden="true"></iconify-icon><span>Three.js</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:box" aria-hidden="true"></iconify-icon><span>React Three Fiber</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:monitor" aria-hidden="true"></iconify-icon><span>WebGL</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:code-2" aria-hidden="true"></iconify-icon><span>GLSL</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:tailwindcss-dark" aria-hidden="true"></iconify-icon><span>Tailwind CSS</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:supabase-dark" aria-hidden="true"></iconify-icon><span>Supabase</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:git" aria-hidden="true"></iconify-icon><span>Git</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:github-dark" aria-hidden="true"></iconify-icon><span>GitHub</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:nodejs-dark" aria-hidden="true"></iconify-icon><span>Node.js</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:postgresql-dark" aria-hidden="true"></iconify-icon><span>PostgreSQL</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:database-zap" aria-hidden="true"></iconify-icon><span>SQL</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:redis-dark" aria-hidden="true"></iconify-icon><span>Redis (Upstash)</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:plug" aria-hidden="true"></iconify-icon><span>REST APIs</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:shield-check" aria-hidden="true"></iconify-icon><span>OAuth 2.0</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:key-round" aria-hidden="true"></iconify-icon><span>PKCE</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:lock-keyhole" aria-hidden="true"></iconify-icon><span>AES-256-GCM</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:boxes" aria-hidden="true"></iconify-icon><span>Zustand</span></div>
-        <div class="skill-item"><iconify-icon icon="simple-icons:shadcnui" aria-hidden="true"></iconify-icon><span>shadcn/ui</span></div>
-        <div class="skill-item"><iconify-icon icon="lucide:component" aria-hidden="true"></iconify-icon><span>Base UI</span></div>
-        <div class="skill-item"><iconify-icon icon="simple-icons:lucide" aria-hidden="true"></iconify-icon><span>Lucide React</span></div>
-        <div class="skill-item"><iconify-icon icon="logos:playwright" aria-hidden="true"></iconify-icon><span>Playwright</span></div>
-        
-        <div class="skill-item"><iconify-icon icon="skill-icons:docker" aria-hidden="true"></iconify-icon><span>Docker</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:pnpm-dark" aria-hidden="true"></iconify-icon><span>pnpm</span></div>
-        <div class="skill-item"><iconify-icon icon="skill-icons:githubactions-dark" aria-hidden="true"></iconify-icon><span>GitHub Actions</span></div>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="sec-head">
+          <div><p class="kicker">Stack</p><h2 class="section-title" id="skills-title">Con qué construyo<span>.</span></h2></div>
+          <p class="lead">Agrupado según para qué uso cada herramienta. El primer grupo es lo que uso todos los días.</p>
+        </div>
+        <div class="stack-groups">
+          <div class="stack-group stack-group-core reveal" style="--i:0">
+            <div class="group-head"><span class="group-icon" aria-hidden="true"><iconify-icon icon="lucide:layout-template"></iconify-icon></span><div><h3>Frontend principal</h3><p>La base de cada proyecto.</p></div><span class="group-badge">a diario</span></div>
+            <ul class="tools">
+              <li class="tool" style="--c:#3D8EEB;--j:0"><span class="tool-icon"><iconify-icon icon="skill-icons:typescript" aria-hidden="true"></iconify-icon></span><div class="tool-info"><b>TypeScript</b><span>5 de 11 proyectos</span><span class="meter" aria-hidden="true"><i style="--v:0.45"></i></span></div></li>
+              <li class="tool" style="--c:#61DAFB;--j:1"><span class="tool-icon"><iconify-icon icon="skill-icons:react-dark" aria-hidden="true"></iconify-icon></span><div class="tool-info"><b>React</b><span>5 de 11 proyectos</span><span class="meter" aria-hidden="true"><i style="--v:0.45"></i></span></div></li>
+              <li class="tool" style="--c:#E8ECF5;--j:2"><span class="tool-icon"><iconify-icon icon="skill-icons:nextjs-dark" aria-hidden="true"></iconify-icon></span><div class="tool-info"><b>Next.js</b><span>4 de 11 proyectos</span><span class="meter" aria-hidden="true"><i style="--v:0.36"></i></span></div></li>
+              <li class="tool" style="--c:#38BDF8;--j:3"><span class="tool-icon"><iconify-icon icon="skill-icons:tailwindcss-dark" aria-hidden="true"></iconify-icon></span><div class="tool-info"><b>Tailwind CSS</b><span>4 de 11 proyectos</span><span class="meter" aria-hidden="true"><i style="--v:0.36"></i></span></div></li>
+              <li class="tool" style="--c:#F7DF1E;--j:4"><span class="tool-icon"><iconify-icon icon="skill-icons:javascript" aria-hidden="true"></iconify-icon></span><div class="tool-info"><b>JavaScript</b><span>todos los proyectos</span><span class="meter" aria-hidden="true"><i style="--v:1"></i></span></div></li>
+              <li class="tool" style="--c:#F06529;--j:5"><span class="tool-icon"><iconify-icon icon="devicon:html5" aria-hidden="true"></iconify-icon></span><div class="tool-info"><b>HTML &amp; CSS</b><span>todos los proyectos</span><span class="meter" aria-hidden="true"><i style="--v:1"></i></span></div></li>
+              <li class="tool" style="--c:#F2A65A;--j:6"><span class="tool-icon"><iconify-icon icon="lucide:boxes" style="color:#FFBB83" aria-hidden="true"></iconify-icon></span><div class="tool-info"><b>Zustand</b><span>1 proyecto</span><span class="meter" aria-hidden="true"><i style="--v:0.09"></i></span></div></li>
+              <li class="tool" style="--c:#E8ECF5;--j:7"><span class="tool-icon"><iconify-icon icon="simple-icons:shadcnui" aria-hidden="true"></iconify-icon></span><div class="tool-info"><b>shadcn/ui</b><span>1 proyecto</span><span class="meter" aria-hidden="true"><i style="--v:0.09"></i></span></div></li>
+            </ul>
+          </div>
+          <div class="stack-group reveal" style="--i:1">
+            <div class="group-head"><span class="group-icon" aria-hidden="true"><iconify-icon icon="lucide:box"></iconify-icon></span><div><h3>3D y animación</h3><p>Experiencias interactivas guiadas por scroll.</p></div><span class="group-badge group-badge-live">aprendiendo ahora</span></div>
+            <ul class="tool-list">
+              <li class="chip" style="--c:#D9DEE8;--j:0"><iconify-icon icon="skill-icons:threejs-dark" aria-hidden="true"></iconify-icon>Three.js</li>
+              <li class="chip" style="--c:#B39DFF;--j:1"><iconify-icon icon="lucide:box" aria-hidden="true"></iconify-icon>React Three Fiber</li>
+              <li class="chip" style="--c:#FF5C5C;--j:2"><iconify-icon icon="lucide:monitor" aria-hidden="true"></iconify-icon>WebGL</li>
+              <li class="chip" style="--c:#7EB6E0;--j:3"><iconify-icon icon="lucide:code-2" aria-hidden="true"></iconify-icon>GLSL</li>
+              <li class="chip" style="--c:#88CE02;--j:4"><iconify-icon icon="simple-icons:greensock" aria-hidden="true"></iconify-icon>GSAP</li>
+            </ul>
+          </div>
+          <div class="stack-group reveal" style="--i:2">
+            <div class="group-head"><span class="group-icon" aria-hidden="true"><iconify-icon icon="lucide:database"></iconify-icon></span><div><h3>Datos y backend</h3><p>Autenticación, almacenamiento y trabajo en el servidor.</p></div></div>
+            <ul class="tool-list">
+              <li class="chip" style="--c:#3ECF8E;--j:0"><iconify-icon icon="skill-icons:supabase-dark" aria-hidden="true"></iconify-icon>Supabase</li>
+              <li class="chip" style="--c:#6C9BD2;--j:1"><iconify-icon icon="skill-icons:postgresql-dark" aria-hidden="true"></iconify-icon>PostgreSQL</li>
+              <li class="chip" style="--c:#5FA04E;--j:2"><iconify-icon icon="skill-icons:nodejs-dark" aria-hidden="true"></iconify-icon>Node.js</li>
+              <li class="chip" style="--c:#FF4438;--j:3"><iconify-icon icon="skill-icons:redis-dark" aria-hidden="true"></iconify-icon>Redis</li>
+              <li class="chip" style="--c:#A78BFA;--j:4"><iconify-icon icon="lucide:shield-check" aria-hidden="true"></iconify-icon>OAuth 2.0</li>
+              <li class="chip" style="--c:#53F6FF;--j:5"><iconify-icon icon="lucide:plug" aria-hidden="true"></iconify-icon>APIs REST</li>
+              <li class="chip" style="--c:#E9B949;--j:6"><iconify-icon icon="lucide:database-zap" aria-hidden="true"></iconify-icon>SQL</li>
+            </ul>
+          </div>
+          <div class="stack-group reveal stack-group-wide" style="--i:3">
+            <div class="group-head"><span class="group-icon" aria-hidden="true"><iconify-icon icon="lucide:wrench"></iconify-icon></span><div><h3>Herramientas y calidad</h3><p>Lo que mantiene cada proyecto listo para publicar.</p></div></div>
+            <ul class="tool-list">
+              <li class="chip" style="--c:#F05032;--j:0"><iconify-icon icon="skill-icons:git" aria-hidden="true"></iconify-icon>Git</li>
+              <li class="chip" style="--c:#E8ECF5;--j:1"><iconify-icon icon="skill-icons:github-dark" aria-hidden="true"></iconify-icon>GitHub</li>
+              <li class="chip" style="--c:#2088FF;--j:2"><iconify-icon icon="skill-icons:githubactions-dark" aria-hidden="true"></iconify-icon>GitHub Actions</li>
+              <li class="chip" style="--c:#2EAD33;--j:3"><iconify-icon icon="logos:playwright" aria-hidden="true"></iconify-icon>Playwright</li>
+              <li class="chip" style="--c:#2496ED;--j:4"><iconify-icon icon="skill-icons:docker" aria-hidden="true"></iconify-icon>Docker</li>
+              <li class="chip" style="--c:#A855F7;--j:5"><iconify-icon icon="skill-icons:vite-dark" aria-hidden="true"></iconify-icon>Vite</li>
+              <li class="chip" style="--c:#F69220;--j:6"><iconify-icon icon="skill-icons:pnpm-dark" aria-hidden="true"></iconify-icon>pnpm</li>
+            </ul>
+          </div>
+        </div>
+        <div class="also-used">
+          <b>También usé en proyectos:</b>
+          <div class="marquee"><div class="marquee-track">
+            <ul><li class="chip">chess.js</li><li class="chip">react-chessboard</li><li class="chip">Stockfish 19</li><li class="chip">Base UI</li><li class="chip">Lucide</li><li class="chip">PKCE</li><li class="chip">AES-256-GCM</li><li class="chip">Lenis</li><li class="chip">Sonner</li><li class="chip">glTF / GLB</li><li class="chip">Audius API</li></ul>
+            <ul aria-hidden="true"><li class="chip">chess.js</li><li class="chip">react-chessboard</li><li class="chip">Stockfish 19</li><li class="chip">Base UI</li><li class="chip">Lucide</li><li class="chip">PKCE</li><li class="chip">AES-256-GCM</li><li class="chip">Lenis</li><li class="chip">Sonner</li><li class="chip">glTF / GLB</li><li class="chip">Audius API</li></ul>
+          </div></div>
+        </div>
       </div>
     </section>
 
-    <section class="portfolio section-shell" id="portfolio" aria-labelledby="portfolio-title">
-      <div class="section-label">Proyectos seleccionados</div>
-      <div class="section-heading projects-heading">
-        <div>
-          <h2 class="section-title" id="portfolio-title">Proyectos creados con <span>propósito.</span></h2>
-          <p>Una selección de proyectos personales, desde prácticas puntuales hasta aplicaciones web completas.</p>
+    <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="sec-head">
+          <div><p class="kicker">Proyectos</p><h2 class="section-title" id="portfolio-title">Proyectos seleccionados<span>.</span></h2></div>
+          <div class="filters" role="group" aria-label="Filtrar proyectos">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">Todos <em>11</em></button>
+            <button class="filter" type="button" data-filter="app" aria-pressed="false">Apps completas <em>4</em></button>
+            <button class="filter" type="button" data-filter="3d" aria-pressed="false">3D / WebGL <em>2</em></button>
+            <button class="filter" type="button" data-filter="vanilla" aria-pressed="false">JS puro <em>6</em></button>
+          </div>
         </div>
-        <span class="project-count">10 proyectos</span>
-      </div>
 
-      <div class="project-grid">
-        <article class="project-card project-card-featured">
-          <img class="project-media" src="../img/nexo64-preview.webp" alt="Plataforma de ajedrez NEXO 64 mostrando su tablero interactivo" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Proyecto destacado</span><span class="project-year">Plataforma de ajedrez</span></div>
-            <h3>NEXO 64</h3>
-            <p>Una plataforma de ajedrez para partidas locales, partidas online con amigos y desafíos contra Stockfish 19. Personalizá el tablero y las piezas, revisá partidas terminadas y consultá tu historial personal.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="next">Next.js</li>
-              <li data-tech="react">React</li>
-              <li data-tech="typescript">TypeScript</li>
-              <li data-tech="tailwind">Tailwind CSS</li>
-              <li data-tech="react-chessboard">react-chessboard</li>
-              <li data-tech="chessjs">chess.js</li>
-              <li data-tech="stockfish">Stockfish 19</li>
-              <li data-tech="supabase">Supabase</li>
-              <li data-tech="postgresql">PostgreSQL</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://nexo-64.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
+        <div class="cases" data-project-group>
+          <article class="case" data-category="app">
+            <a class="case-media" href="https://nexo-64.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="../img/nexo64-preview.webp" alt="" loading="lazy" decoding="async"><video class="clip" data-src="../img/clips/nexo64.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="clip-bar" aria-hidden="true"></span><span class="clip-badge" aria-hidden="true"><iconify-icon icon="lucide:play"></iconify-icon>Vista previa</span>
+              <span class="live-badge">nexo-64.vercel.app</span><span class="media-hint" aria-hidden="true">Ver demo <iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+            </a>
+            <div>
+              <p class="case-type">Plataforma de ajedrez</p>
+              <h3>NEXO 64</h3>
+              <p class="case-tagline">Jugá en local, online con amigos o contra Stockfish 19.</p>
+              <p class="case-pitch">Una plataforma de ajedrez completa con tablero y piezas personalizables, revisión de partidas e historial personal.</p>
+              <ul class="case-points">
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>Partidas online con amigos + partidas locales</li>
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>Desafíos contra el motor Stockfish 19</li>
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>Revisión de partidas + historial personal (Supabase / Postgres)</li>
+              </ul>
+              <ul class="case-tags" aria-label="Tecnologías">
+                <li class="chip tag" data-tech="next">Next.js</li><li class="chip tag" data-tech="ts">TypeScript</li><li class="chip tag" data-tech="supabase">Supabase</li><li class="chip tag" data-tech="chess">chess.js</li>
+                <li class="chip chip-muted" title="React, Tailwind CSS, react-chessboard, Stockfish 19, PostgreSQL">+5</li>
+              </ul>
+              <div class="case-links"><a class="btn btn-solid" href="https://nexo-64.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a></div>
+            </div>
+          </article>
 
-        <article class="project-card project-card-featured">
-          <img class="project-media" src="../img/open-sound-preview.jpg" alt="Interfaz de descubrimiento musical de la aplicación Open Sound" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Proyecto destacado</span><span class="project-year">Aplicación web</span></div>
-            <h3>Open Sound</h3>
-            <p>Una experiencia de streaming musical basada en el catálogo de Audius. Permite descubrir canciones y colecciones, escuchar música desde un reproductor compartido y gestionar una biblioteca personal con favoritos y playlists. Supabase se encarga de la autenticación y los datos de usuario.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="next">Next.js</li>
-              <li data-tech="react">React</li>
-              <li data-tech="typescript">TypeScript</li>
-              <li data-tech="tailwind">Tailwind CSS</li>
-              <li data-tech="supabase">Supabase</li>
-              <li data-tech="supabase-auth">Supabase Auth</li>
-              <li data-tech="postgresql">PostgreSQL</li>
-              <li data-tech="audius">Audius API</li>
-              <li data-tech="zustand">Zustand</li>
-              <li data-tech="baseui">Base UI</li>
-              <li data-tech="shadcn">shadcn/ui</li>
-              <li data-tech="lucide">Lucide React</li>
-              <li data-tech="sonner">Sonner</li>
-              <li data-tech="playwright">Playwright</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://open-sound-music.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
+          <article class="case case-reverse" data-category="app">
+            <a class="case-media" href="https://open-sound-music.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="../img/open-sound-preview.jpg" alt="" loading="lazy" decoding="async"><video class="clip" data-src="../img/clips/open-sound.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="clip-bar" aria-hidden="true"></span><span class="clip-badge" aria-hidden="true"><iconify-icon icon="lucide:play"></iconify-icon>Vista previa</span>
+              <span class="live-badge">open-sound-music.vercel.app</span><span class="media-hint" aria-hidden="true">Ver demo <iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+            </a>
+            <div>
+              <p class="case-type">Streaming de música</p>
+              <h3>Open Sound</h3>
+              <p class="case-tagline">El catálogo de Audius con tu propia biblioteca.</p>
+              <p class="case-pitch">Descubrí canciones y colecciones, escuchá desde un reproductor compartido y guardá favoritos y playlists en tu cuenta.</p>
+              <ul class="case-points">
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>Reproductor global con estado en Zustand</li>
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>Login, favoritos y playlists en Supabase</li>
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>Tests end-to-end con Playwright</li>
+              </ul>
+              <ul class="case-tags" aria-label="Tecnologías">
+                <li class="chip tag" data-tech="next">Next.js</li><li class="chip tag" data-tech="ts">TypeScript</li><li class="chip tag" data-tech="supabase">Supabase</li><li class="chip tag" data-tech="zustand">Zustand</li>
+                <li class="chip chip-muted" title="React, Tailwind CSS, Supabase Auth, PostgreSQL, Audius API, Base UI, shadcn/ui, Lucide React, Sonner, Playwright">+10</li>
+              </ul>
+              <div class="case-links"><a class="btn btn-solid" href="https://open-sound-music.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a></div>
+            </div>
+          </article>
 
-        <article class="project-card project-card-featured">
-          <img class="project-media" src="../img/museo-computo-preview.png" alt="Escritorio de Windows XP con la exposición interactiva Museo del Cómputo abierta" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Museo interactivo</span><span class="project-year">Experiencia web 3D</span></div>
-            <h3>Museo del Cómputo</h3>
-            <p>Un museo interactivo que recorre la historia de la computación y la inteligencia artificial. Explora 42 hitos históricos desde un escritorio inspirado en Windows XP, con una exposición WebGL, transiciones fotográficas mediante shaders e interacciones adaptadas a pantallas táctiles.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="next">Next.js</li>
-              <li data-tech="react">React</li>
-              <li data-tech="typescript">TypeScript</li>
-              <li data-tech="threejs">Three.js</li>
-              <li data-tech="fiber">React Three Fiber</li>
-              <li data-tech="webgl">WebGL</li>
-              <li data-tech="glsl">GLSL</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://landing-ia-mu.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
+          <article class="case" data-category="app">
+            <a class="case-media" href="https://price-search-three.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="../img/price-search-preview.jpg" alt="" loading="lazy" decoding="async"><video class="clip" data-src="../img/clips/price-search.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="clip-bar" aria-hidden="true"></span><span class="clip-badge" aria-hidden="true"><iconify-icon icon="lucide:play"></iconify-icon>Vista previa</span>
+              <span class="live-badge">price-search-three.vercel.app</span><span class="media-hint" aria-hidden="true">Ver demo <iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+            </a>
+            <div>
+              <p class="case-type">Comparador de precios</p>
+              <h3>Price Search</h3>
+              <p class="case-tagline">Una sola búsqueda en Mercado Libre, Amazon y AliExpress.</p>
+              <p class="case-pitch">Buscá, consultá el detalle de cada producto y ajustá los resultados para comparar las opciones de cada marketplace.</p>
+              <ul class="case-points">
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>Resultados de tres marketplaces en una sola vista</li>
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>OAuth 2.0 (PKCE) y consultas a marketplaces desde el servidor</li>
+                <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon>Upstash Redis y AES-256-GCM en el backend</li>
+              </ul>
+              <ul class="case-tags" aria-label="Tecnologías">
+                <li class="chip tag" data-tech="next">Next.js</li><li class="chip tag" data-tech="ts">TypeScript</li><li class="chip tag" data-tech="oauth">OAuth 2.0</li><li class="chip tag" data-tech="redis">Redis</li>
+                <li class="chip chip-muted" title="React, Tailwind CSS, Mercado Libre API, Amazon, AliExpress, ReefAPI, PKCE, AES-256-GCM">+8</li>
+              </ul>
+              <div class="case-links"><a class="btn btn-solid" href="https://price-search-three.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a></div>
+            </div>
+          </article>
+        </div>
 
-        <article class="project-card project-card-featured">
-          <img class="project-media" src="../img/anatomiverse-preview.webp" alt="Anatomia, atlas anatómico 3D interactivo del cuerpo humano con el modelo anatómico y la navegación por capítulos" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Atlas anatómico 3D</span><span class="project-year">Experiencia web interactiva</span></div>
-            <h3>Anatomia</h3>
-            <p>Un atlas anatómico 3D interactivo del cuerpo humano. Recorré la piel, los músculos, los huesos y los órganos internos en diez capítulos guiados por el desplazamiento, con contenido bilingüe e inspección interactiva de estructuras.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="react">React 19</li>
-              <li data-tech="typescript">TypeScript</li>
-              <li data-tech="vite">Vite</li>
-              <li data-tech="threejs">Three.js</li>
-              <li data-tech="tailwind">Tailwind CSS 4</li>
-              <li data-tech="webgl">WebGL</li>
-              <li data-tech="glsl">GLSL</li>
-              <li data-tech="gsap">GSAP</li>
-              <li data-tech="scrolltrigger">ScrollTrigger</li>
-              <li data-tech="lenis">Lenis</li>
-              <li data-tech="gltf">glTF / GLB</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://anatomiverse.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        <div data-project-group>
+          <div class="subhead"><h3>Experiencias 3D</h3><span class="kicker">WebGL · Three.js</span></div>
+          <div class="tiles">
+            <article class="tile" data-category="3d app">
+              <a class="tile-media" href="https://anatomiverse.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="../img/anatomiverse-preview.webp" alt="" loading="lazy" decoding="async"><video class="clip" data-src="../img/clips/anatomiverse.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="clip-bar" aria-hidden="true"></span><span class="clip-badge" aria-hidden="true"><iconify-icon icon="lucide:play"></iconify-icon>Vista previa</span><span class="media-hint" aria-hidden="true">Ver demo <iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span></a>
+              <div class="tile-body">
+                <div class="tile-head"><h3>Anatomia</h3><span class="tile-type">Atlas anatómico 3D</span></div>
+                <p>Diez capítulos guiados por scroll a través de piel, músculos, huesos y órganos — bilingüe y totalmente interactivo.</p>
+                <div class="tile-foot">
+                  <ul class="tile-tags" aria-label="Tecnologías"><li class="chip tag" data-tech="three">Three.js</li><li class="chip tag" data-tech="glsl">GLSL</li><li class="chip tag" data-tech="gsap">GSAP</li></ul>
+                  <div class="icon-links"><a class="icon-link" href="https://anatomiverse.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Demo de Anatomia"><iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a></div>
+                </div>
+              </div>
+            </article>
+            <article class="tile" data-category="3d">
+              <a class="tile-media" href="https://landing-ia-mu.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="../img/clips/museo-computo.jpg" alt="" loading="lazy" decoding="async"><video class="clip" data-src="../img/clips/museo-computo.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="clip-bar" aria-hidden="true"></span><span class="clip-badge" aria-hidden="true"><iconify-icon icon="lucide:play"></iconify-icon>Vista previa</span><span class="media-hint" aria-hidden="true">Ver demo <iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span></a>
+              <div class="tile-body">
+                <div class="tile-head"><h3>Museo del Cómputo</h3><span class="tile-type">Museo interactivo</span></div>
+                <p>42 hitos de la computación dentro de un escritorio estilo Windows XP, con galería WebGL y transiciones con shaders.</p>
+                <div class="tile-foot">
+                  <ul class="tile-tags" aria-label="Tecnologías"><li class="chip tag" data-tech="r3f">R3F</li><li class="chip tag" data-tech="webgl">WebGL</li><li class="chip tag" data-tech="glsl">GLSL</li></ul>
+                  <div class="icon-links"><a class="icon-link" href="https://landing-ia-mu.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Demo de Museo del Cómputo"><iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a></div>
+                </div>
+              </div>
+            </article>
           </div>
-        </article>
+        </div>
 
-        <article class="project-card project-card-featured">
-          <img class="project-media" src="../img/price-search-preview.jpg" alt="Interfaz de búsqueda y comparación de productos de Price Search" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Proyecto destacado</span><span class="project-year">Aplicación web</span></div>
-            <h3>Price Search</h3>
-            <p>Una plataforma para descubrir y comparar productos. Permite buscar en Mercado Libre, Amazon y AliExpress, consultar detalles y ajustar los resultados para comparar opciones disponibles. Las integraciones OAuth y las consultas a los marketplaces se gestionan desde el servidor.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="next">Next.js</li>
-              <li data-tech="react">React</li>
-              <li data-tech="typescript">TypeScript</li>
-              <li data-tech="tailwind">Tailwind CSS</li>
-              <li data-tech="mercadolibre">Mercado Libre API</li>
-              <li data-tech="amazon">Amazon</li>
-              <li data-tech="aliexpress">AliExpress</li>
-              <li data-tech="reefapi">ReefAPI</li>
-              <li data-tech="oauth">OAuth 2.0</li>
-              <li data-tech="pkce">PKCE</li>
-              <li data-tech="redis">Upstash Redis</li>
-              <li data-tech="aes">AES-256-GCM</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://price-search-three.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
-
-        <article class="project-card project-card-featured">
-          <img class="project-media" src="../img/proyect1.webp" alt="Vista previa de la interfaz de notas de Noteapp" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Productividad</span><span class="project-year">JavaScript</span></div>
-            <h3>Noteapp</h3>
-            <p>Una aplicación sencilla para tomar notas. Permite crear, editar y eliminar notas; los cambios se guardan automáticamente en LocalStorage y se recuperan al volver a entrar.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="html">HTML</li>
-              <li data-tech="css">CSS</li>
-              <li data-tech="javascript">JavaScript</li>
-              <li data-tech="localstorage">LocalStorage</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://noteapp-rodrigo-2c58.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/noteapp" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
-
-        <article class="project-card project-card-featured">
-          <img class="project-media" src="../img/space-preview.webp" alt="Captura de The Space, archivo interactivo de exploración espacial y línea de tiempo de misiones" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Landing page</span><span class="project-year">Diseño responsive</span></div>
-            <h3>The Space</h3>
-            <p>Un sitio conceptual sobre exploración espacial y turismo futurista. La landing presenta destinos, servicios y productos mediante una composición visual adaptable a diferentes pantallas.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="html">HTML</li>
-              <li data-tech="css">CSS</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://the-space-rodrigo-2c58.vercel.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/space-web" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img class="project-media" src="../img/solar-atlas-preview.webp" alt="Captura de Solar Atlas, explorador interactivo del Sistema Solar" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Proyecto educativo</span><span class="project-year">Atlas interactivo</span></div>
-            <h3>Sistema Solar</h3>
-            <p>Un atlas interactivo del Sistema Solar con planetas seleccionables, fichas científicas y enlaces directos a fuentes de NASA.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="html">HTML</li>
-              <li data-tech="css">CSS</li>
-              <li data-tech="javascript">JavaScript</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://sistema-solar-web.netlify.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/sistema-solar" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img class="project-media" src="../img/mario-index-preview.jpg" alt="Captura de Mario Index, archivo interactivo de juegos y personajes de Mario" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Sitio temático</span><span class="project-year">Archivo interactivo</span></div>
-            <h3>Mario Bros</h3>
-            <p>Un archivo interactivo del universo de Mario. Permite explorar un catálogo de juegos, filtrar y buscar títulos, y consultar fichas de personajes con biografías y primeras apariciones.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="html">HTML</li>
-              <li data-tech="css">CSS</li>
-              <li data-tech="javascript">JavaScript</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://mario-bros-web.netlify.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/mario-bros" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img class="project-media" src="../img/age-calculator-preview.webp" alt="Captura de la nueva página de Age Calculator" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Utilidad</span><span class="project-year">Cálculo de fechas</span></div>
-            <h3>Age Calculator</h3>
-            <p>Una calculadora de edad que recibe una fecha de nacimiento y devuelve los años cumplidos, teniendo en cuenta si el cumpleaños ya ocurrió durante el año actual.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="html">HTML</li>
-              <li data-tech="css">CSS</li>
-              <li data-tech="javascript">JavaScript</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="https://website-age-calculator.netlify.app/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/age-calculator" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img class="project-media" src="../img/indec-explorer-preview.webp" alt="INDEC Explorer con servicios de datos, constructor de consultas y vista previa de la solicitud REST" loading="lazy" decoding="async">
-          <div class="project-content">
-            <div class="project-meta"><span class="project-type">Herramienta de datos</span><span class="project-year">Explorador de API REST</span></div>
-            <h3>INDEC Explorer</h3>
-            <p>Un explorador interactivo del catálogo oficial de API-INDEC. Permite recorrer 19 servicios de solo lectura, armar consultas REST con filtros y paginación, y revisar respuestas en JSON o tabla. Un proxy de Cloudflare Pages reenvía las solicitudes autenticadas sin almacenar el token.</p>
-            <ul class="project-tags" aria-label="Tecnologías">
-              <li data-tech="html">HTML</li>
-              <li data-tech="css">CSS</li>
-              <li data-tech="javascript">JavaScript</li>
-              <li data-tech="rest">REST API</li>
-              <li data-tech="openapi">OpenAPI</li>
-              <li data-tech="cloudflare">Cloudflare Pages Functions</li>
-            </ul>
-            <div class="project-actions"><a class="project-link project-link-primary" href="../indec-api-explorer/" target="_blank" rel="noopener noreferrer">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/RodrigoFrontendDev/Portfolio/tree/main/indec-api-explorer" target="_blank" rel="noopener noreferrer">Código <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
-          </div>
-        </article>
+        <div data-project-group>
+          <div class="subhead"><h3>Proyectos más chicos y experimentos</h3><span class="kicker">6 proyectos</span></div>
+          <ul class="project-rows">
+            <li class="project-row" data-category="vanilla">
+              <a class="row-thumb" href="../indec-api-explorer/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="../img/indec-explorer-preview.webp" alt="" loading="lazy" decoding="async"></a>
+              <div><h4>INDEC Explorer</h4><span class="row-type">herramienta de datos</span></div>
+              <p>Constructor de consultas para la API oficial del INDEC, con un proxy de Cloudflare que nunca guarda el token.</p>
+              <ul class="row-tags" aria-label="Tecnologías"><li class="chip tag" data-tech="js">JS</li><li class="chip tag" data-tech="openapi">OpenAPI</li><li class="chip tag" data-tech="cloudflare">Cloudflare</li></ul>
+              <div class="icon-links">
+                <a class="icon-link" href="https://github.com/RodrigoFrontendDev/Portfolio/tree/main/indec-api-explorer" target="_blank" rel="noopener noreferrer" aria-label="Código de INDEC Explorer"><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon></a>
+                <a class="icon-link" href="../indec-api-explorer/" target="_blank" rel="noopener noreferrer" aria-label="Demo de INDEC Explorer"><iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a>
+              </div>
+            </li>
+            <li class="project-row" data-category="vanilla">
+              <a class="row-thumb" href="https://sistema-solar-web.netlify.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="../img/solar-atlas-preview.webp" alt="" loading="lazy" decoding="async"></a>
+              <div><h4>Sistema Solar</h4><span class="row-type">educativo</span></div>
+              <p>Atlas interactivo de los planetas con fichas científicas y enlaces a fuentes de NASA.</p>
+              <ul class="row-tags" aria-label="Tecnologías"><li class="chip tag" data-tech="html">HTML</li><li class="chip tag" data-tech="css">CSS</li><li class="chip tag" data-tech="js">JS</li></ul>
+              <div class="icon-links">
+                <a class="icon-link" href="https://github.com/RodrigoFrontendDev/sistema-solar" target="_blank" rel="noopener noreferrer" aria-label="Código de Sistema Solar"><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon></a>
+                <a class="icon-link" href="https://sistema-solar-web.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Demo de Sistema Solar"><iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a>
+              </div>
+            </li>
+            <li class="project-row" data-category="vanilla">
+              <a class="row-thumb" href="https://mario-bros-web.netlify.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="../img/mario-index-preview.jpg" alt="" loading="lazy" decoding="async"></a>
+              <div><h4>Mario Bros</h4><span class="row-type">sitio temático</span></div>
+              <p>Catálogo de juegos con búsqueda y fichas de personajes con biografías.</p>
+              <ul class="row-tags" aria-label="Tecnologías"><li class="chip tag" data-tech="html">HTML</li><li class="chip tag" data-tech="css">CSS</li><li class="chip tag" data-tech="js">JS</li></ul>
+              <div class="icon-links">
+                <a class="icon-link" href="https://github.com/RodrigoFrontendDev/mario-bros" target="_blank" rel="noopener noreferrer" aria-label="Código de Mario Bros"><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon></a>
+                <a class="icon-link" href="https://mario-bros-web.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Demo de Mario Bros"><iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a>
+              </div>
+            </li>
+            <li class="project-row" data-category="vanilla">
+              <a class="row-thumb" href="https://noteapp-rodrigo-2c58.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="../img/proyect1.webp" alt="" loading="lazy" decoding="async"></a>
+              <div><h4>Noteapp</h4><span class="row-type">productividad</span></div>
+              <p>Notas que se guardan solas en el navegador con LocalStorage.</p>
+              <ul class="row-tags" aria-label="Tecnologías"><li class="chip tag" data-tech="js">JS</li><li class="chip tag" data-tech="localstorage">LocalStorage</li></ul>
+              <div class="icon-links">
+                <a class="icon-link" href="https://github.com/RodrigoFrontendDev/noteapp" target="_blank" rel="noopener noreferrer" aria-label="Código de Noteapp"><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon></a>
+                <a class="icon-link" href="https://noteapp-rodrigo-2c58.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Demo de Noteapp"><iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a>
+              </div>
+            </li>
+            <li class="project-row" data-category="vanilla">
+              <a class="row-thumb" href="https://the-space-rodrigo-2c58.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="../img/space-preview.webp" alt="" loading="lazy" decoding="async"></a>
+              <div><h4>The Space</h4><span class="row-type">landing page</span></div>
+              <p>Sitio conceptual de turismo espacial, totalmente responsive.</p>
+              <ul class="row-tags" aria-label="Tecnologías"><li class="chip tag" data-tech="html">HTML</li><li class="chip tag" data-tech="css">CSS</li></ul>
+              <div class="icon-links">
+                <a class="icon-link" href="https://github.com/RodrigoFrontendDev/space-web" target="_blank" rel="noopener noreferrer" aria-label="Código de The Space"><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon></a>
+                <a class="icon-link" href="https://the-space-rodrigo-2c58.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Demo de The Space"><iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a>
+              </div>
+            </li>
+            <li class="project-row" data-category="vanilla">
+              <a class="row-thumb" href="https://website-age-calculator.netlify.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="../img/age-calculator-preview.webp" alt="" loading="lazy" decoding="async"></a>
+              <div><h4>Age Calculator</h4><span class="row-type">utilidad</span></div>
+              <p>Edad exacta a partir de la fecha de nacimiento, teniendo en cuenta el cumpleaños de este año.</p>
+              <ul class="row-tags" aria-label="Tecnologías"><li class="chip tag" data-tech="js">JS</li></ul>
+              <div class="icon-links">
+                <a class="icon-link" href="https://github.com/RodrigoFrontendDev/age-calculator" target="_blank" rel="noopener noreferrer" aria-label="Código de Age Calculator"><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon></a>
+                <a class="icon-link" href="https://website-age-calculator.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Demo de Age Calculator"><iconify-icon icon="lucide:arrow-up-right" aria-hidden="true"></iconify-icon></a>
+              </div>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
-      <div class="section-label">Contacto</div>
-      <div class="contact-layout">
-        <div class="contact-copy">
-          <h2 class="section-title" id="contact-title">¿Tenés un proyecto<br>en <span>mente?</span></h2>
-          <p>Contame un poco de qué se trata. Estoy abierto a oportunidades, colaboraciones y conversaciones interesantes.</p>
-          <a class="contact-email" href="mailto:rodrigofrontenddev@gmail.com">rodrigofrontenddev@gmail.com <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-box">
+        <div class="contact-info">
+          <p class="kicker">Contacto</p>
+          <h2 id="contact-title">Construyamos<br><span>algo.</span></h2>
+          <p class="lead">¿Buscás un desarrollador frontend o tenés un proyecto en mente? Me encantaría saber de qué se trata.</p>
+          <div class="contact-status">
+            <div><span>Estado</span><b><span class="status-dot" aria-hidden="true"></span>Disponible ahora</b></div>
+            <div><span>Tiempo de respuesta</span><b>Entre 24 y 48 h</b></div>
+          </div>
+          <ul class="channels">
+            <li>
+              <iconify-icon icon="lucide:mail" aria-hidden="true"></iconify-icon>
+              <a class="channel-email" href="mailto:rodrigofrontenddev@gmail.com">rodrigofrontenddev@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="rodrigofrontenddev@gmail.com" data-copied-label="¡Copiado!"><iconify-icon icon="lucide:copy" aria-hidden="true"></iconify-icon><span>Copiar</span></button>
+            </li>
+            <li><iconify-icon icon="mdi:linkedin" aria-hidden="true"></iconify-icon><a class="channel" href="https://www.linkedin.com/in/rodrigo-nickler-b8689b325/" target="_blank" rel="noopener noreferrer">LinkedIn <small>/in/rodrigo-nickler ↗</small></a></li>
+            <li><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon><a class="channel" href="https://github.com/RodrigoFrontendDev" target="_blank" rel="noopener noreferrer">GitHub <small>@RodrigoFrontendDev ↗</small></a></li>
+            <li><iconify-icon icon="lucide:file-down" aria-hidden="true"></iconify-icon><a class="channel" href="../cv/Rodrigo%20Nickler-CV.pdf" target="_blank" rel="noopener noreferrer">Currículum <small>PDF ↗</small></a></li>
+          </ul>
         </div>
+
         <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-          <div class="form-row">
-            <label for="name">Nombre</label>
-            <input type="text" id="name" name="name" autocomplete="name" placeholder="Tu nombre" minlength="2" maxlength="80" required>
+          <h3>Enviame un mensaje</h3>
+          <p class="form-sub">Llega directo a mi correo.</p>
+          <fieldset class="field">
+            <legend>¿Sobre qué es?</legend>
+            <div class="topics">
+              <label class="topic"><input type="radio" name="topic" value="Oportunidad laboral" checked><span>Oportunidad laboral</span></label>
+              <label class="topic"><input type="radio" name="topic" value="Proyecto freelance"><span>Proyecto freelance</span></label>
+              <label class="topic"><input type="radio" name="topic" value="Colaboración"><span>Colaboración</span></label>
+              <label class="topic"><input type="radio" name="topic" value="Solo saludar"><span>Solo saludar</span></label>
+            </div>
+          </fieldset>
+          <div class="field-row">
+            <div class="field"><label for="name">Nombre</label><input type="text" id="name" name="name" autocomplete="name" placeholder="Tu nombre" minlength="2" maxlength="80" required></div>
+            <div class="field"><label for="email">Correo</label><input type="email" id="email" name="email" autocomplete="email" placeholder="tu@empresa.com" maxlength="254" required></div>
           </div>
-          <div class="form-row">
-            <label for="email">Correo electrónico</label>
-            <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@correo.com" maxlength="254" required>
-          </div>
-          <div class="form-row">
-            <label for="subject">Asunto</label>
-            <input type="text" id="subject" name="subject" placeholder="¿Sobre qué te gustaría hablar?" minlength="3" maxlength="120" required>
-          </div>
-          <div class="form-row">
-            <label for="message">Mensaje</label>
-            <textarea id="message" name="message" rows="5" placeholder="Escribí tu mensaje..." minlength="10" maxlength="4000" required></textarea>
-          </div>
+          <div class="field"><label for="message">Mensaje</label><textarea id="message" name="message" rows="5" placeholder="Contame un poco sobre el puesto o el proyecto…" minlength="10" maxlength="4000" required></textarea></div>
           <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn btn-primary form-submit" id="submit-btn" type="submit">Enviar mensaje <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+          <div class="form-send">
+            <small>Sin spam ni newsletters.</small>
+            <button class="btn btn-solid" id="submit-btn" type="submit"><span>Enviar mensaje</span><iconify-icon icon="lucide:send" aria-hidden="true"></iconify-icon></button>
+          </div>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -395,11 +422,21 @@
   </main>
 
   <footer class="footer">
-    <p>Diseñado y desarrollado por Rodrigo Nickler.</p>
-    <a class="back-to-top" href="#home" aria-label="Volver al inicio">
-      <span>Volver al inicio</span>
-      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
-    </a>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-name">Rodrigo<br><span>Nickler.</span></p>
+          <p>Desarrollador frontend de Argentina que construye apps web completas con React, Next.js y Three.js.</p>
+        </div>
+        <nav class="footer-col" aria-label="Navegación del pie"><h4>Navegación</h4><a href="#portfolio">Proyectos</a><a href="#about">Sobre mí</a><a href="#skills">Stack</a><a href="#contact">Contacto</a></nav>
+        <div class="footer-col"><h4>En otros sitios</h4><a href="https://github.com/RodrigoFrontendDev" target="_blank" rel="noopener noreferrer"><iconify-icon icon="mdi:github" aria-hidden="true"></iconify-icon>GitHub</a><a href="https://www.linkedin.com/in/rodrigo-nickler-b8689b325/" target="_blank" rel="noopener noreferrer"><iconify-icon icon="mdi:linkedin" aria-hidden="true"></iconify-icon>LinkedIn</a><a href="mailto:rodrigofrontenddev@gmail.com"><iconify-icon icon="lucide:mail" aria-hidden="true"></iconify-icon>Correo</a></div>
+        <div class="footer-col"><h4>Currículum</h4><a href="../cv/Rodrigo%20Nickler-CV.pdf" target="_blank" rel="noopener noreferrer"><iconify-icon icon="lucide:file-down" aria-hidden="true"></iconify-icon>Español (PDF)</a><a href="../cv/Rodrigo%20Nickler-CV-EN.pdf" target="_blank" rel="noopener noreferrer" hreflang="en"><iconify-icon icon="lucide:file-down" aria-hidden="true"></iconify-icon>English (PDF)</a></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Rodrigo Nickler · Hecho a mano con HTML, CSS y JS</p>
+        <a class="back-to-top" href="#home"><span>Volver arriba</span><span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
